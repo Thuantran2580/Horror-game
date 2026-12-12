@@ -1,0 +1,78 @@
+{
+  "allowed": [
+    "Assets/BlackwoodManor/Scripts/*",
+    "Assets/BlackwoodManor/Tests/Editor/*",
+    "Assets/BlackwoodManor/Editor/BlackwoodM0Builder.cs",
+    "Assets/BlackwoodManor/Editor/BlackwoodM0Playtest.cs",
+    "Assets/BlackwoodManor/Data/Configs/*",
+    "Assets/BlackwoodManor/Scenes/BW_Main.unity",
+    "Assets/BlackwoodManor/Prefabs/*",
+    "Assets/BlackwoodManor/Materials/*",
+    "Packages/manifest.json",
+    "Packages/packages-lock.json",
+    "ProjectSettings/*",
+    "Assets/BlackwoodManor/Editor/BlackwoodBuildTools.cs",
+    "Assets/BlackwoodManor/Editor/BlackwoodNetBuilder.cs",
+    "Docker/*",
+    "Docs/Blackwood/CHANGELOG.md",
+    "Docs/Blackwood/HUONG_DAN_CHOI.md",
+    "Assets/BlackwoodManor/Editor/*",
+    "Docs/Blackwood/Orchestration/Q1_gemini_report.md"
+  ],
+  "forbidden": [
+    "Assets/BlackwoodManor/Scenes/Source/*",
+    "Assets/BlackwoodManor/Data/Story/BW_StorySpec_v11.asset",
+    "Assets/ThirdParty/*",
+    "Assets/Plugins/*",
+    "Assets/TextMesh Pro/*",
+    "Assets/BlackwoodManor/Scripts/Ghost/GhostAI.cs",
+    "Assets/BlackwoodManor/Data/Story/Children/*",
+    "Assets/BlackwoodManor/Scripts/Inventory/FlashlightItem.cs",
+    "Assets/BlackwoodManor/Scripts/Inventory/PlayerArmIK.cs"
+  ],
+  "ignore": [
+    "Assets/BlackwoodManor/Fonts/*SDF.asset",
+    "Tools/StoryLogic/bin/*",
+    "Tools/StoryLogic/obj/*",
+    "Tools/StoryLogic.Tests/bin/*",
+    "Tools/StoryLogic.Tests/obj/*",
+    "Builds/*"
+  ],
+  "must_change": [
+    "Docker/docker-compose.yml",
+    "Docker/README.md",
+    "Docs/Blackwood/Orchestration/Q1_gemini_report.md",
+    "Docs/Blackwood/CHANGELOG.md",
+    "Docs/Blackwood/HUONG_DAN_CHOI.md"
+  ],
+  "images": [
+    {
+      "glob": "Temp/Blackwood/q1/*.png",
+      "min": 3,
+      "fresh": [
+        "q1_coop_respawn.png",
+        "q1_server_restart.png",
+        "q1_docker_health.png"
+      ]
+    }
+  ],
+  "report_md": {
+    "path": "Docs/Blackwood/Orchestration/Q1_gemini_report.md",
+    "must_contain": [
+      "Q1 COOP REGRESSION OK",
+      "Q1 RESILIENCE OK",
+      "Q1 SAVE COMPAT OK",
+      "healthy",
+      "Q1-01",
+      "run_tests",
+      "Passed",
+      "Đánh giá khả năng vận hành",
+      "Nợ còn lại sau Q1"
+    ],
+    "must_not_match": [
+      "Failed: [1-9]",
+      "GameFlow[.]Set[(]",
+      "không (còn )?(có )?(tiêu chí|hạng mục) nào (bị )?bỏ sót"
+    ]
+  }
+}

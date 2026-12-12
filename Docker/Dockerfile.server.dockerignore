@@ -1,0 +1,6 @@
+# Ngữ cảnh build là thư mục gốc repo (rất lớn) — chỉ gửi bản build server vào Docker.
+*
+!Builds
+Builds/*
+!Builds/Server
+!Builds/Server/**

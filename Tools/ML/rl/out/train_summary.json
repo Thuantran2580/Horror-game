@@ -1,0 +1,12 @@
+{
+  "train_steps": 10000000,
+  "train_hours": 10.82,
+  "reward_start": 0.4827187657356262,
+  "reward_end": 0.7982105016708374,
+  "reward_max": 0.9793684482574463,
+  "episode_length_end": 111.34210205078125,
+  "hardware": "Kaggle CPU x4",
+  "num_envs": 4,
+  "resumed": false,
+  "exit_code": 0
+}

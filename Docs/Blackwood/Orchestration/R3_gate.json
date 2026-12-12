@@ -1,0 +1,12 @@
+{
+  "allowed": ["Docs/Blackwood/Orchestration/R3_gemini_report.md"],
+  "forbidden": ["Assets/*", "Packages/*", "ProjectSettings/*"],
+  "must_change": ["Docs/Blackwood/Orchestration/R3_gemini_report.md"],
+  "required_files": ["Temp/Blackwood/r3/*.png"],
+  "images": [{"glob": "Temp/Blackwood/r3/*.png", "min": 3}],
+  "report_md": {
+    "path": "Docs/Blackwood/Orchestration/R3_gemini_report.md",
+    "must_contain": ["CHẠY", "HỎNG", "THIẾU", "R4", "R5", "R6", "R7", "R8", "R9", "Rủi ro", "thuyền", "Toby", "StorySpecValidator"],
+    "must_not_match": ["không (có )?hạng mục nào bị bỏ sót"]
+  }
+}

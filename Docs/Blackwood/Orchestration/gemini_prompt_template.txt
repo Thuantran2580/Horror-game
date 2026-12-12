@@ -1,0 +1,18 @@
+# Mẫu prompt giao việc cho Gemini qua agy. Thay <ROUND> (vd. R3); vòng sửa thì đổi dòng Task và dòng Finish cho khớp kế hoạch sửa.
+You are the EXECUTOR in a 3-role pipeline (planner: Claude Opus 5.5, executor: you, independent reviewer: Claude Sonnet 5.5).
+Workspace: D:\github\Fork\refactored-adventure (Unity 6 project, editor is open, unityMCP server connected).
+
+Your task: carry out EXACTLY the plan in Docs/Blackwood/Orchestration/<ROUND>_plan.md - no more, no less.
+
+Before doing anything, read in full and obey: GEMINI.md, CLAUDE.md, .agents/skills/unity-mcp-workflow/SKILL.md, Docs/Blackwood/Orchestration/README.md, Docs/Blackwood/Orchestration/LESSONS.md (past mistakes - do not repeat them), then <ROUND>_plan.md (and earlier plans/reviews it cites). Rule priority: <ROUND>_plan.md > GEMINI.md + skill > CLAUDE.md.
+
+Hard rules:
+- Do NOT commit, push, merge, delete assets, or edit anything under Assets/ThirdParty, Assets/TextMesh Pro, Assets/Plugins, Scenes/Source, GhostAI.cs, Flashlight/Slot 1, BlackwoodV11ModelSetup.cs, BlackwoodM0Builder.cs.
+- Do NOT run the full converter (menu 3). Only run the round's own menu on the open BW_Main, check the editor is not playing, then save BW_Main.
+- Never use Camera.Render inside execute_code (it hung D3D12 before). Edit-mode screenshots: manage_camera action screenshot, ONE view per call.
+- If a step is impossible, do not fake it: write what failed and why in the report.
+- Write the report text in Vietnamese.
+
+SELF-CHECK GATE (mandatory, rule 3): before writing the report, run  python -I -X utf8 Tools/Orchestration/orch_gate.py check <ROUND>  . If it prints FAIL, fix every failing item and run it again; never edit the gate script or the *_gate.json file. Paste the final gate output into your report. Do not claim anything passes that the gate or your own checks show failing.
+
+Finish by writing Docs/Blackwood/Orchestration/<ROUND>_gemini_report.md exactly as the deliverables section of the plan requires, then print a 5-line summary.

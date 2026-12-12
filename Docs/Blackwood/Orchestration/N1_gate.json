@@ -1,0 +1,74 @@
+{
+  "allowed": [
+    "Assets/BlackwoodManor/Scripts/*",
+    "Assets/BlackwoodManor/Tests/Editor/*",
+    "Assets/BlackwoodManor/Editor/BlackwoodM0Builder.cs",
+    "Assets/BlackwoodManor/Editor/BlackwoodM0Playtest.cs",
+    "Assets/BlackwoodManor/Data/Configs/*",
+    "Assets/BlackwoodManor/Scenes/BW_Main.unity",
+    "Assets/BlackwoodManor/Prefabs/*",
+    "Assets/BlackwoodManor/Materials/*",
+    "Packages/manifest.json",
+    "Packages/packages-lock.json",
+    "ProjectSettings/*",
+    "Assets/BlackwoodManor/Editor/BlackwoodNetBuilder.cs",
+    "Docs/Blackwood/Orchestration/N1_gemini_report.md",
+    "Docs/Blackwood/CHANGELOG.md",
+    "Docs/Blackwood/HUONG_DAN_CHOI.md"
+  ],
+  "forbidden": [
+    "Assets/BlackwoodManor/Scenes/Source/*",
+    "Assets/BlackwoodManor/Data/Story/BW_StorySpec_v11.asset",
+    "Assets/ThirdParty/*",
+    "Assets/Plugins/*",
+    "Assets/TextMesh Pro/*",
+    "Assets/BlackwoodManor/Scripts/Ghost/GhostAI.cs",
+    "Assets/BlackwoodManor/Data/Story/Children/*",
+    "Assets/BlackwoodManor/Scripts/Inventory/FlashlightItem.cs",
+    "Assets/BlackwoodManor/Scripts/Inventory/PlayerArmIK.cs"
+  ],
+  "ignore": [
+    "Assets/BlackwoodManor/Fonts/*SDF.asset",
+    "Tools/StoryLogic/bin/*",
+    "Tools/StoryLogic/obj/*",
+    "Tools/StoryLogic.Tests/bin/*",
+    "Tools/StoryLogic.Tests/obj/*",
+    "Builds/*"
+  ],
+  "must_change": [
+    "Assets/BlackwoodManor/Scripts/Net/*",
+    "Packages/manifest.json",
+    "Assets/BlackwoodManor/Editor/BlackwoodNetBuilder.cs",
+    "Assets/BlackwoodManor/Scenes/BW_Main.unity",
+    "Docs/Blackwood/Orchestration/N1_gemini_report.md",
+    "Docs/Blackwood/CHANGELOG.md",
+    "Docs/Blackwood/HUONG_DAN_CHOI.md"
+  ],
+  "images": [
+    {
+      "glob": "Temp/Blackwood/n1/*.png",
+      "min": 4,
+      "fresh": [
+        "n1_lobby.png",
+        "n1_host_sees_client.png",
+        "n1_client_sees_host.png",
+        "n1_disconnect.png"
+      ]
+    }
+  ],
+  "report_md": {
+    "path": "Docs/Blackwood/Orchestration/N1_gemini_report.md",
+    "must_contain": [
+      "NET TWO PLAYERS CONNECTED",
+      "PLAYTEST OLLIE FREED",
+      "netcode",
+      "run_tests",
+      "Passed"
+    ],
+    "must_not_match": [
+      "Failed: [1-9]",
+      "GameFlow[.]Set[(]",
+      "không (còn )?(có )?(tiêu chí|hạng mục) nào (bị )?bỏ sót"
+    ]
+  }
+}

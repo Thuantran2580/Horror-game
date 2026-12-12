@@ -1,0 +1,45 @@
+{
+  "allowed": [
+    "Docs/Blackwood/Orchestration/R3a_gemini_report.md"
+  ],
+  "forbidden": [
+    "Assets/*",
+    "Packages/*",
+    "ProjectSettings/*"
+  ],
+  "ignore": [
+    "Assets/BlackwoodManor/Editor/BlackwoodV11Placement.cs",
+    "Assets/BlackwoodManor/Fonts/*SDF.asset",
+    "Assets/BlackwoodManor/Materials/*",
+    "Assets/BlackwoodManor/Prefabs/V11Props/Derived/*",
+    "Assets/BlackwoodManor/Scenes/BW_Main.unity",
+    "Docs/Blackwood/Orchestration/L1_gemini_report.md",
+    "Docs/Blackwood/Orchestration/R2_gemini_report.md",
+    "Docs/Blackwood/Orchestration/R2c_*",
+    "Tools/StoryLogic.Tests/*",
+    "Tools/StoryLogic/*"
+  ],
+  "must_change": [
+    "Docs/Blackwood/Orchestration/R3a_gemini_report.md"
+  ],
+  "report_md": {
+    "path": "Docs/Blackwood/Orchestration/R3a_gemini_report.md",
+    "must_contain": [
+      "CẦN CHẠY THỬ",
+      "R4",
+      "R5",
+      "R6",
+      "R7",
+      "R8",
+      "R9",
+      "Rủi ro",
+      "thuyền",
+      "Toby",
+      "StorySpecValidator",
+      "cấu hình"
+    ],
+    "must_not_match": [
+      "không (còn )?(có )?(tiêu chí|hạng mục) nào (bị )?bỏ sót"
+    ]
+  }
+}

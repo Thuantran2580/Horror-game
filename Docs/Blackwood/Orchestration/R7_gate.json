@@ -1,0 +1,73 @@
+{
+  "allowed": [
+    "Assets/BlackwoodManor/Scripts/Story/*",
+    "Assets/BlackwoodManor/Scripts/UI/*",
+    "Assets/BlackwoodManor/Tests/Editor/*",
+    "Assets/BlackwoodManor/Editor/BlackwoodM0Builder.cs",
+    "Assets/BlackwoodManor/Editor/BlackwoodM0Playtest.cs",
+    "Assets/BlackwoodManor/Data/Configs/BW_TextTable.asset",
+    "Assets/BlackwoodManor/Data/Configs/BW_StoryCampaign_B.asset",
+    "Assets/BlackwoodManor/Scenes/BW_Main.unity",
+    "Assets/BlackwoodManor/Scripts/Core/*",
+    "Docs/Blackwood/Orchestration/R7_gemini_report.md",
+    "Docs/Blackwood/CHANGELOG.md",
+    "Docs/Blackwood/HUONG_DAN_CHOI.md"
+  ],
+  "forbidden": [
+    "Assets/BlackwoodManor/Scenes/Source/*",
+    "Assets/BlackwoodManor/Data/Story/BW_StorySpec_v11.asset",
+    "Assets/ThirdParty/*",
+    "Assets/Plugins/*",
+    "Assets/TextMesh Pro/*",
+    "Assets/BlackwoodManor/Scripts/Ghost/GhostAI.cs",
+    "Packages/*",
+    "ProjectSettings/*",
+    "Assets/BlackwoodManor/Data/Story/Children/*",
+    "Assets/BlackwoodManor/Scripts/Inventory/FlashlightItem.cs",
+    "Assets/BlackwoodManor/Scripts/Inventory/PlayerArmIK.cs"
+  ],
+  "ignore": [
+    "Assets/BlackwoodManor/Fonts/*SDF.asset",
+    "Tools/StoryLogic/bin/*",
+    "Tools/StoryLogic/obj/*",
+    "Tools/StoryLogic.Tests/bin/*",
+    "Tools/StoryLogic.Tests/obj/*"
+  ],
+  "must_change": [
+    "Assets/BlackwoodManor/Scripts/Story/StoryEvents.cs",
+    "Assets/BlackwoodManor/Editor/BlackwoodM0Playtest.cs",
+    "Assets/BlackwoodManor/Data/Configs/BW_StoryCampaign_B.asset",
+    "Docs/Blackwood/Orchestration/R7_gemini_report.md",
+    "Docs/Blackwood/CHANGELOG.md",
+    "Docs/Blackwood/HUONG_DAN_CHOI.md"
+  ],
+  "images": [
+    {
+      "glob": "Temp/Blackwood/r7/*.png",
+      "min": 5,
+      "fresh": [
+        "r7_day2_card.png",
+        "r7_calendar_day2.png",
+        "r7_night1_no_toby.png",
+        "r7_night2_toby.png",
+        "r7_dawn_lost.png"
+      ]
+    }
+  ],
+  "report_md": {
+    "path": "Docs/Blackwood/Orchestration/R7_gemini_report.md",
+    "must_contain": [
+      "PLAYTEST TWO DAYS LOST",
+      "campaignLost",
+      "CampaignEnded",
+      "run_tests",
+      "Passed",
+      "slot 2"
+    ],
+    "must_not_match": [
+      "Failed: [1-9]",
+      "GameFlow[.]Set[(]",
+      "không (còn )?(có )?(tiêu chí|hạng mục) nào (bị )?bỏ sót"
+    ]
+  }
+}

@@ -1,0 +1,92 @@
+{
+  "allowed": [
+    "Assets/BlackwoodManor/Scripts/*",
+    "Assets/BlackwoodManor/Tests/Editor/*",
+    "Assets/BlackwoodManor/ML/*",
+    "Assets/BlackwoodManor/Editor/BlackwoodM0Builder.cs",
+    "Assets/BlackwoodManor/Editor/BlackwoodM0Playtest.cs",
+    "Assets/BlackwoodManor/Editor/BlackwoodContentUI.cs",
+    "Assets/BlackwoodManor/Data/Configs/*",
+    "Assets/BlackwoodManor/Scenes/BW_Main.unity",
+    "Assets/BlackwoodManor/Prefabs/*",
+    "Packages/manifest.json",
+    "Packages/packages-lock.json",
+    "ProjectSettings/*",
+    "Tools/ML/*",
+    "Docs/Blackwood/AI_REPORT.md",
+    "Docs/Blackwood/Orchestration/A2_gemini_report.md",
+    "Docs/Blackwood/CHANGELOG.md",
+    "Docs/Blackwood/HUONG_DAN_CHOI.md"
+  ],
+  "forbidden": [
+    "Assets/BlackwoodManor/Scenes/Source/*",
+    "Assets/BlackwoodManor/Data/Story/BW_StorySpec_v11.asset",
+    "Assets/ThirdParty/*",
+    "Assets/Plugins/*",
+    "Assets/TextMesh Pro/*",
+    "Assets/BlackwoodManor/Scripts/Ghost/GhostAI.cs",
+    "Assets/BlackwoodManor/Data/Story/Children/*",
+    "Assets/BlackwoodManor/Scripts/Inventory/FlashlightItem.cs",
+    "Assets/BlackwoodManor/Scripts/Inventory/PlayerArmIK.cs"
+  ],
+  "ignore": [
+    "Assets/BlackwoodManor/Fonts/*SDF.asset",
+    "Tools/StoryLogic/bin/*",
+    "Tools/StoryLogic/obj/*",
+    "Tools/StoryLogic.Tests/bin/*",
+    "Tools/StoryLogic.Tests/obj/*",
+    "Tools/ML/__pycache__/*",
+    "Tools/ML/.ipynb_checkpoints/*",
+    "Builds/*"
+  ],
+  "must_change": [
+    "Packages/manifest.json",
+    "Tools/ML/prepare_voice_data.py",
+    "Tools/ML/voice_cnn.py",
+    "Tools/ML/train_voice_cnn.py",
+    "Tools/ML/train_voice_cnn.ipynb",
+    "Tools/ML/DATASETS.md",
+    "Tools/ML/out/metrics.json",
+    "Assets/BlackwoodManor/ML/BW_VoiceCNN.onnx",
+    "Assets/BlackwoodManor/Scripts/AI/Voice/MicListener.cs",
+    "Assets/BlackwoodManor/Scripts/AI/Voice/VoiceClassifier.cs",
+    "Assets/BlackwoodManor/Scripts/AI/Voice/VoiceFeatureBuffer.cs",
+    "Assets/BlackwoodManor/Data/Configs/BW_VoiceConfig.asset",
+    "Docs/Blackwood/AI_REPORT.md",
+    "Docs/Blackwood/Orchestration/A2_gemini_report.md",
+    "Docs/Blackwood/CHANGELOG.md",
+    "Docs/Blackwood/HUONG_DAN_CHOI.md"
+  ],
+  "images": [
+    {
+      "glob": "Temp/Blackwood/a2/*.png",
+      "min": 5,
+      "fresh": [
+        "a2_confusion.png",
+        "a2_loss.png",
+        "a2_f3_mic.png",
+        "a2_peake_heard.png",
+        "a2_settings_mic.png"
+      ]
+    }
+  ],
+  "report_md": {
+    "path": "Docs/Blackwood/Orchestration/A2_gemini_report.md",
+    "must_contain": [
+      "test_accuracy=",
+      "macro_f1=",
+      "VOICE SCREAM HEARD",
+      "VOICE SILENCE IGNORED",
+      "VOICE INFER ms=",
+      "ONNX MATCH OK",
+      "com.unity.ai.inference",
+      "run_tests",
+      "Passed"
+    ],
+    "must_not_match": [
+      "Failed: [1-9]",
+      "GameFlow[.]Set[(]",
+      "không (còn )?(có )?(tiêu chí|hạng mục) nào (bị )?bỏ sót"
+    ]
+  }
+}

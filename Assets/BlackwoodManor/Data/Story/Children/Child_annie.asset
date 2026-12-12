@@ -1,0 +1,109 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: cbb73616a2db2284083da6bc79adaae1, type: 3}
+  m_Name: Child_annie
+  m_EditorClassIdentifier: Assembly-CSharp::Blackwood.Story.StoryChildAsset
+  key: annie
+  fullName: Annabelle "Annie"
+  shortName: Annie
+  element: "M\u1ED9c"
+  zone: suong
+  age: 6
+  trait: "\xFAt, th\xEDch leo c\xE2y v\xE0 x\xEDch \u0111u"
+  deathDate: 19/12
+  death: "Annie ch\u1EA1y v\xE0o r\u1EEBng t\xECm ng\u01B0\u1EDDi c\u1EE9u anh Ollie.
+    B\u1ECB b\u1EAFt, b\u1ECB tr\xF3i v\xE0o g\u1ED1c s\u1ED3i gi\xE0 \u1EDF m\xE9p
+    r\u1EEBng, ch\u1EBFt v\xEC l\u1EA1nh trong \u0111\xEAm."
+  savedFor: ollie
+  look: "\u0111\u1ED1m s\xE1ng xanh l\xE1 nh\u1ECF nh\u1EA5t, ch\u1EADp ch\u1EDDn
+    nh\u01B0 \u0111om \u0111\xF3m; quanh em h\u01A1i th\u1EDF \u0111\u1ECDng th\xE0nh
+    s\u01B0\u01A1ng"
+  clues:
+  - where: "Nh\u1EADt k\xFD b\xE0 Peake, trang 19/12 \u2014 h\u1ED9p th\u01B0 g\u1EAFn
+      tr\xEAn c\xE2y s\u1ED3i"
+    zone: suong
+    star: 1
+    nightOnly: 0
+    reveals: "Annie ch\u1EA1y \u0111i t\xECm ng\u01B0\u1EDDi c\u1EE9u anh Ollie;
+      b\xE0 Peake \u0111\u1EB7t l\u1EA1i b\xFAp b\xEA \u1EDF g\u1ED1c s\u1ED3i."
+    coopReader: 
+  - where: "S\u1EE3i d\xE2y th\u1EEBng m\u1EE5c quanh g\u1ED1c s\u1ED3i \u2014 m\xE9p
+      s\u01B0\u01A1ng ph\xEDa t\xE2y"
+    zone: suong
+    star: 0
+    nightOnly: 0
+    reveals: "N\u01A1i em b\u1ECB tr\xF3i."
+    coopReader: 
+  - where: "Th\u01B0 s\u01A1 Agnes bu\u1ED9c tr\xEAn x\xEDch \u0111u \u2014 m\xE9p
+      s\u01B0\u01A1ng"
+    zone: suong
+    star: 1
+    nightOnly: 0
+    reveals: "\"Nghe chu\xF4ng l\xE0 gi\u1EDD c\u01A1m, c\xE1c con nh\u1EDB v\u1EC1
+      nh\xE9.\""
+    coopReader: 
+  - where: "D\u1EA5u ch\xE2n tr\u1EBB con h\u01B0\u1EDBng v\xE0o r\u1EEBng \u2014
+      m\xE9p s\u01B0\u01A1ng ph\xEDa nam"
+    zone: suong
+    star: 0
+    nightOnly: 1
+    reveals: "Con \u0111\u01B0\u1EDDng em \u0111\xE3 ch\u1EA1y \u0111\xEAm 19/12."
+    coopReader: Alex
+  dream: "(g\xF3c nh\xECn c\u1EE7a em) Ch\u1EA1y trong r\u1EEBng tuy\u1EBFt g\u1ECDi
+    ng\u01B0\u1EDDi c\u1EE9u anh Ollie. Ti\u1EBFng chu\xF4ng gi\u1EDD c\u01A1m v\u1ECDng
+    t\u1EEB ng\xF4i nh\xE0, m\xE0 em kh\xF4ng v\u1EC1 \u0111\u01B0\u1EE3c n\u1EEFa."
+  relic:
+    name: "B\xFAp b\xEA v\u1EA3i"
+    where: "h\u1ED1c c\xE2y s\u1ED3i \u1EDF m\xE9p s\u01B0\u01A1ng"
+    zone: suong
+    when: day
+    why: "ban ng\xE0y s\u01B0\u01A1ng l\xF9i n\xEAn t\u1EDBi \u0111\u01B0\u1EE3c
+      an to\xE0n"
+  counter:
+    name: "Chu\xF4ng b\u1EA1c g\u1ECDi gi\u1EDD c\u01A1m"
+    element: Kim
+    where: "tr\u1EA1m g\xE1c c\u1EA1nh c\u1ED5ng"
+    zone: ngoai
+    effect: "Annie reo \"Gi\u1EDD c\u01A1m r\u1ED3i!\" v\xE0 \u0111\u1ED1m s\xE1ng
+      bay v\u1EE5t v\u1EC1; s\u01B0\u01A1ng m\u1ECFng \u0111i, con qu\u1EF7 m\u1EA5t
+      d\u1EA5u ng\u01B0\u1EDDi ch\u01A1i 20 gi\xE2y"
+  action: "ban \u0111\xEAm b\u01B0\u1EDBc v\xE0o n\u1EA5c 2 c\u1EE7a m\xE0n s\u01B0\u01A1ng
+    cho t\u1EDBi khi nghe em \u0111\u1EBFm, rung chu\xF4ng \u0111\u1EC3 em ch\u1EA1y
+    v\u1EC1, r\u1ED3i theo \u0111\u1ED1m s\xE1ng ra m\xE9p s\u01B0\u01A1ng v\xE0
+    \u0111\u1EB7t b\xFAp b\xEA v\xE0o h\u1ED1c c\xE2y s\u1ED3i"
+  help: "Annie th\xEC th\u1EA7m c\u1EA3nh b\xE1o s\u1EDBm h\u01A1n khi ng\u01B0\u1EDDi
+    ch\u01A1i t\u1EDBi g\u1EA7n m\xE0n s\u01B0\u01A1ng v\xE0 \u0111\u1EBFm ch\u1EADm
+    l\u1EA1i cho ng\u01B0\u1EDDi ch\u01A1i k\u1ECBp quay v\u1EC1; em ch\u1EC9 ra
+    nh\u1EEFng d\u1EA5u v\u1EBFt tr\u1EBB con gi\u1EA5u \u1EDF r\xECa khu\xF4n vi\xEAn"
+  wish:
+    desire: "mu\u1ED1n c\u1EA3m \u01A1n ch\u1ECB Rosie \u0111\xE3 mang \u0111\xE8n
+      ra r\u1EEBng t\xECm em"
+    item: "V\xF2ng hoa d\u1EA1i Annie k\u1EBFt"
+    where: "x\xEDch \u0111u \u1EDF m\xE9p s\u01B0\u01A1ng"
+    zone: suong
+    toWhom: "\u0111\u1EB7t l\xEAn chi\u1EBFc \u0111\xE8n l\u1ED3ng c\u1EE7a Rosie
+      \u1EDF b\xE3i tro sau Nh\xE0 Hale"
+  finalAction: "r\u1EC5 c\xE2y tr\u1ED3i l\xEAn qu\u1EA5n ch\xE2n con qu\u1EF7"
+  appear: "ban \u0111\xEAm, \u0111\u1ED1m s\xE1ng \u0111\u1EADu tr\xEAn x\xEDch \u0111u
+    \u1EDF m\xE9p s\u01B0\u01A1ng; khi ng\u01B0\u1EDDi ch\u01A1i v\xE0o n\u1EA5c
+    2 c\u1EE7a m\xE0n s\u01B0\u01A1ng, em \u0111\u1EBFm t\u1EEB m\u1ED9t t\u1EDBi
+    m\u01B0\u1EDDi \u0111\u1EC3 b\xE1o con qu\u1EF7 \u0111ang t\u1EDBi"
+  wisp: "xanh l\xE1"
+  monster: demon
+  lines:
+  - "\u2026t\xE1m\u2026 ch\xEDn\u2026 m\u01B0\u1EDDi\u2026 (kh\xF3c)"
+  - "Anh/ch\u1ECB ch\u1EA1y v\u1EC1 \u0111i! Em \u0111\u1EBFm ch\u1EADm th\xF4i,
+    n\xF3 t\u1EDBi b\xE2y gi\u1EDD!"
+  - "B\xFAp b\xEA c\u1EE7a em! Anh Ollie l\u1EA5y cho em \u0111\u1EA5y."
+  - "Em mu\u1ED1n c\u1EA3m \u01A1n ch\u1ECB Rosie\u2026 ch\u1ECB \u1EA5y mang \u0111\xE8n
+    \u0111i t\xECm em."
+  - "Gi\u1EDD c\u01A1m r\u1ED3i. M\xECnh v\u1EC1 th\xF4i."

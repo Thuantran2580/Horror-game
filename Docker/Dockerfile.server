@@ -1,0 +1,24 @@
+# Server multiplayer Blackwood (Unity Linux Dedicated Server, headless).
+# Build server trước: Unity menu Blackwood/Build/Linux Server
+#   hoặc -executeMethod Blackwood.EditorTools.BlackwoodBuildTools.BuildLinuxServer
+#   -> Builds/Server/BlackwoodServer.x86_64 (+ BlackwoodServer_Data/, UnityPlayer.so ...)
+# Rồi: docker compose -f Docker/docker-compose.yml up -d --build game-server
+FROM ubuntu:22.04
+
+RUN apt-get update \
+ && apt-get install -y --no-install-recommends ca-certificates libglib2.0-0 libgtk-3-0 \
+ && rm -rf /var/lib/apt/lists/* \
+ && useradd --create-home --uid 10001 blackwood
+
+WORKDIR /srv/blackwood
+COPY --chown=blackwood:blackwood Builds/Server/ ./
+RUN chmod +x ./BlackwoodServer.x86_64 \
+ && install -d -o blackwood -g blackwood ./Temp/Blackwood
+
+USER blackwood
+ENV BW_PORT=7777 \
+    BW_OLLAMA_URL=http://ollama:11434
+EXPOSE 7777/udp
+
+# -logfile - : log ra stdout để xem bằng `docker logs`
+ENTRYPOINT ["./BlackwoodServer.x86_64", "-batchmode", "-nographics", "-logfile", "-"]

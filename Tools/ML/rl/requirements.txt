@@ -1,0 +1,11 @@
+# Khớp Unity com.unity.ml-agents 4.2.0 (Python 3.10)
+# Không ghi torch ở đây: script Kaggle tự cài torch CPU từ index pytorch.org/whl/cpu
+mlagents==1.1.0
+mlagents-envs==1.1.0
+numpy==1.23.5
+onnx==1.15.0
+protobuf==3.20.3
+grpcio==1.48.2
+cattrs==1.5.0
+setuptools==80.9.0
+matplotlib==3.10.9

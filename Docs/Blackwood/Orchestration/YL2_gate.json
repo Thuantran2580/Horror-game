@@ -1,0 +1,86 @@
+{
+  "allowed": [
+    "Assets/BlackwoodManor/Scripts/*",
+    "Assets/BlackwoodManor/Tests/Editor/*",
+    "Assets/BlackwoodManor/ML/*",
+    "Assets/BlackwoodManor/Editor/*",
+    "Assets/BlackwoodManor/Data/Configs/*",
+    "Assets/BlackwoodManor/Scenes/BW_Main.unity",
+    "Assets/BlackwoodManor/Prefabs/*",
+    "Tools/ML/*",
+    "Docs/Blackwood/AI_REPORT.md",
+    "Docs/Blackwood/CHANGELOG.md",
+    "Docs/Blackwood/HUONG_DAN_CHOI.md",
+    "Docs/Blackwood/Orchestration/YL2_gemini_report.md"
+  ],
+  "forbidden": [
+    "Assets/BlackwoodManor/Scenes/Source/*",
+    "Assets/BlackwoodManor/Data/Story/BW_StorySpec_v11.asset",
+    "Assets/ThirdParty/*",
+    "Assets/Plugins/*",
+    "Assets/TextMesh Pro/*",
+    "Assets/BlackwoodManor/Scripts/Ghost/GhostAI.cs",
+    "Assets/BlackwoodManor/Data/Story/Children/*",
+    "Assets/BlackwoodManor/Scripts/Inventory/FlashlightItem.cs",
+    "Assets/BlackwoodManor/Scripts/Inventory/PlayerArmIK.cs"
+  ],
+  "ignore": [
+    "Assets/BlackwoodManor/Fonts/*SDF.asset",
+    "Tools/StoryLogic/bin/*",
+    "Tools/StoryLogic/obj/*",
+    "Tools/StoryLogic.Tests/bin/*",
+    "Tools/StoryLogic.Tests/obj/*",
+    "Builds/*",
+    "Tools/ML/.venv*",
+    "Tools/ML/rl/results/*",
+    "Tools/ML/yolo/runs/*",
+    "Tools/ML/*__pycache__*",
+    "Tools/ML/*.ipynb_checkpoints*",
+    "Temp/*"
+  ],
+  "must_change": [
+    "Assets/BlackwoodManor/ML/BW_YOLO.onnx",
+    "Assets/BlackwoodManor/Scripts/AI/Vision/YoloPostprocess.cs",
+    "Assets/BlackwoodManor/Scripts/AI/Vision/YoloDetector.cs",
+    "Assets/BlackwoodManor/Data/Configs/BW_VisionConfig.asset",
+    "Docs/Blackwood/AI_REPORT.md",
+    "Docs/Blackwood/Orchestration/YL2_gemini_report.md",
+    "Docs/Blackwood/CHANGELOG.md",
+    "Docs/Blackwood/HUONG_DAN_CHOI.md"
+  ],
+  "required_files": [
+    "Tools/ML/yolo/out/BW_YOLO.onnx",
+    "Tools/ML/yolo/out/metrics.json"
+  ],
+  "images": [
+    {
+      "glob": "Temp/Blackwood/yl2/*.png",
+      "min": 5,
+      "fresh": [
+        "yl2_lens_peake.png",
+        "yl2_lens_wisp.png",
+        "yl2_lens_pickup.png",
+        "yl2_f3_yolo.png",
+        "yl2_results.png"
+      ]
+    }
+  ],
+  "report_md": {
+    "path": "Docs/Blackwood/Orchestration/YL2_gemini_report.md",
+    "must_contain": [
+      "mAP50=",
+      "mAP50-95=",
+      "YOLO ONNX MATCH OK",
+      "YOLO INGAME peake_detected=",
+      "YOLO INFER ms=",
+      "train_hours=",
+      "run_tests",
+      "Passed"
+    ],
+    "must_not_match": [
+      "Failed: [1-9]",
+      "GameFlow[.]Set[(]",
+      "không (còn )?(có )?(tiêu chí|hạng mục) nào (bị )?bỏ sót"
+    ]
+  }
+}

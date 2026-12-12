@@ -1,0 +1,377 @@
+# AUTO_LOG — chuỗi vòng tự động (orch_auto.py)
+
+- 2026-12-03 01:52 — BẮT ĐẦU chuỗi: R7 (đang chạy) R8 N1 N2 N3 M1 A1 F
+- 2026-12-03 01:52 — R7: chờ lượt exec đang chạy kết thúc
+- 2026-12-03 06:43 — Kẹt từ 01:52 (nhầm agy --hub là Gemini đang chạy) — đã sửa, chạy lại từ R7 (chấm)
+- 2026-12-03 06:43 — BẮT ĐẦU chuỗi: R7 (đang chạy) R8 N1 N2 N3 M1 A1 F
+- 2026-12-03 06:43 — R7: chờ lượt exec đang chạy kết thúc
+- 2026-12-03 06:47 — R7: lượt 1 — GATE R7: PASS  (26/26 mục đạt, 06:46:18); chấm: True
+- 2026-12-03 06:47 — R7: commit OK — 8ddfff2 feat(blackwood): two-day loop, day card, dawn loss event (R7, auto pipeline)
+- 2026-12-03 06:47 — R8: bắt đầu exec
+- 2026-12-03 07:10 — Thêm vòng A2 (CNN micro, người dùng chọn) trước F — khởi động lại bộ điều phối, R8 exec vẫn chạy tiếp
+- 2026-12-03 07:10 — BẮT ĐẦU chuỗi: R8 (đang chạy) N1 N2 N3 M1 A1 A2 F
+- 2026-12-03 07:10 — R8: chờ lượt exec đang chạy kết thúc
+- 2026-12-03 07:11 — Người dùng chưa chốt A2 → bỏ A2 khỏi chuỗi; khởi động lại từ R8 (chấm + commit)
+- 2026-12-03 07:11 — BẮT ĐẦU chuỗi: R8 (đang chạy) N1 N2 N3 M1 A1 F
+- 2026-12-03 07:11 — R8: chờ lượt exec đang chạy kết thúc
+- 2026-12-03 07:15 — R8: lượt 1 — GATE R8: PASS  (29/29 mục đạt, 07:14:34); chấm: True
+- 2026-12-03 07:15 — R8: commit OK — 8116472 feat(blackwood): plan B endings and credits roll (R8, auto pipeline)
+- 2026-12-03 07:15 — N1: bắt đầu exec
+- 2026-12-03 07:18 — N1: lượt 1 — GATE N1: FAIL  (14/25 mục đạt, 07:18:22); chấm: False
+- 2026-12-03 07:18 — N1: chạy fix
+- 2026-12-03 07:53 — Người dùng chốt RL (PPO) + YOLO thay A2 → chuỗi mới: N1 (đang sửa) N2 N3 M1 A1 RL1 YL1 TRAIN RL2 YL2 F
+- 2026-12-03 07:53 — BẮT ĐẦU chuỗi: N1 (đang chạy) N2 N3 M1 A1 RL1 YL1 TRAIN RL2 YL2 F
+- 2026-12-03 07:53 — N1: chờ lượt exec đang chạy kết thúc
+- 2026-12-03 07:57 — Người dùng chọn huấn luyện trên Kaggle → chuỗi: N1 (đang sửa) N2 N3 M1 A1 RL1 YL1 rồi DỪNG chờ Kaggle
+- 2026-12-03 07:57 — BẮT ĐẦU chuỗi: N1 (đang chạy) N2 N3 M1 A1 RL1 YL1 KAGGLE
+- 2026-12-03 07:57 — N1: chờ lượt exec đang chạy kết thúc
+- 2026-12-03 08:02 — Đổi thứ tự để huấn luyện Kaggle song song: N1 → RL1 → YL1 → (báo Kaggle) → N2 N3 M1 A1 → (chờ kết quả) → RL2 YL2 F
+- 2026-12-03 08:02 — BẮT ĐẦU chuỗi: N1 (đang chạy) RL1 YL1 KAGGLE_NOTIFY N2 N3 M1 A1 KAGGLE_WAIT RL2 YL2 F
+- 2026-12-03 08:02 — N1: chờ lượt exec đang chạy kết thúc
+- 2026-12-03 09:15 — N1: lượt 1 — GATE N1: FAIL  (24/25 mục đạt, 09:15:48); chấm: False
+- 2026-12-03 09:15 — N1: chạy fix
+- 2026-12-03 09:18 — N1: lượt 2 — GATE N1: FAIL  (24/25 mục đạt, 09:18:39); chấm: False
+- 2026-12-03 09:18 — N1: chạy fix (Neon High)
+- 2026-12-03 09:21 — N1: lượt 3 — GATE N1: FAIL  (24/25 mục đạt, 09:21:21); chấm: False
+- 2026-12-03 09:21 — N1: VẪN TRƯỢT sau 2 lần sửa — DỪNG chuỗi, cần người xem (N1_review.md, orch_baseline/N1_gate.txt)
+- 2026-12-03 09:22 — N1 kẹt do cổng thiếu .meta (lỗi người lập) — đã sửa cổng, PASS 25/25; chạy lại từ chấm N1
+- 2026-12-03 09:22 — BẮT ĐẦU chuỗi: N1 (đang chạy) RL1 YL1 KAGGLE_NOTIFY N2 N3 M1 A1 KAGGLE_WAIT RL2 YL2 F
+- 2026-12-03 09:22 — N1: chờ lượt exec đang chạy kết thúc
+- 2026-12-03 09:26 — N1: lượt 1 — GATE N1: PASS  (25/25 mục đạt, 09:25:40); chấm: True
+- 2026-12-03 09:26 — N1: commit OK — 9cba507 feat(blackwood): co-op netcode, lobby, player proxies (N1, auto pipeline)
+- 2026-12-03 09:26 — RL1: bắt đầu exec
+- 2026-12-03 09:47 — Người dùng chốt thu hẹp bản đồ + Bà Peake ra sân → thêm vòng MAP sau RL1, trước YL1
+- 2026-12-03 09:47 — BẮT ĐẦU chuỗi: RL1 (đang chạy) MAP YL1 KAGGLE_NOTIFY N2 N3 M1 A1 KAGGLE_WAIT RL2 YL2 F
+- 2026-12-03 09:47 — RL1: chờ lượt exec đang chạy kết thúc
+- 2026-12-03 10:40 — RL1: lượt 1 — GATE RL1: PASS  (37/37 mục đạt, 10:39:54); chấm: True
+- 2026-12-03 10:40 — RL1: commit OK — a9d30d9 feat(blackwood): RL training arena, runner bot, Peake PPO agent (smoke run) (RL1, auto pipeline)
+- 2026-12-03 10:40 — MAP: bắt đầu exec
+- 2026-12-03 10:41 — hạn mức 5 giờ còn 22% — chờ ~68 phút (đặt lại 2026-12-03T04:47:50Z)
+- 2026-12-03 11:03 — TẠM DỪNG chuỗi để người dùng cài lại Antigravity (MAP chưa chạy)
+- 2026-12-03 11:11 — Antigravity cài lại 2.37.0 + tài khoản mới (chỉ Hydrogen, tuần 100%) — MCP OK — chạy tiếp từ MAP
+- 2026-12-03 11:11 — BẮT ĐẦU chuỗi: MAP YL1 KAGGLE_NOTIFY N2 N3 M1 A1 KAGGLE_WAIT RL2 YL2 F
+- 2026-12-03 11:11 — MAP: bắt đầu exec
+- 2026-12-03 11:25 — DỪNG theo yêu cầu người dùng (hết hạn mức, đổi tài khoản) — MAP đang làm dở
+- 2026-12-03 11:29 — Đổi tài khoản (Gemini tuần 15%, 5 giờ 22%; có Neon + Hydrogen) — MAP làm tiếp từ chỗ dở (giữ snapshot cũ, bước fix)
+- 2026-12-03 11:29 — BẮT ĐẦU chuỗi: MAP (đang chạy) YL1 KAGGLE_NOTIFY N2 N3 M1 A1 KAGGLE_WAIT RL2 YL2 F
+- 2026-12-03 11:29 — MAP: chờ lượt exec đang chạy kết thúc
+- 2026-12-03 11:33 — MAP: lượt 1 — GATE MAP: FAIL  (10/30 mục đạt, 11:33:02); chấm: False
+- 2026-12-03 11:33 — MAP: chạy fix
+- 2026-12-03 11:33 — hạn mức 5 giờ còn 22% — chờ ~16 phút (đặt lại 2026-12-03T04:47:50Z)
+- 2026-12-03 12:06 — BẮT ĐẦU chuỗi: MAP (đang chạy) YL1 KAGGLE_NOTIFY N2 N3 M1 A1 KAGGLE_WAIT RL2 YL2 F
+- 2026-12-03 12:06 — MAP: chờ lượt exec đang chạy kết thúc
+- 2026-12-03 12:09 — BẮT ĐẦU chuỗi: MAP (đang chạy) YL1 KAGGLE_NOTIFY N2 N3 M1 A1 KAGGLE_WAIT RL2 YL2 F
+- 2026-12-03 12:09 — MAP: chờ lượt exec đang chạy kết thúc
+- 2026-12-03 12:17 — BẮT ĐẦU chuỗi: MAP (đang chạy) YL1 KAGGLE_NOTIFY N2 N3 M1 A1 KAGGLE_WAIT RL2 YL2 F
+- 2026-12-03 12:17 — MAP: chờ lượt exec đang chạy kết thúc
+- 2026-12-03 12:23 — BẮT ĐẦU chuỗi: MAP (đang chạy) RL1b YL1 KAGGLE_NOTIFY N2 N3 M1 A1 KAGGLE_WAIT RL2 YL2 F
+- 2026-12-03 12:23 — MAP: chờ lượt exec đang chạy kết thúc
+- 2026-12-03 12:32 — BẮT ĐẦU chuỗi: MAP (đang chạy) RL1b YL1 KAGGLE_NOTIFY N2 N3 M1 A1 KAGGLE_WAIT RL2 YL2 F
+- 2026-12-03 12:32 — MAP: chờ lượt exec đang chạy kết thúc
+- 2026-12-03 12:50 — MAP: chấm bởi codex_personal:gpt-6.2-sol:medium
+- 2026-12-03 12:50 — MAP: lượt 1 — GATE MAP: PASS  (30/30 mục đạt, 12:46:37); chấm: False
+- 2026-12-03 12:50 — MAP: chạy fix
+- 2026-12-03 12:50 — MAP: fix bằng gemini:gemini-4-hydrogen-high
+- 2026-12-03 12:50 — MAP: ghi 4 lỗi từ bản chấm vào LESSONS.md
+- 2026-12-03 12:50 — BẮT ĐẦU chuỗi: MAP (đang chạy) RL1b YL1 KAGGLE_NOTIFY N2 N3 M1 A1 KAGGLE_WAIT RL2 YL2 F
+- 2026-12-03 12:50 — MAP: chờ lượt exec đang chạy kết thúc
+- 2026-12-03 13:26 — MAP: chấm bởi codex_personal:gpt-6.2-sol:medium
+- 2026-12-03 13:26 — MAP: ghi 3 lỗi từ bản chấm vào LESSONS.md
+- 2026-12-03 13:26 — MAP: lượt 1 — GATE MAP: PASS  (30/30 mục đạt, 13:24:11); chấm: False
+- 2026-12-03 13:26 — MAP: chạy fix
+- 2026-12-03 13:26 — MAP: hạn mức TUẦN Gemini còn 3% — giao cho codex_biz
+- 2026-12-03 13:26 — MAP: fix bằng codex_biz:gpt-6.2-sol:high
+- 2026-12-03 13:41 — MAP: chấm bởi claude:sonnet
+- 2026-12-03 13:41 — MAP: lượt 2 — GATE MAP: PASS  (30/30 mục đạt, 13:39:48); chấm: True
+- 2026-12-03 13:41 — MAP: commit OK — 4e5c565 feat(blackwood): tighter play area for one hunter, Peake patrols the courtyard (MAP, auto pipeline)
+- 2026-12-03 13:41 — RL1b: bắt đầu exec
+- 2026-12-03 13:41 — RL1b: exec bằng codex_biz:gpt-6.2-sol:medium
+- 2026-12-03 13:56 — BẮT ĐẦU chuỗi: RL1b (đang chạy) YL1 KAGGLE_NOTIFY N2 N3 M1 A1 KAGGLE_WAIT RL2 YL2 F
+- 2026-12-03 13:56 — RL1b: chờ lượt exec đang chạy kết thúc
+- 2026-12-03 14:01 — BẮT ĐẦU chuỗi: RL1b (đang chạy) YL1 KAGGLE_NOTIFY N2 N3 M1 A1 KAGGLE_WAIT RL2 YL2 F
+- 2026-12-03 14:01 — RL1b: chờ lượt exec đang chạy kết thúc
+- 2026-12-03 14:05 — RL1b: chấm bởi codex_personal:gpt-6.2-sol:low
+- 2026-12-03 14:05 — RL1b: ghi 2 lỗi từ bản chấm vào LESSONS.md
+- 2026-12-03 14:05 — RL1b: lượt 1 — GATE RL1b: PASS  (24/24 mục đạt, 14:04:34); chấm: False
+- 2026-12-03 14:05 — RL1b: chạy fix
+- 2026-12-03 14:05 — RL1b: fix bằng codex_biz:gpt-6.2-sol:medium
+- 2026-12-03 14:27 — RL1b: chấm bởi claude:sonnet
+- 2026-12-03 14:27 — RL1b: lượt 2 — GATE RL1b: PASS  (24/24 mục đạt, 14:26:45); chấm: True
+- 2026-12-03 14:27 — RL1b: commit OK — 5b64ff8 feat(blackwood): fix RL env hide-inspect order and off-NavMesh episode stall, repackage (RL1b, auto pipeline)
+- 2026-12-03 14:27 — YL1: bắt đầu exec
+- 2026-12-03 14:27 — YL1: exec bằng gemini:gemini-4-hydrogen-medium
+- 2026-12-03 14:37 — BẮT ĐẦU chuỗi: YL1 KAGGLE_NOTIFY N2 N3 M1 A1 KAGGLE_WAIT RL2 YL2 F
+- 2026-12-03 14:37 — YL1: bắt đầu exec
+- 2026-12-03 14:38 — YL1: exec bằng codex_biz:gpt-6.2-sol:high
+- 2026-12-03 18:43 — YL1: chấm bởi claude:sonnet
+- 2026-12-03 18:43 — YL1: ghi 2 lỗi từ bản chấm vào LESSONS.md
+- 2026-12-03 18:43 — YL1: lượt 1 — GATE YL1: PASS  (35/35 mục đạt, 18:41:42); chấm: True
+- 2026-12-03 18:43 — YL1: commit OK — fcc4146 feat(blackwood): auto-labelled YOLO dataset from gameplay, smoke training (YL1, auto pipeline)
+- 2026-12-03 18:43 — KAGGLE SẴN SÀNG — tải Temp/Blackwood/kaggle/bw_yolo_dataset.zip + bw_rl_env.zip lên Kaggle theo Tools/ML/kaggle/README_KAGGLE.md; chuỗi vẫn chạy tiếp, sẽ chờ kết quả trước RL2
+- 2026-12-03 18:43 — N2: bắt đầu exec
+- 2026-12-03 18:43 — N2: exec bằng codex_biz:gpt-6.2-astra:ultra
+- 2026-12-03 18:44 — N2: codex_biz chạm giới hạn — chuyển người làm
+- 2026-12-03 18:44 — N2: fix bằng codex_personal:gpt-6.2-astra:ultra
+- 2026-12-03 18:45 — N2: codex_personal chạm giới hạn — chuyển người làm
+- 2026-12-03 18:45 — N2: fix bằng gemini:gemini-4-hydrogen-high
+- 2026-12-03 18:47 — DỪNG chuỗi: codex_biz (đặt lại 21:26) và codex_personal đều hết hạn mức; không để Gemini (3% tuần) làm N2. Hẹn chạy lại N2 lúc 21:30.
+- 2026-12-03 19:00 — Business chạy lại được (thử OK, 5h còn 20%, đặt lại ~19:45); Plus hết tới 21:26. Đổi giờ chạy lại N2 sang 19:50.
+- 2026-12-03 19:50 — BẮT ĐẦU chuỗi: N2 N3 M1 A1 KAGGLE_WAIT RL2 YL2 F
+- 2026-12-03 19:50 — N2: bắt đầu exec
+- 2026-12-03 19:50 — N2: exec bằng codex_biz:gpt-6.2-astra:ultra
+- 2026-12-03 19:57 — N2: lượt 1 — GATE N2: FAIL  (8/23 mục đạt, 19:57:30); chấm: False
+- 2026-12-03 19:57 — N2: chạy fix
+- 2026-12-03 19:57 — N2: fix bằng codex_biz:gpt-6.2-astra:ultra
+- 2026-12-03 19:57 — N2: lượt 2 — GATE N2: FAIL  (8/23 mục đạt, 19:57:49); chấm: False
+- 2026-12-03 19:57 — N2: chạy fix (bậc trên: fix2)
+- 2026-12-03 19:57 — N2: fix bằng codex_biz:gpt-6.2-astra:ultra
+- 2026-12-03 19:58 — N2: lượt 3 — GATE N2: FAIL  (8/23 mục đạt, 19:58:07); chấm: False
+- 2026-12-03 19:58 — N2: VẪN TRƯỢT sau 2 lần sửa — DỪNG chuỗi, cần người xem (N2_review.md, orch_baseline/N2_gate.txt)
+- 2026-12-03 19:59 — BẮT ĐẦU chuỗi: N3 M1 A1 KAGGLE_WAIT RL2 YL2 F
+- 2026-12-03 19:59 — N2: làm tiếp vòng dở bằng fix (không chụp snapshot lại)
+- 2026-12-03 19:59 — N2: fix bằng codex_biz:gpt-6.2-astra:ultra
+- 2026-12-03 19:59 — N2: codex_biz chạm giới hạn — chuyển người làm
+- 2026-12-03 19:59 — N2: fix bằng codex_personal:gpt-6.2-astra:ultra
+- 2026-12-03 20:00 — N2: mọi tài khoản Codex đều hết lượt — chờ 88 phút rồi thử lại
+- 2026-12-03 21:29 — N2: fix bằng codex_biz:gpt-6.2-astra:ultra
+- 2026-12-03 21:29 — N2: codex_biz chạm giới hạn — chuyển người làm
+- 2026-12-03 21:29 — N2: fix bằng codex_personal:gpt-6.2-astra:ultra
+- 2026-12-03 21:31 — N2: mọi tài khoản Codex đều hết lượt — chờ 30 phút rồi thử lại
+- 2026-12-03 22:01 — N2: fix bằng codex_biz:gpt-6.2-astra:ultra
+- 2026-12-03 22:02 — N2: codex_biz chạm giới hạn — chuyển người làm
+- 2026-12-03 22:02 — N2: fix bằng codex_personal:gpt-6.2-astra:ultra
+- 2026-12-03 22:02 — N2: mọi tài khoản Codex đều hết lượt — chờ 30 phút rồi thử lại
+- 2026-12-03 22:16 — BẮT ĐẦU chuỗi: N3 M1 A1 KAGGLE_WAIT RL2 YL2 F
+- 2026-12-03 22:16 — N2: làm tiếp vòng dở bằng fix (không chụp snapshot lại)
+- 2026-12-03 22:16 — N2: fix bằng codex_biz:gpt-6.2-sol:medium
+- 2026-12-03 22:16 — N2: codex_biz chạm giới hạn — chuyển người làm
+- 2026-12-03 22:16 — N2: fix bằng codex_personal:gpt-6.2-sol:medium
+- 2026-12-03 22:16 — N2: codex_personal chạm giới hạn — chuyển người làm
+- 2026-12-03 22:16 — N2: fix bằng claude:sonnet
+- 2026-12-03 22:18 — N2: claude chạm giới hạn — chuyển người làm
+- 2026-12-03 22:18 — N2: fix bằng gemini:gemini-4-hydrogen-high
+- 2026-12-03 22:31 — [phụ] BẮT ĐẦU chuỗi phụ: S1 S2 S3
+- 2026-12-03 22:31 — [phụ] S1: làm bằng codex_personal:gpt-6.2-sol:low
+- 2026-12-03 22:31 — [phụ] S1: codex_personal hết lượt — chuyển agent
+- 2026-12-03 22:31 — [phụ] S1: làm bằng codex_biz:gpt-6.2-sol:low
+- 2026-12-03 22:31 — [phụ] S1: codex_biz hết lượt — chuyển agent
+- 2026-12-03 22:31 — [phụ] S1: làm bằng claude:haiku
+- 2026-12-03 22:33 — [phụ] S1: XONG → Side/BAO_CAO_DO_AN.md
+- 2026-12-03 22:33 — [phụ] S2: làm bằng claude:haiku
+- 2026-12-03 22:33 — N2: gemini chạm giới hạn — chuyển người làm
+- 2026-12-03 22:33 — N2: mọi người làm đều hết lượt — chờ 30 phút rồi thử lại
+- 2026-12-03 22:35 — [phụ] S2: XONG → Side/DEMO_VA_NOP_BAI.md
+- 2026-12-03 22:35 — [phụ] S3: làm bằng claude:haiku
+- 2026-12-03 22:36 — [phụ] S3: XONG → Side/SLIDES_OUTLINE.md
+- 2026-12-03 22:36 — [phụ] XONG chuỗi phụ
+- 2026-12-03 23:03 — N2: fix bằng codex_biz:gpt-6.2-sol:medium
+- 2026-12-03 23:04 — N2: codex_biz chạm giới hạn — chuyển người làm
+- 2026-12-03 23:04 — N2: fix bằng codex_personal:gpt-6.2-sol:medium
+- 2026-12-03 23:04 — N2: codex_personal chạm giới hạn — chuyển người làm
+- 2026-12-03 23:04 — N2: fix bằng claude:sonnet
+- 2026-12-03 23:39 — hạn mức TUẦN còn 1% — chờ tới 2026-12-09T07:00:04Z (~134 giờ)
+- 2026-12-04 04:23 — BẮT ĐẦU chuỗi: N3 M1 A1 KAGGLE_WAIT RL2 YL2 F
+- 2026-12-04 04:23 — N2: đi thẳng tới cổng + chấm (không chạy exec)
+- 2026-12-04 04:23 — N2: lượt 1 — GATE N2: FAIL  (22/23 mục đạt, 04:23:31); chấm: False
+- 2026-12-04 04:23 — N2: chạy fix
+- 2026-12-04 04:23 — N2: fix bằng codex_biz:gpt-6.2-sol:medium
+- 2026-12-04 04:25 — BẮT ĐẦU chuỗi: N3 M1 A1 KAGGLE_WAIT RL2 YL2 F
+- 2026-12-04 04:25 — N2: đi thẳng tới cổng + chấm (không chạy exec)
+- 2026-12-04 04:26 — N2: chấm bởi codex_personal:gpt-6.2-sol:low
+- 2026-12-04 04:26 — N2: ghi 2 lỗi từ bản chấm vào LESSONS.md
+- 2026-12-04 04:26 — N2: lượt 1 — GATE N2: PASS  (23/23 mục đạt, 04:25:03); chấm: False
+- 2026-12-04 04:26 — N2: chạy fix
+- 2026-12-04 04:26 — N2: fix bằng codex_biz:gpt-6.2-sol:medium
+- 2026-12-04 04:43 — N2: chấm bởi claude:opus
+- 2026-12-04 04:43 — N2: ghi 3 lỗi từ bản chấm vào LESSONS.md
+- 2026-12-04 04:43 — N2: lượt 2 — GATE N2: PASS  (23/23 mục đạt, 04:40:49); chấm: False
+- 2026-12-04 04:43 — N2: chạy fix (bậc trên: fix2)
+- 2026-12-04 04:43 — N2: fix bằng codex_biz:gpt-6.2-sol:high
+- 2026-12-04 04:59 — N2: chấm bởi claude:opus
+- 2026-12-04 04:59 — N2: lượt 3 — GATE N2: PASS  (23/23 mục đạt, 04:55:58); chấm: True
+- 2026-12-04 04:59 — N2: commit OK — 7ffd6a0 feat(blackwood): server-authoritative co-op story and Peake (N2, auto pipeline)
+- 2026-12-04 04:59 — Áp luật rút gọn ở ranh giới vòng: CLAUDE.md, GEMINI.md
+- 2026-12-04 04:59 — N3: bắt đầu exec
+- 2026-12-04 04:59 — N3: exec bằng codex_biz:gpt-6.2-sol:medium
+- 2026-12-04 08:36 — chưa đọc được % hạn mức Claude — đã chấm 2 lượt Claude trong 5 giờ, chuyển Codex Plus để chừa token cho người dùng
+- 2026-12-04 08:37 — N3: chấm bởi codex_personal:gpt-6.2-sol:low
+- 2026-12-04 08:37 — N3: ghi 2 lỗi từ bản chấm vào LESSONS.md
+- 2026-12-04 08:37 — N3: lượt 1 — GATE N3: PASS  (21/21 mục đạt, 08:36:15); chấm: False
+- 2026-12-04 08:37 — N3: chạy fix
+- 2026-12-04 08:37 — N3: fix bằng codex_biz:gpt-6.2-sol:medium
+- 2026-12-04 09:03 — chưa đọc được % hạn mức Claude — đã chấm 2 lượt Claude trong 5 giờ, chuyển Codex Plus để chừa token cho người dùng
+- 2026-12-04 09:05 — N3: chấm bởi codex_personal:gpt-6.2-sol:low
+- 2026-12-04 09:05 — N3: ghi 1 lỗi từ bản chấm vào LESSONS.md
+- 2026-12-04 09:05 — N3: lượt 2 — GATE N3: PASS  (21/21 mục đạt, 09:03:11); chấm: False
+- 2026-12-04 09:05 — N3: chạy fix (bậc trên: fix2)
+- 2026-12-04 09:05 — N3: fix bằng codex_biz:gpt-6.2-sol:high
+- 2026-12-04 09:09 — [phụ] BẮT ĐẦU chuỗi phụ: S4
+- 2026-12-04 09:09 — [phụ] S4: làm bằng codex_personal:gpt-6.2-sol:medium
+- 2026-12-04 09:15 — chưa đọc được % hạn mức Claude — đã chấm 2 lượt Claude trong 5 giờ, chuyển Codex Plus để chừa token cho người dùng
+- 2026-12-04 09:18 — N3: chấm bởi codex_personal:gpt-6.2-sol:low
+- 2026-12-04 09:18 — N3: ghi 2 lỗi từ bản chấm vào LESSONS.md
+- 2026-12-04 09:18 — N3: lượt 3 — GATE N3: PASS  (21/21 mục đạt, 09:15:56); chấm: False
+- 2026-12-04 09:18 — N3: VẪN TRƯỢT sau 2 lần sửa — DỪNG chuỗi, cần người xem (N3_review.md, orch_baseline/N3_gate.txt)
+- 2026-12-04 09:18 — [phụ] S4: XONG → Side/TECH_DEBT_AUDIT.md
+- 2026-12-04 09:18 — [phụ] XONG chuỗi phụ
+- 2026-12-04 09:18 — N3: người lập (Opus) cho commit — cổng PASS 21/21; 2 lỗi headless âm thanh còn lại chuyển sang Q1 (không gây sập server)
+- 2026-12-04 09:18 — N3: commit OK — cc201ad feat(blackwood): Linux dedicated server in Docker (N3, auto pipeline)
+- 2026-12-04 09:18 — BẮT ĐẦU chuỗi: M1 A1 KAGGLE_WAIT RL2 YL2 Q1 F
+- 2026-12-04 09:18 — M1: bắt đầu exec
+- 2026-12-04 09:18 — M1: exec bằng codex_biz:gpt-6.2-sol:medium
+- 2026-12-04 10:53 — M1: chấm bởi claude:sonnet
+- 2026-12-04 10:53 — M1: ghi 6 lỗi từ bản chấm vào LESSONS.md
+- 2026-12-04 10:53 — M1: lượt 1 — GATE M1: PASS  (23/23 mục đạt, 10:51:40); chấm: False
+- 2026-12-04 10:53 — M1: chạy fix
+- 2026-12-04 10:53 — M1: fix bằng codex_biz:gpt-6.2-sol:medium
+- 2026-12-04 11:13 — M1: chấm bởi claude:sonnet
+- 2026-12-04 11:13 — M1: ghi 3 lỗi từ bản chấm vào LESSONS.md
+- 2026-12-04 11:13 — M1: lượt 2 — GATE M1: PASS  (23/23 mục đạt, 11:12:46); chấm: True
+- 2026-12-04 11:13 — M1: commit OK — 578d837 feat(blackwood): Android build, touch controls, mobile quality (M1, auto pipeline)
+- 2026-12-04 11:13 — A1: bắt đầu exec
+- 2026-12-04 11:13 — A1: exec bằng codex_biz:gpt-6.2-sol:medium
+- 2026-12-04 11:14 — Khởi động lại chuỗi ở ranh giới M1→A1 để áp bản cổng mới (cho khôi phục asset người dùng đã dọn)
+- 2026-12-04 11:14 — BẮT ĐẦU chuỗi: A1 KAGGLE_WAIT RL2 YL2 Q1 F
+- 2026-12-04 11:14 — Áp luật rút gọn ở ranh giới vòng: Tools/Orchestration/orch_gate.py
+- 2026-12-04 11:14 — A1: bắt đầu exec
+- 2026-12-04 11:14 — A1: exec bằng codex_biz:gpt-6.2-sol:medium
+- 2026-12-04 11:55 — A1: chấm bởi claude:sonnet
+- 2026-12-04 11:55 — A1: lượt 1 — GATE A1: PASS  (25/25 mục đạt, 11:54:26); chấm: True
+- 2026-12-04 11:55 — A1: commit OK — 72b25a8 feat(blackwood): LLM ghost chat via Ollama, AI director, AI report (A1, auto pipeline)
+- 2026-12-04 11:55 — CHỜ KẾT QUẢ KAGGLE — giải nén bw_yolo_results.zip vào Tools/ML/yolo/out, bw_rl_results.zip vào Tools/ML/rl/out; chuỗi tự chạy tiếp RL2 YL2 F khi thấy đủ file
+- 2026-12-04 14:35 — KAGGLE: đã giải nén rl → Tools/ML/rl/out
+- 2026-12-04 14:35 — KAGGLE: đã giải nén yolo → Tools/ML/yolo/out
+- 2026-12-04 14:36 — Đã có kết quả Kaggle — chạy tiếp
+- 2026-12-04 14:36 — RL2: bắt đầu exec
+- 2026-12-04 14:36 — RL2: exec bằng codex_biz:gpt-6.2-sol:medium
+- 2026-12-04 14:49 — RL2: lượt 1 — GATE RL2: FAIL  (26/33 mục đạt, 14:49:41); chấm: False
+- 2026-12-04 14:49 — RL2: chạy fix
+- 2026-12-04 14:49 — RL2: fix bằng codex_biz:gpt-6.2-sol:medium
+- 2026-12-04 15:28 — RL2: lượt 2 — GATE RL2: FAIL  (32/33 mục đạt, 15:28:50); chấm: False
+- 2026-12-04 15:28 — RL2: chạy fix (bậc trên: fix2)
+- 2026-12-04 15:28 — RL2: fix bằng codex_biz:gpt-6.2-sol:high
+- 2026-12-04 15:32 — RL2: lượt 3 — GATE RL2: FAIL  (32/33 mục đạt, 15:32:29); chấm: False
+- 2026-12-04 15:32 — RL2: VẪN TRƯỢT sau 2 lần sửa — DỪNG chuỗi, cần người xem (RL2_review.md, orch_baseline/RL2_gate.txt)
+- 2026-12-04 18:13 — BẮT ĐẦU chuỗi: YL2 Q1 F
+- 2026-12-04 18:13 — RL2: đi thẳng tới cổng + chấm (không chạy exec)
+- 2026-12-04 18:15 — RL2: chấm bởi codex_personal:gpt-6.2-sol:medium
+- 2026-12-04 18:15 — RL2: ghi 3 lỗi từ bản chấm vào LESSONS.md
+- 2026-12-04 18:15 — RL2: lượt 1 — GATE RL2: PASS  (34/34 mục đạt, 18:13:30); chấm: False
+- 2026-12-04 18:15 — RL2: chạy fix
+- 2026-12-04 18:15 — RL2: fix bằng codex_biz:gpt-6.2-sol:medium
+- 2026-12-04 18:30 — RL2: chấm bởi claude:sonnet
+- 2026-12-04 18:30 — RL2: ghi 2 lỗi từ bản chấm vào LESSONS.md
+- 2026-12-04 18:30 — RL2: lượt 2 — GATE RL2: PASS  (34/34 mục đạt, 18:28:58); chấm: True
+- 2026-12-04 18:30 — RL2: commit OK — 22573d2 feat(blackwood): trained PPO Peake policy in game, evaluation vs FSM (RL2, auto pipeline)
+- 2026-12-04 18:30 — Áp luật rút gọn ở ranh giới vòng: Tools/Orchestration/orch_gate.py
+- 2026-12-04 18:30 — YL2: bắt đầu exec
+- 2026-12-04 18:30 — YL2: exec bằng codex_biz:gpt-6.2-sol:medium
+- 2026-12-04 18:12 — NGƯỜI LẬP (Opus, người dùng chọn "1"): sửa luật cổng cho `.meta` của thư mục mới + `.gitignore` thư mục ML-Agents/Timers do runtime tạo, cập nhật dấu bảo vệ RL2 (e1965bb) → cổng RL2 34/34, chạy lại `--review-first RL2 YL2 Q1 F`
+- 2026-12-04 18:34 — NGƯỜI LẬP: thêm `PLANNER_HANDBOOK.md` + skill `blackwood-planner` để Codex lập kế hoạch thay Claude khi Claude Pro hết (65f6389)
+- 2026-12-04 19:00 — NGƯỜI LẬP (người dùng giao phân phối): YL2 + F làm bằng Business, Q1 bằng Plus; Sol medium (lượt sửa 2 của F: Sol high); Claude Sonnet chấm trước; tắt 1.5x cho chuỗi (`codex_fast=false`) vì hạn mức tuần là nút thắt (a35bc75)
+- 2026-12-04 21:30 — YL2: chấm bởi claude:sonnet
+- 2026-12-04 21:30 — YL2: lượt 1 — GATE YL2: PASS  (32/32 mục đạt, 21:28:50); chấm: True
+- 2026-12-04 21:30 — YL2: commit OK — b7046d1 feat(blackwood): trained YOLO detector in game (AI lens), evaluation (YL2, auto pipeline)
+- 2026-12-04 21:30 — Q1: bắt đầu exec
+- 2026-12-04 21:30 — Q1: exec bằng codex_personal:gpt-6.2-sol:medium
+- 2026-12-04 21:57 — BẮT ĐẦU chuỗi: F
+- 2026-12-04 21:57 — Q1: làm tiếp vòng dở bằng fix (không chụp snapshot lại)
+- 2026-12-04 21:57 — Q1: fix bằng codex_personal:gpt-6.2-sol:medium
+- 2026-12-04 22:31 — Q1: claude không chấm được — thử người kế
+- 2026-12-04 22:33 — Q1: chấm bởi codex_biz:gpt-6.2-sol:low
+- 2026-12-04 22:33 — Q1: ghi 3 lỗi từ bản chấm vào LESSONS.md
+- 2026-12-04 22:33 — Q1: lượt 1 — GATE Q1: PASS  (26/26 mục đạt, 22:31:00); chấm: False
+- 2026-12-04 22:33 — Q1: chạy fix
+- 2026-12-04 22:33 — Q1: fix bằng codex_personal:gpt-6.2-sol:medium
+- 2026-12-04 22:55 — Q1: claude không chấm được — thử người kế
+- 2026-12-04 22:56 — Q1: chấm bởi codex_biz:gpt-6.2-sol:low
+- 2026-12-04 22:56 — Q1: ghi 1 lỗi từ bản chấm vào LESSONS.md
+- 2026-12-04 22:56 — Q1: lượt 2 — GATE Q1: PASS  (26/26 mục đạt, 22:54:50); chấm: False
+- 2026-12-04 22:56 — Q1: chạy fix (bậc trên: fix2)
+- 2026-12-04 22:56 — Q1: fix bằng codex_personal:gpt-6.2-sol:medium
+- 2026-12-04 23:02 — Q1: codex_personal chạm giới hạn (quay lại sau ~13 phút) — chuyển người làm
+- 2026-12-04 23:02 — Q1: fix bằng codex_biz:gpt-6.2-sol:medium
+- 2026-12-04 23:16 — chưa đọc được % hạn mức Claude — đã chấm 2 lượt Claude trong 5 giờ, chuyển Codex Plus để chừa token cho người dùng
+- 2026-12-04 23:16 — codex_personal đã tới giờ đặt lại — nhận việc lại
+- 2026-12-04 23:19 — Q1: chấm bởi codex_personal:gpt-6.2-sol:low
+- 2026-12-04 23:19 — Q1: ghi 2 lỗi từ bản chấm vào LESSONS.md
+- 2026-12-04 23:19 — Q1: lượt 3 — GATE Q1: PASS  (26/26 mục đạt, 23:16:35); chấm: False
+- 2026-12-04 23:19 — Q1: VẪN TRƯỢT sau 2 lần sửa — DỪNG chuỗi, cần người xem (Q1_review.md, orch_baseline/Q1_gate.txt)
+- 2026-12-04 23:19 — BẮT ĐẦU chuỗi: F
+- 2026-12-04 23:19 — Q1: làm tiếp vòng dở bằng fix (không chụp snapshot lại)
+- 2026-12-04 23:19 — Q1: fix bằng codex_personal:gpt-6.2-sol:medium
+- 2026-12-04 23:36 — Q1: claude không chấm được — thử người kế
+- 2026-12-04 23:39 — Q1: chấm bởi codex_biz:gpt-6.2-sol:low
+- 2026-12-04 23:39 — Q1: ghi 2 lỗi từ bản chấm vào LESSONS.md
+- 2026-12-04 23:39 — Q1: lượt 1 — GATE Q1: PASS  (26/26 mục đạt, 23:36:29); chấm: False
+- 2026-12-04 23:39 — Q1: chạy fix
+- 2026-12-04 23:39 — Q1: fix bằng codex_personal:gpt-6.2-sol:medium
+- 2026-12-04 23:57 — Q1: claude không chấm được — thử người kế
+- 2026-12-05 00:01 — Q1: chấm bởi codex_biz:gpt-6.2-sol:low
+- 2026-12-05 00:01 — Q1: ghi 2 lỗi từ bản chấm vào LESSONS.md
+- 2026-12-05 00:01 — Q1: lượt 2 — GATE Q1: PASS  (26/26 mục đạt, 23:57:03); chấm: False
+- 2026-12-05 00:01 — Q1: chạy fix (bậc trên: fix2)
+- 2026-12-05 00:01 — Q1: fix bằng codex_personal:gpt-6.2-sol:medium
+- 2026-12-05 00:19 — chưa đọc được % hạn mức Claude — đã chấm 2 lượt Claude trong 5 giờ, chuyển Codex Plus để chừa token cho người dùng
+- 2026-12-05 00:23 — Q1: chấm bởi codex_biz:gpt-6.2-sol:low
+- 2026-12-05 00:23 — Q1: ghi 2 lỗi từ bản chấm vào LESSONS.md
+- 2026-12-05 00:23 — Q1: lượt 3 — GATE Q1: PASS  (26/26 mục đạt, 00:19:57); chấm: False
+- 2026-12-05 00:23 — Q1: VẪN TRƯỢT sau 2 lần sửa — DỪNG chuỗi, cần người xem (Q1_review.md, orch_baseline/Q1_gate.txt)
+- 2026-12-05 15:35 — Q1R: đã giao Business kiểm và sửa hai lỗi co-op còn lại. Không tìm thấy snapshot Q1 gốc; ảnh chụp Q1R là baseline mới, giữ nguyên toàn bộ việc Q1 đã làm. F chờ đối chiếu Q1 và bản chấm độc lập.
+- 2026-12-05 17:58 — Q1R chưa đạt chấm độc lập. Mở Q1S bằng Business để sửa vòng đời màn chết, chuyển hai chuỗi menu vào bảng dịch và kiểm hai đường tải menu. Q1S dùng snapshot riêng. Sau khi gate đạt, tiến trình sẽ tự giao chấm độc lập. F chờ bản chấm và đối chiếu phạm vi Q1.
+- 2026-12-05 18:12 — Q1S qua gate 19/19 và EditMode 165/165. Bản chấm xác nhận hai đường menu đạt nhưng còn kẹt khi màn chết bị thay lúc phiên bản cũ đang tắt. Đã giao Business sửa và kiểm ca thay GameObject, sau đó tự chấm lại.
+- 2026-12-05 18:59 — [phụ] BẮT ĐẦU chuỗi phụ: S5
+- 2026-12-05 18:59 — [phụ] S5: làm bằng codex_personal:gpt-6.2-sol:low
+- 2026-12-05 19:01 — [phụ] S5: XONG → Side/Q1_PHAM_VI_BAN_TICH_HOP.md
+- 2026-12-05 19:01 — [phụ] XONG chuỗi phụ
+- 2026-12-05 19:07 — Q1S kiểm thành công hai ca hủy lớp/canvas khi manager vẫn bật, EditMode 165/165 và gate 19/19. Bản chấm còn phát hiện nút Hồi sinh bị vô hiệu hóa có thể làm hiệu ứng lặp. Đã giao Business kiểm và sửa ca này, giữ gate. Đối chiếu tích hợp Q1 xong tại Side/Q1_PHAM_VI_BAN_TICH_HOP.md.
+- 2026-12-05 19:50 — Q1S · Bắt đầu điều phối · Tiếp tục Q1S từ bản chấm hiện có.
+- 2026-12-05 19:50 — Q1S · Đang sửa và kiểm Unity · Business · gpt-6.2-sol · lượt 1 · PID 13524
+- 2026-12-05 19:55 — Q1S · Đang kiểm cổng · Kiểm thay đổi và bằng chứng của Q1S.
+- 2026-12-05 19:55 — Q1S · Đang chấm độc lập · Plus · gpt-6.2-sol · lượt 1 · PID 1304
+- 2026-12-05 19:59 — Q1S: ghi 1 lỗi từ bản chấm vào LESSONS.md
+- 2026-12-05 19:59 — Q1S · Đang sửa và kiểm Unity · Business · gpt-6.2-sol · lượt 2 · PID 13276
+- 2026-12-05 20:06 — Q1S · Đang kiểm cổng · Kiểm thay đổi và bằng chứng của Q1S.
+- 2026-12-05 20:06 — Q1S · Đang chấm độc lập · Plus · gpt-6.2-sol · lượt 2 · PID 34468
+- 2026-12-05 20:09 — Q1S: ghi 1 lỗi từ bản chấm vào LESSONS.md
+- 2026-12-05 20:09 — Q1S · Đang sửa và kiểm Unity · Business · gpt-6.2-sol · lượt 3 · PID 24440
+- 2026-12-05 20:10 — Q1S · Đổi tài khoản · Business chạm giới hạn. Đang tìm tài khoản còn lượt.
+- 2026-12-05 20:10 — Q1S · Đang sửa và kiểm Unity · Plus · gpt-6.2-sol · lượt 3 · PID 28912
+- 2026-12-05 20:20 — Q1S · Đang kiểm cổng · Kiểm thay đổi và bằng chứng của Q1S.
+- 2026-12-05 20:20 — Q1S · Đang chấm độc lập · Claude · sonnet · lượt 3 · PID 32136
+- 2026-12-05 20:20 — Q1S · Thử lại bằng agent khác · Claude kết thúc nhưng chưa có kết quả hợp lệ.
+- 2026-12-05 20:20 — Q1S · Chờ hạn mức · Tự thử lại lúc 20:35:53
+- 2026-12-05 20:35 — Q1S · Đang chấm độc lập · Claude · sonnet · lượt 3 · PID 16592
+- 2026-12-05 20:36 — Q1S · Thử lại bằng agent khác · Claude kết thúc nhưng chưa có kết quả hợp lệ.
+- 2026-12-05 20:36 — Q1S · Chờ hạn mức · Tự thử lại lúc 20:40:42
+- 2026-12-05 20:40 — Q1S · Đang chấm độc lập · Business · gpt-6.2-sol · lượt 3 · PID 31088
+- 2026-12-05 20:40 — Q1S · Đổi tài khoản · Business chạm giới hạn. Đang tìm tài khoản còn lượt.
+- 2026-12-05 20:40 — Q1S · Chờ hạn mức · Tự thử lại lúc 20:51:09
+- 2026-12-05 20:51 — chưa đọc được % hạn mức Claude — đã chấm 2 lượt Claude trong 5 giờ, chuyển Codex Plus để chừa token cho người dùng
+- 2026-12-05 20:51 — Q1S · Chờ hạn mức · Tự thử lại lúc 21:06:09
+- 2026-12-05 21:06 — chưa đọc được % hạn mức Claude — đã chấm 2 lượt Claude trong 5 giờ, chuyển Codex Plus để chừa token cho người dùng
+- 2026-12-05 21:06 — Q1S · Chờ hạn mức · Tự thử lại lúc 21:10:58
+- 2026-12-05 21:10 — Q1S · Đang chấm độc lập · Business · gpt-6.2-sol · lượt 3 · PID 31856
+- 2026-12-05 21:12 — Q1S: ghi 1 lỗi từ bản chấm vào LESSONS.md
+- 2026-12-05 21:12 — Q1S · Đang sửa và kiểm Unity · Business · gpt-6.2-sol · lượt 4 · PID 32052
+- 2026-12-05 21:27 — Q1S · Đang kiểm cổng · Kiểm thay đổi và bằng chứng của Q1S.
+- 2026-12-05 21:27 — Q1S · Đang chấm độc lập · Plus · gpt-6.2-sol · lượt 4 · PID 37144
+- 2026-12-05 21:35 — Q1S: ghi 2 lỗi từ bản chấm vào LESSONS.md
+- 2026-12-05 21:35 — Q1S · Đang sửa và kiểm Unity · Business · gpt-6.2-sol · lượt 5 · PID 39076
+- 2026-12-05 21:46 — Q1S · Đang kiểm cổng · Kiểm thay đổi và bằng chứng của Q1S.
+- 2026-12-05 21:46 — Q1S · Đang chấm độc lập · Plus · gpt-6.2-sol · lượt 5 · PID 31752
+- 2026-12-05 21:50 — Q1S: ghi 2 lỗi từ bản chấm vào LESSONS.md
+- 2026-12-05 21:50 — Q1S · Đang sửa và kiểm Unity · Business · gpt-6.2-sol · lượt 6 · PID 32912
+- 2026-12-05 21:57 — Q1S · Đang kiểm cổng · Kiểm thay đổi và bằng chứng của Q1S.
+- 2026-12-05 21:57 — Q1S · Đang chấm độc lập · Plus · gpt-6.2-sol · lượt 6 · PID 22284
+- 2026-12-05 22:04 — Q1S: ghi 1 lỗi từ bản chấm vào LESSONS.md
+- 2026-12-05 22:04 — Q1S · Đang sửa và kiểm Unity · Business · gpt-6.2-sol · lượt 7 · PID 15884
+- 2026-12-05 22:04 — Q1S · Đổi tài khoản · Business chạm giới hạn. Đang tìm tài khoản còn lượt.
+- 2026-12-05 22:04 — Q1S · Đang sửa và kiểm Unity · Plus · gpt-6.2-sol · lượt 7 · PID 32656
+- 2026-12-05 22:05 — Q1S · Đổi tài khoản · Plus chạm giới hạn. Đang tìm tài khoản còn lượt.
+- 2026-12-05 22:05 — Q1S · Chờ hạn mức · Tự thử lại lúc 16:28:59
+
+- 2026-12-05 23:06 — Q1S · ĐÃ SỬA & ĐẠT · Tiếp nối từ lượt 7 Codex bằng Gemini 4 Hydrogen High: sửa raycast tổ tiên/đích trong DeathScreenManager.cs, 5/5 PLAYTEST Q1S PASS, EditMode 165/165, 0 Console errors, GATE Q1S PASS 19/19. Commit: 8f51e90.
+- 2026-12-05 23:16 — Q1+Q1R · CHỐT ĐỐI CHIẾU & COMMIT · Đối chiếu đủ phạm vi Q1/Q1R theo Side/Q1_PHAM_VI_BAN_TICH_HOP.md, commit tách sạch trước khi khởi chạy vòng cuối F.
+- 2026-12-06 13:42 — F · ĐẠT & CHỐT COMMIT · PLAYTEST FULL WIN (28/28), PLAYTEST FULL LOSE (16/16), F ML OK (5/5), NET COOP OLLIE FREED + LLM OK (22/22, Ollama qwen2.5:1.5b 4792 ms), Android APK + Device Simulator (ANDROID SMOKE OK 7/7, 45.5 FPS), Builds/Submit/ đã đóng gói, EditMode 165/165 Passed, Console 0 lỗi, GATE F PASS 27/27, F_review.md KẾT LUẬN: ĐẠT (fallback gemini-4-hydrogen-low sau khi codex_personal/codex_biz/claude hết lượt). Sẵn sàng sang U2 (người dùng chơi thử) -> R10.
+- 2026-12-08 14:52 — R10 · ĐÃ SỬA U2, BUILD LẠI GÓI NỘP & COMMIT · Bịt kín vách cầu thang hầm (Villa2_StairwellEastBulkhead + MainDoor seals), nâng 19 cửa phòng Door_V* khu hầm lên 2.52 m (21 mesh sao chép trong Assets/BlackwoodManor/Meshes/AsylumDoorways/), đi bộ khứ hồi WALK_ROUNDTRIP success=True, EditMode 165/165 Passed, Console 0 lỗi; build lại Windows, Linux Server + Docker image, Android APK, xóa bản build cũ/phụ, cập nhật Builds/Submit/ & CODE_REVIEW_GUIDE.md.

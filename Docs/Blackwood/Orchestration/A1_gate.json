@@ -1,0 +1,74 @@
+{
+  "allowed": [
+    "Assets/BlackwoodManor/Scripts/*",
+    "Assets/BlackwoodManor/Tests/Editor/*",
+    "Assets/BlackwoodManor/Editor/BlackwoodM0Builder.cs",
+    "Assets/BlackwoodManor/Editor/BlackwoodM0Playtest.cs",
+    "Assets/BlackwoodManor/Data/Configs/*",
+    "Assets/BlackwoodManor/Scenes/BW_Main.unity",
+    "Assets/BlackwoodManor/Prefabs/*",
+    "Assets/BlackwoodManor/Materials/*",
+    "Docker/*",
+    "Docs/Blackwood/AI_REPORT.md",
+    "Docs/Blackwood/Orchestration/A1_gemini_report.md",
+    "Docs/Blackwood/CHANGELOG.md",
+    "Docs/Blackwood/HUONG_DAN_CHOI.md"
+  ],
+  "forbidden": [
+    "Assets/BlackwoodManor/Scenes/Source/*",
+    "Assets/BlackwoodManor/Data/Story/BW_StorySpec_v11.asset",
+    "Assets/ThirdParty/*",
+    "Assets/Plugins/*",
+    "Assets/TextMesh Pro/*",
+    "Assets/BlackwoodManor/Scripts/Ghost/GhostAI.cs",
+    "Packages/*",
+    "ProjectSettings/*",
+    "Assets/BlackwoodManor/Data/Story/Children/*",
+    "Assets/BlackwoodManor/Scripts/Inventory/FlashlightItem.cs",
+    "Assets/BlackwoodManor/Scripts/Inventory/PlayerArmIK.cs"
+  ],
+  "ignore": [
+    "Assets/BlackwoodManor/Fonts/*SDF.asset",
+    "Tools/StoryLogic/bin/*",
+    "Tools/StoryLogic/obj/*",
+    "Tools/StoryLogic.Tests/bin/*",
+    "Tools/StoryLogic.Tests/obj/*",
+    "Builds/*"
+  ],
+  "must_change": [
+    "Assets/BlackwoodManor/Scripts/AI/HorrorDirector.cs",
+    "Docs/Blackwood/AI_REPORT.md",
+    "Assets/BlackwoodManor/Data/Configs/BW_AIConfig.asset",
+    "Docs/Blackwood/Orchestration/A1_gemini_report.md",
+    "Docs/Blackwood/CHANGELOG.md",
+    "Docs/Blackwood/HUONG_DAN_CHOI.md"
+  ],
+  "images": [
+    {
+      "glob": "Temp/Blackwood/a1/*.png",
+      "min": 4,
+      "fresh": [
+        "a1_ask_ollie.png",
+        "a1_llm_answer.png",
+        "a1_fallback.png",
+        "a1_ai_debug.png"
+      ]
+    }
+  ],
+  "report_md": {
+    "path": "Docs/Blackwood/Orchestration/A1_gemini_report.md",
+    "must_contain": [
+      "LLM OK",
+      "LLM FALLBACK OK",
+      "HorrorDirector",
+      "run_tests",
+      "Passed",
+      "DIRECTOR COOP"
+    ],
+    "must_not_match": [
+      "Failed: [1-9]",
+      "GameFlow[.]Set[(]",
+      "không (còn )?(có )?(tiêu chí|hạng mục) nào (bị )?bỏ sót"
+    ]
+  }
+}

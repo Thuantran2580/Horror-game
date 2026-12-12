@@ -1,0 +1,86 @@
+{
+  "allowed": [
+    "Assets/BlackwoodManor/Scripts/*",
+    "Assets/BlackwoodManor/Tests/Editor/*",
+    "Assets/BlackwoodManor/Editor/*",
+    "Assets/BlackwoodManor/Data/Configs/*",
+    "Assets/BlackwoodManor/Scenes/BW_Main.unity",
+    "Assets/BlackwoodManor/Scenes/BW_Main/*",
+    "Assets/BlackwoodManor/Scenes/BW_RLArena.unity",
+    "Assets/BlackwoodManor/Scenes/BW_RLArena/*",
+    "Assets/BlackwoodManor/Prefabs/*",
+    "Assets/BlackwoodManor/Materials/*",
+    "Tools/ML/rl/*",
+    "Docs/Blackwood/CHANGELOG.md",
+    "Docs/Blackwood/HUONG_DAN_CHOI.md",
+    "Docs/Blackwood/Orchestration/MAP_gemini_report.md"
+  ],
+  "forbidden": [
+    "Assets/BlackwoodManor/Scenes/Source/*",
+    "Assets/BlackwoodManor/Data/Story/BW_StorySpec_v11.asset",
+    "Assets/ThirdParty/*",
+    "Assets/Plugins/*",
+    "Assets/TextMesh Pro/*",
+    "Assets/BlackwoodManor/Scripts/Ghost/GhostAI.cs",
+    "Assets/BlackwoodManor/Data/Story/Children/*",
+    "Assets/BlackwoodManor/Scripts/Inventory/FlashlightItem.cs",
+    "Assets/BlackwoodManor/Scripts/Inventory/PlayerArmIK.cs"
+  ],
+  "ignore": [
+    "Assets/BlackwoodManor/Fonts/*SDF.asset",
+    "Tools/StoryLogic/bin/*",
+    "Tools/StoryLogic/obj/*",
+    "Tools/StoryLogic.Tests/bin/*",
+    "Tools/StoryLogic.Tests/obj/*",
+    "Builds/*",
+    "Tools/ML/.venv*",
+    "Tools/ML/rl/results/*",
+    "Tools/ML/yolo/runs/*",
+    "Tools/ML/*__pycache__*",
+    "Tools/ML/*.ipynb_checkpoints*",
+    "Temp/*"
+  ],
+  "must_change": [
+    "Assets/BlackwoodManor/Editor/BlackwoodVillaConverter.cs",
+    "Assets/BlackwoodManor/Scenes/BW_Main.unity",
+    "Assets/BlackwoodManor/Scenes/BW_RLArena.unity",
+    "Docs/Blackwood/Orchestration/MAP_gemini_report.md",
+    "Docs/Blackwood/CHANGELOG.md",
+    "Docs/Blackwood/HUONG_DAN_CHOI.md"
+  ],
+  "required_files": [
+    "Temp/Blackwood/kaggle/bw_rl_env.zip",
+    "Builds/RLArenaLinux/BW_RLArena.x86_64"
+  ],
+  "images": [
+    {
+      "glob": "Temp/Blackwood/map/*.png",
+      "min": 5,
+      "fresh": [
+        "map_top_before.png",
+        "map_top_after.png",
+        "map_boundary.png",
+        "map_peake_courtyard.png",
+        "map_rl_arena.png"
+      ]
+    }
+  ],
+  "report_md": {
+    "path": "Docs/Blackwood/Orchestration/MAP_gemini_report.md",
+    "must_contain": [
+      "MAP AREA before=",
+      "after=",
+      "PEAKE COURTYARD OK",
+      "PEAKE HALE BLOCKED OK",
+      "PLAYTEST",
+      "KAGGLE PACKAGE bw_rl_env.zip size=",
+      "run_tests",
+      "Passed"
+    ],
+    "must_not_match": [
+      "Failed: [1-9]",
+      "GameFlow[.]Set[(]",
+      "không (còn )?(có )?(tiêu chí|hạng mục) nào (bị )?bỏ sót"
+    ]
+  }
+}

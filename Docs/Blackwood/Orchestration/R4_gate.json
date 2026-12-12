@@ -1,0 +1,49 @@
+{
+  "allowed": [
+    "Assets/BlackwoodManor/Scripts/Story/*",
+    "Assets/BlackwoodManor/Tests/Editor/*",
+    "Assets/BlackwoodManor/Data/Configs/BW_StoryCampaign_B.asset",
+    "Assets/BlackwoodManor/Data/Configs/BW_StoryCampaign_B.asset.meta",
+    "Assets/BlackwoodManor/Data/Configs/BW_TextTable.asset",
+    "Assets/BlackwoodManor/Data/Story/*",
+    "Assets/BlackwoodManor/Editor/BlackwoodStoryImporter.cs",
+    "Assets/BlackwoodManor/Editor/BlackwoodM0Builder.cs",
+    "Assets/BlackwoodManor/Editor/BlackwoodM0Playtest.cs",
+    "Tools/StoryLogic/*",
+    "Tools/StoryLogic.Tests/*",
+    "Docs/Blackwood/Orchestration/R4_gemini_report.md"
+  ],
+  "forbidden": [
+    "*.unity",
+    "Assets/BlackwoodManor/Data/Story/BW_StorySpec_v11.asset",
+    "Assets/ThirdParty/*",
+    "Assets/Plugins/*",
+    "Assets/TextMesh Pro/*",
+    "Assets/BlackwoodManor/Scripts/Ghost/GhostAI.cs",
+    "Packages/*",
+    "ProjectSettings/*"
+  ],
+  "ignore": [
+    "Assets/BlackwoodManor/Fonts/*SDF.asset",
+    "Tools/Blender/*",
+    "Docs/Blackwood/Orchestration/B1_*",
+    "Tools/StoryLogic/bin/*", "Tools/StoryLogic/obj/*",
+    "Tools/StoryLogic.Tests/bin/*", "Tools/StoryLogic.Tests/obj/*"
+  ],
+  "must_change": [
+    "Assets/BlackwoodManor/Scripts/Story/*",
+    "Assets/BlackwoodManor/Tests/Editor/*",
+    "Docs/Blackwood/Orchestration/R4_gemini_report.md"
+  ],
+  "required_files": [
+    "Assets/BlackwoodManor/Scripts/Story/StoryCampaignConfig.cs",
+    "Assets/BlackwoodManor/Data/Configs/BW_StoryCampaign_B.asset",
+    "Assets/BlackwoodManor/Scripts/Story/BuildConfig.cs",
+    "Assets/BlackwoodManor/Scripts/Story/GameClock.cs"
+  ],
+  "report_md": {
+    "path": "Docs/Blackwood/Orchestration/R4_gemini_report.md",
+    "must_contain": ["run_tests", "dotnet test", "StoryCampaignConfig", "DayPeriod", "ownedCounters", "R5", "Passed"],
+    "must_not_match": ["Failed: [1-9]", "không (còn )?(có )?(tiêu chí|hạng mục) nào (bị )?bỏ sót"]
+  }
+}

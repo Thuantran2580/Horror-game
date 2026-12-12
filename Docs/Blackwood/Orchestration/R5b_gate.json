@@ -1,0 +1,67 @@
+{
+  "allowed": [
+    "Assets/BlackwoodManor/Scripts/Story/*",
+    "Assets/BlackwoodManor/Tests/Editor/*",
+    "Assets/BlackwoodManor/Editor/BlackwoodM0Builder.cs",
+    "Assets/BlackwoodManor/Editor/BlackwoodM0Playtest.cs",
+    "Assets/BlackwoodManor/Editor/BlackwoodPropTextures.cs",
+    "Assets/BlackwoodManor/Data/Configs/BW_TextTable.asset",
+    "Assets/BlackwoodManor/Models/*",
+    "Assets/BlackwoodManor/Textures/*",
+    "Assets/BlackwoodManor/Materials/*",
+    "Assets/BlackwoodManor/Prefabs/*",
+    "Assets/BlackwoodManor/Scenes/BW_Main.unity",
+    "Docs/Blackwood/Orchestration/R5b_gemini_report.md"
+  ],
+  "forbidden": [
+    "Assets/BlackwoodManor/Scenes/Source/*",
+    "Assets/BlackwoodManor/Data/Story/BW_StorySpec_v11.asset",
+    "Assets/ThirdParty/*",
+    "Assets/Plugins/*",
+    "Assets/TextMesh Pro/*",
+    "Assets/BlackwoodManor/Scripts/Ghost/GhostAI.cs",
+    "Packages/*",
+    "ProjectSettings/*"
+  ],
+  "ignore": [
+    "Assets/BlackwoodManor/Fonts/*SDF.asset",
+    "Tools/StoryLogic/bin/*",
+    "Tools/StoryLogic/obj/*",
+    "Tools/StoryLogic.Tests/bin/*",
+    "Tools/StoryLogic.Tests/obj/*"
+  ],
+  "must_change": [
+    "Assets/BlackwoodManor/Scenes/BW_Main.unity",
+    "Assets/BlackwoodManor/Editor/BlackwoodPropTextures.cs",
+    "Docs/Blackwood/Orchestration/R5b_gemini_report.md"
+  ],
+  "images": [
+    {
+      "glob": "Temp/Blackwood/r5b/*.png",
+      "min": 5,
+      "fresh": [
+        "r5b_boat_day.png",
+        "r5b_wisp_night.png",
+        "r5b_calm.png",
+        "r5b_freed.png",
+        "r5b_hud.png"
+      ]
+    }
+  ],
+  "report_md": {
+    "path": "Docs/Blackwood/Orchestration/R5b_gemini_report.md",
+    "must_contain": [
+      "OLLIE FREED",
+      "BW_WoodenBoat",
+      "M_BW_Terracotta",
+      "run_tests",
+      "Passed",
+      "slot 2"
+    ],
+    "must_not_match": [
+      "Failed: [1-9]",
+      "GameFlow[.]Set[(]",
+      "không (còn )?(có )?(tiêu chí|hạng mục) nào (bị )?bỏ sót"
+    ]
+  }
+}

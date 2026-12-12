@@ -1,0 +1,96 @@
+{
+  "allowed": [
+    "Assets/BlackwoodManor/Scripts/*",
+    "Assets/BlackwoodManor/Tests/Editor/*",
+    "Assets/BlackwoodManor/ML/*",
+    "Assets/BlackwoodManor/Editor/*",
+    "Assets/BlackwoodManor/Data/Configs/*",
+    "Assets/BlackwoodManor/Scenes/BW_Main.unity",
+    "Assets/BlackwoodManor/Prefabs/*",
+    "Tools/ML/*",
+    "Docs/Blackwood/AI_REPORT.md",
+    "Docs/Blackwood/CHANGELOG.md",
+    "Docs/Blackwood/HUONG_DAN_CHOI.md",
+    "Assets/BlackwoodManor/Scenes/BW_RLArena.unity",
+    "Assets/BlackwoodManor/Scenes/BW_RLArena.unity.meta",
+    "Packages/manifest.json",
+    "Packages/packages-lock.json",
+    "ProjectSettings/*",
+    "Docs/Blackwood/Orchestration/RL1_gemini_report.md"
+  ],
+  "forbidden": [
+    "Assets/BlackwoodManor/Scenes/Source/*",
+    "Assets/BlackwoodManor/Data/Story/BW_StorySpec_v11.asset",
+    "Assets/ThirdParty/*",
+    "Assets/Plugins/*",
+    "Assets/TextMesh Pro/*",
+    "Assets/BlackwoodManor/Scripts/Ghost/GhostAI.cs",
+    "Assets/BlackwoodManor/Data/Story/Children/*",
+    "Assets/BlackwoodManor/Scripts/Inventory/FlashlightItem.cs",
+    "Assets/BlackwoodManor/Scripts/Inventory/PlayerArmIK.cs"
+  ],
+  "ignore": [
+    "Assets/BlackwoodManor/Fonts/*SDF.asset",
+    "Tools/StoryLogic/bin/*",
+    "Tools/StoryLogic/obj/*",
+    "Tools/StoryLogic.Tests/bin/*",
+    "Tools/StoryLogic.Tests/obj/*",
+    "Builds/*",
+    "Tools/ML/.venv*",
+    "Tools/ML/rl/results/*",
+    "Tools/ML/yolo/runs/*",
+    "Tools/ML/*__pycache__*",
+    "Tools/ML/*.ipynb_checkpoints*",
+    "Temp/*"
+  ],
+  "must_change": [
+    "Packages/manifest.json",
+    "Assets/BlackwoodManor/Scenes/BW_RLArena.unity",
+    "Assets/BlackwoodManor/Scripts/AI/RL/PeakeAgent.cs",
+    "Assets/BlackwoodManor/Scripts/AI/RL/RunnerBot.cs",
+    "Assets/BlackwoodManor/Data/Configs/BW_RLConfig.asset",
+    "Tools/ML/rl/peake_ppo.yaml",
+    "Tools/ML/rl/train_peake.ps1",
+    "Tools/ML/rl/requirements.txt",
+    "Docs/Blackwood/Orchestration/RL1_gemini_report.md",
+    "Docs/Blackwood/CHANGELOG.md",
+    "Docs/Blackwood/HUONG_DAN_CHOI.md"
+  ],
+  "required_files": [
+    "Builds/RLArena/BW_RLArena.exe",
+    "Tools/ML/rl/train_peake.ps1",
+    "Temp/Blackwood/kaggle/bw_rl_env.zip",
+    "Builds/RLArenaLinux/BW_RLArena.x86_64"
+  ],
+  "images": [
+    {
+      "glob": "Temp/Blackwood/rl1/*.png",
+      "min": 3,
+      "fresh": [
+        "rl1_arena_top.png",
+        "rl1_agent_play.png",
+        "rl1_smoke_reward.png"
+      ]
+    }
+  ],
+  "report_md": {
+    "path": "Docs/Blackwood/Orchestration/RL1_gemini_report.md",
+    "must_contain": [
+      "KAGGLE PACKAGE bw_rl_env.zip size=",
+      "RL SMOKE reward_start=",
+      "reward_end=",
+      "RL STEPS_PER_SEC=",
+      "com.unity.ml-agents",
+      "mlagents",
+      "train_peake.ps1",
+      "max_steps",
+      "run_tests",
+      "Passed"
+    ],
+    "must_not_match": [
+      "Failed: [1-9]",
+      "GameFlow[.]Set[(]",
+      "không (còn )?(có )?(tiêu chí|hạng mục) nào (bị )?bỏ sót"
+    ]
+  }
+}

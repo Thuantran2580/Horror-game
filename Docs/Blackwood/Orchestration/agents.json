@@ -1,0 +1,14 @@
+{
+  "round": "Q1",
+  "phase": "DỪNG ở Q1 — cần người xem AUTO_LOG.md",
+  "planner_task": "Chuỗi tự động: MAP → RL1b → YL1 → Kaggle → N2 → N3 → M1 → A1 → RL2 → YL2 → F",
+  "executor_task": "MAP: sửa theo cổng (lượt fix)",
+  "executor_conversation": "ce604c41-a693-4554-8f26-4edcd425cd4f",
+  "executor_model": "Gemini Hydrogen High",
+  "reviewer_task": "Chấm MAP (Codex Plus khi Gemini xong)",
+  "reviewer_status": "",
+  "reviewer_model": "Claude Sonnet (chấm vòng Codex làm)",
+  "reviewer_conversation": "",
+  "lanes": [],
+  "executor": "gemini"
+}

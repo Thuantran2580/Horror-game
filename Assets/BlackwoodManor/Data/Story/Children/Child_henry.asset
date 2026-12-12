@@ -1,0 +1,107 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: cbb73616a2db2284083da6bc79adaae1, type: 3}
+  m_Name: Child_henry
+  m_EditorClassIdentifier: Assembly-CSharp::Blackwood.Story.StoryChildAsset
+  key: henry
+  fullName: Henry
+  shortName: Henry
+  element: Kim
+  zone: lau2
+  age: 11
+  trait: "anh c\u1EA3, m\xEA \u0111\u1ED3ng h\u1ED3, s\u1EE3 b\xF3ng t\u1ED1i"
+  deathDate: "22/12 (\u0111\xF4ng ch\xED)"
+  death: "Nghi l\u1EC5 ph\u1EA3i ho\xE0n t\u1EA5t l\xFAc n\u1EEDa \u0111\xEAm theo
+    chi\u1EBFc \u0111\u1ED3ng h\u1ED3 l\u1EDBn \u1EDF t\u1EA7ng 2. Henry tr\xE8o
+    v\xE0o trong \u0111\u1ED3ng h\u1ED3 ch\u1EB7n b\xE1nh r\u0103ng, b\u1ECB nghi\u1EBFn
+    ch\u1EBFt \u0111\xFAng l\xFAc chu\xF4ng \u0111i\u1EC3m m\u01B0\u1EDDi hai."
+  savedFor: all
+  look: "\u0111\u1ED1m s\xE1ng tr\u1EAFng b\u1EA1c, \u0111\u1EC1u \u0111\u1EB7n s\xE1ng
+    l\xEAn t\u1ED1i xu\u1ED1ng theo ti\u1EBFng t\xEDch t\u1EAFc"
+  clues:
+  - where: "Nh\u1EADt k\xFD b\xE0 Peake, trang 22/12 \u2014 Ph\xF2ng Gia Nh\xE2n"
+    zone: lau2
+    star: 1
+    nightOnly: 0
+    reveals: "Henry tr\xE8o v\xE0o \u0111\u1ED3ng h\u1ED3 \u0111\u1EC3 ch\u1EB7n
+      nghi l\u1EC5, ch\u1EBFt l\xFAc n\u1EEDa \u0111\xEAm."
+    coopReader: 
+  - where: "B\xE1nh r\u0103ng d\xEDnh m\xE1u trong th\xE2n \u0111\u1ED3ng h\u1ED3
+      l\u1EDBn \u2014 h\xE0nh lang t\u1EA7ng 2"
+    zone: lau2
+    star: 0
+    nightOnly: 0
+    reveals: "N\u01A1i em ch\u1EBFt."
+    coopReader: 
+  - where: "Ghi ch\xFA c\u1EE7a s\u01A1 Agnes \u2014 Ph\xF2ng Tr\u1EBB Em"
+    zone: lau2
+    star: 1
+    nightOnly: 0
+    reveals: "\"Henry s\u1EE3 t\u1ED1i. M\u1ED7i \u0111\xEAm ph\u1EA3i \u0111\u1EC3
+      cho n\xF3 m\u1ED9t c\xE2y n\u1EBFn.\""
+    coopReader: 
+  - where: "S\u1ED5 tay v\u1EBD b\xE1nh r\u0103ng c\u1EE7a Henry \u2014 Th\u01B0
+      Vi\u1EC7n"
+    zone: lau2
+    star: 0
+    nightOnly: 1
+    reveals: "\"N\u1EBFu \u0111\u1ED3ng h\u1ED3 kh\xF4ng \u0111i\u1EC3m m\u01B0\u1EDDi
+      hai, nghi l\u1EC5 kh\xF4ng th\xE0nh.\" (ch\u1EEF \u1EA9n)"
+    coopReader: Evelyn
+  dream: "(g\xF3c nh\xECn c\u1EE7a em) Trong ru\u1ED9t \u0111\u1ED3ng h\u1ED3, b\xE1nh
+    r\u0103ng si\u1EBFt d\u1EA7n. Em \u0111\u1EBFm ti\u1EBFng chu\xF4ng, g\u1ECDi
+    t\xEAn t\u1EEBng \u0111\u1EE9a em."
+  relic:
+    name: "\u0110\u1ED3ng h\u1ED3 b\u1ECF t\xFAi b\u1EA1c"
+    where: "k\u1EB9t trong b\xE1nh r\u0103ng \u0111\u1ED3ng h\u1ED3 l\u1EDBn"
+    zone: lau2
+    when: day
+    why: "ban ng\xE0y con l\u1EAFc \u0111\u1EE9ng y\xEAn m\u1EDBi g\u1EE1 ra \u0111\u01B0\u1EE3c"
+  counter:
+    name: "C\xE2y n\u1EBFn c\u1EE7a s\u01A1 Agnes"
+    element: "H\u1ECFa"
+    where: "h\u1ED9p n\u1EBFn trong Ph\xF2ng Tr\u1EBB Em, t\u1EA7ng 2"
+    zone: lau2
+    effect: "\u0111\u1ED1m s\xE1ng th\xF4i nh\u1EA5p nh\xE1y tr\u01B0\u1EDBc ng\u1ECDn
+      l\u1EEDa, s\xE1ng \u0111\u1EC1u v\xE0 \u0111\u1EE9ng y\xEAn 30 gi\xE2y"
+  action: "ban \u0111\xEAm th\u1EAFp n\u1EBFn tr\u01B0\u1EDBc \u0111\u1ED3ng h\u1ED3
+    l\u1EDBn, l\xEAn d\xE2y chi\u1EBFc \u0111\u1ED3ng h\u1ED3 b\u1ECF t\xFAi cho
+    ch\u1EA1y l\u1EA1i r\u1ED3i \u0111\u1EB7t v\xE0o \u0111\u1ED1m s\xE1ng: \"Kh\xF4ng
+    c\u1EA7n ch\u1EB7n n\u1EEFa. M\u1ECDi ng\u01B0\u1EDDi \u0111\u01B0\u1EE3c v\u1EC1
+    r\u1ED3i.\""
+  help: "\u0111\u1ED3ng h\u1ED3 l\u1EDBn ng\u1EEBng \u0111i\u1EC3m chu\xF4ng n\xEAn
+    B\xE0 Peake th\xF4i b\u1ECB g\u1ECDi l\xEAn t\u1EA7ng 2; Henry cho bi\u1EBFt
+    5 d\u1EA5u \u1EA5n tr\xEAn c\u1EEDa S\u1EA3nh T\u1EBF s\u1EBD t\u1EAFt khi c\xE1c
+    em s\u1EB5n s\xE0ng"
+  wish:
+    desire: "\u0111\xE3 h\u1EE9a v\u1EDBi Ollie s\u1EBD \u0111\u01B0a c\u1EA3 nh\xF3m
+      ra bi\u1EC3n"
+    item: "V\u1ECF \u1ED1c bi\u1EC3n"
+    where: "Henry \u0111\u01B0a khi \u0111\u01B0\u1EE3c gi\u1EA3i tr\xF3i (t\u1EA7ng
+      2)"
+    zone: lau2
+    toWhom: "\u0111\u01B0a cho Ollie \xE1p v\xE0o tai nghe ti\u1EBFng s\xF3ng"
+  finalAction: "h\xE3m th\u1EDDi gian l\u1EA1i, l\xE0m con qu\u1EF7 ch\u1EADm nh\u01B0
+    trong m\u01A1"
+  appear: "ban \u0111\xEAm, \u0111\u1ED1m s\xE1ng \u0111\u1EE9ng tr\u01B0\u1EDBc
+    chi\u1EBFc \u0111\u1ED3ng h\u1ED3 l\u1EDBn \u1EDF t\u1EA7ng 2; tr\u01B0\u1EDBc
+    khi chu\xF4ng \u0111i\u1EC3m, em nh\u1EA5p nh\xE1y nhanh \u0111\u1EC3 b\xE1o
+    ng\u01B0\u1EDDi ch\u01A1i tr\u1ED1n"
+  wisp: "tr\u1EAFng b\u1EA1c"
+  monster: peake
+  lines:
+  - "S\u1EAFp m\u01B0\u1EDDi hai gi\u1EDD\u2026 s\u1EAFp r\u1ED3i\u2026"
+  - "Chu\xF4ng s\u1EAFp \u0111i\u1EC3m. B\xE0 Peake s\u1EBD l\xEAn \u0111\xE2y. Tr\u1ED1n
+    \u0111i!"
+  - "\u0110\u1ED3ng h\u1ED3 c\u1EE7a b\u1ED1\u2026 n\xF3 ch\u1EA1y l\u1EA1i r\u1ED3i."
+  - "T\u1EDB h\u1EE9a v\u1EDBi Ollie\u2026 c\u1EA3 nh\xF3m s\u1EBD ra bi\u1EC3n."
+  - "Kh\xF4ng ai b\u1ECB b\u1ECF l\u1EA1i."

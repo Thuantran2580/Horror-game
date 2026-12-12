@@ -1,0 +1,435 @@
+{
+  "split_method": "grouped_by_run_id_and_room",
+  "groups_total": 88,
+  "splits": {
+    "train": 9584,
+    "val": 1213,
+    "test": 1203
+  },
+  "background_images": {
+    "train": 952,
+    "val": 124,
+    "test": 102
+  },
+  "boxes_per_split": {
+    "train": {
+      "peake": 2657,
+      "wisp": 1603,
+      "pickup": 2501,
+      "hiding_spot": 820,
+      "door": 7508
+    },
+    "val": {
+      "peake": 309,
+      "wisp": 83,
+      "pickup": 294,
+      "hiding_spot": 91,
+      "door": 999
+    },
+    "test": {
+      "peake": 274,
+      "wisp": 492,
+      "pickup": 370,
+      "hiding_spot": 44,
+      "door": 638
+    }
+  },
+  "images_per_class": {
+    "train": {
+      "peake": 2657,
+      "wisp": 1603,
+      "pickup": 2050,
+      "hiding_spot": 748,
+      "door": 5261
+    },
+    "val": {
+      "peake": 309,
+      "wisp": 83,
+      "pickup": 239,
+      "hiding_spot": 90,
+      "door": 729
+    },
+    "test": {
+      "peake": 274,
+      "wisp": 492,
+      "pickup": 277,
+      "hiding_spot": 41,
+      "door": 488
+    }
+  },
+  "groups": {
+    "train": [
+      [
+        "1_Evelyn_day",
+        "Room_CauThang"
+      ],
+      [
+        "1_Evelyn_day",
+        "Room_GiaNhan"
+      ],
+      [
+        "1_Evelyn_day",
+        "Room_KhachTro"
+      ],
+      [
+        "1_Evelyn_day",
+        "Room_NguChuNhan"
+      ],
+      [
+        "1_Evelyn_day",
+        "Room_NhaBep"
+      ],
+      [
+        "1_Evelyn_day",
+        "Room_PhongKhach"
+      ],
+      [
+        "1_Evelyn_day",
+        "Room_PhongTho"
+      ],
+      [
+        "1_Evelyn_day",
+        "Room_SanhChinh"
+      ],
+      [
+        "1_Evelyn_day",
+        "Room_SanhTe"
+      ],
+      [
+        "1_Evelyn_day",
+        "Room_XaLim"
+      ],
+      [
+        "1_Evelyn_day",
+        "courtyard_north"
+      ],
+      [
+        "1_Evelyn_day",
+        "courtyard_south"
+      ],
+      [
+        "1_Evelyn_day",
+        "hale_basement_collapse"
+      ],
+      [
+        "1_Evelyn_day",
+        "hale_basement_landing"
+      ],
+      [
+        "1_Evelyn_day",
+        "hale_basement_morgue"
+      ],
+      [
+        "1_Evelyn_day",
+        "porch"
+      ],
+      [
+        "2_Evelyn_night2",
+        "Room_CauThang"
+      ],
+      [
+        "2_Evelyn_night2",
+        "Room_GiaNhan"
+      ],
+      [
+        "2_Evelyn_night2",
+        "Room_HanhLangVong"
+      ],
+      [
+        "2_Evelyn_night2",
+        "Room_KhachTro"
+      ],
+      [
+        "2_Evelyn_night2",
+        "Room_NguChuNhan"
+      ],
+      [
+        "2_Evelyn_night2",
+        "Room_NhaBep"
+      ],
+      [
+        "2_Evelyn_night2",
+        "Room_PhongTho"
+      ],
+      [
+        "2_Evelyn_night2",
+        "Room_SanhChinh"
+      ],
+      [
+        "2_Evelyn_night2",
+        "Room_SanhTe"
+      ],
+      [
+        "2_Evelyn_night2",
+        "Room_ThuVien"
+      ],
+      [
+        "2_Evelyn_night2",
+        "Room_TreEm"
+      ],
+      [
+        "2_Evelyn_night2",
+        "Room_XaLim"
+      ],
+      [
+        "2_Evelyn_night2",
+        "courtyard_north"
+      ],
+      [
+        "2_Evelyn_night2",
+        "courtyard_south"
+      ],
+      [
+        "2_Evelyn_night2",
+        "courtyard_well"
+      ],
+      [
+        "2_Evelyn_night2",
+        "hale"
+      ],
+      [
+        "2_Evelyn_night2",
+        "hale_basement_collapse"
+      ],
+      [
+        "2_Evelyn_night2",
+        "hale_basement_landing"
+      ],
+      [
+        "2_Evelyn_night2",
+        "hale_basement_morgue"
+      ],
+      [
+        "2_Evelyn_night2",
+        "porch"
+      ],
+      [
+        "3_Alex_day",
+        "Room_CauThang"
+      ],
+      [
+        "3_Alex_day",
+        "Room_GiaNhan"
+      ],
+      [
+        "3_Alex_day",
+        "Room_HanhLangVong"
+      ],
+      [
+        "3_Alex_day",
+        "Room_KhachTro"
+      ],
+      [
+        "3_Alex_day",
+        "Room_NhaBep"
+      ],
+      [
+        "3_Alex_day",
+        "Room_PhongTho"
+      ],
+      [
+        "3_Alex_day",
+        "Room_SanhChinh"
+      ],
+      [
+        "3_Alex_day",
+        "Room_SanhTe"
+      ],
+      [
+        "3_Alex_day",
+        "Room_ThuVien"
+      ],
+      [
+        "3_Alex_day",
+        "Room_TreEm"
+      ],
+      [
+        "3_Alex_day",
+        "Room_XaLim"
+      ],
+      [
+        "3_Alex_day",
+        "courtyard_north"
+      ],
+      [
+        "3_Alex_day",
+        "courtyard_south"
+      ],
+      [
+        "3_Alex_day",
+        "hale"
+      ],
+      [
+        "3_Alex_day",
+        "hale_basement_collapse"
+      ],
+      [
+        "3_Alex_day",
+        "hale_basement_landing"
+      ],
+      [
+        "3_Alex_day",
+        "porch"
+      ],
+      [
+        "4_Alex_night2",
+        "Room_CauThang"
+      ],
+      [
+        "4_Alex_night2",
+        "Room_GiaNhan"
+      ],
+      [
+        "4_Alex_night2",
+        "Room_HanhLangVong"
+      ],
+      [
+        "4_Alex_night2",
+        "Room_PhongKhach"
+      ],
+      [
+        "4_Alex_night2",
+        "Room_PhongLamViec"
+      ],
+      [
+        "4_Alex_night2",
+        "Room_PhongTho"
+      ],
+      [
+        "4_Alex_night2",
+        "Room_SanhChinh"
+      ],
+      [
+        "4_Alex_night2",
+        "Room_SanhTe"
+      ],
+      [
+        "4_Alex_night2",
+        "Room_ThuVien"
+      ],
+      [
+        "4_Alex_night2",
+        "Room_TreEm"
+      ],
+      [
+        "4_Alex_night2",
+        "Room_XaLim"
+      ],
+      [
+        "4_Alex_night2",
+        "courtyard_north"
+      ],
+      [
+        "4_Alex_night2",
+        "courtyard_south"
+      ],
+      [
+        "4_Alex_night2",
+        "courtyard_well"
+      ],
+      [
+        "4_Alex_night2",
+        "hale"
+      ],
+      [
+        "4_Alex_night2",
+        "hale_basement_collapse"
+      ],
+      [
+        "4_Alex_night2",
+        "hale_basement_landing"
+      ],
+      [
+        "4_Alex_night2",
+        "hale_basement_morgue"
+      ],
+      [
+        "4_Alex_night2",
+        "porch"
+      ]
+    ],
+    "val": [
+      [
+        "1_Evelyn_day",
+        "Room_HanhLangVong"
+      ],
+      [
+        "1_Evelyn_day",
+        "Room_PhongLamViec"
+      ],
+      [
+        "1_Evelyn_day",
+        "Room_TreEm"
+      ],
+      [
+        "1_Evelyn_day",
+        "hale"
+      ],
+      [
+        "2_Evelyn_night2",
+        "Room_PhongKhach"
+      ],
+      [
+        "2_Evelyn_night2",
+        "Room_PhongLamViec"
+      ],
+      [
+        "3_Alex_day",
+        "courtyard_well"
+      ],
+      [
+        "3_Alex_day",
+        "hale_basement_morgue"
+      ],
+      [
+        "4_Alex_night2",
+        "Room_KhachTro"
+      ],
+      [
+        "4_Alex_night2",
+        "Room_NguChuNhan"
+      ]
+    ],
+    "test": [
+      [
+        "1_Evelyn_day",
+        "Room_ThuVien"
+      ],
+      [
+        "1_Evelyn_day",
+        "courtyard_well"
+      ],
+      [
+        "3_Alex_day",
+        "Room_NguChuNhan"
+      ],
+      [
+        "3_Alex_day",
+        "Room_PhongKhach"
+      ],
+      [
+        "3_Alex_day",
+        "Room_PhongLamViec"
+      ],
+      [
+        "4_Alex_night2",
+        "Room_NhaBep"
+      ]
+    ]
+  },
+  "total_images": 12000,
+  "total_boxes_per_class": {
+    "peake": 3240,
+    "wisp": 2178,
+    "pickup": 3165,
+    "hiding_spot": 955,
+    "door": 9145
+  },
+  "total_images_per_class": {
+    "peake": 3240,
+    "wisp": 2178,
+    "pickup": 2566,
+    "hiding_spot": 879,
+    "door": 6478
+  }
+}

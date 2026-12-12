@@ -1,0 +1,64 @@
+{
+  "allowed": [
+    "Assets/BlackwoodManor/Scripts/UI/*",
+    "Assets/BlackwoodManor/Scripts/Story/*",
+    "Assets/BlackwoodManor/Scripts/Core/BlackwoodHUD.cs",
+    "Assets/BlackwoodManor/Scripts/Core/*",
+    "Assets/BlackwoodManor/Data/Configs/BW_TextTable.asset",
+    "Assets/BlackwoodManor/Textures/UI/*",
+    "Assets/BlackwoodManor/Scenes/BW_Main.unity",
+    "Assets/BlackwoodManor/Editor/BlackwoodM0Builder.cs",
+    "Docs/Blackwood/Orchestration/UI1_gemini_report.md"
+  ],
+  "forbidden": [
+    "Assets/BlackwoodManor/Scenes/Source/*",
+    "Assets/BlackwoodManor/Data/Story/BW_StorySpec_v11.asset",
+    "Assets/ThirdParty/*",
+    "Assets/Plugins/*",
+    "Assets/TextMesh Pro/*",
+    "Assets/BlackwoodManor/Scripts/Ghost/GhostAI.cs",
+    "Packages/*",
+    "ProjectSettings/*",
+    "Assets/BlackwoodManor/Scripts/Items/FlashlightItem.cs",
+    "Assets/BlackwoodManor/Scripts/Player/PlayerArmIK.cs"
+  ],
+  "ignore": [
+    "Assets/BlackwoodManor/Fonts/*SDF.asset",
+    "Tools/StoryLogic/bin/*",
+    "Tools/StoryLogic/obj/*",
+    "Tools/StoryLogic.Tests/bin/*",
+    "Tools/StoryLogic.Tests/obj/*"
+  ],
+  "must_change": [
+    "Assets/BlackwoodManor/Scripts/UI/UIKit.cs",
+    "Docs/Blackwood/Orchestration/UI1_gemini_report.md"
+  ],
+  "images": [
+    {
+      "glob": "Temp/Blackwood/ui1/*.png",
+      "min": 5,
+      "fresh": [
+        "ui1_hud_day.png",
+        "ui1_hud_night.png",
+        "ui1_calendar.png",
+        "ui1_death.png",
+        "ui1_pause.png"
+      ]
+    }
+  ],
+  "report_md": {
+    "path": "Docs/Blackwood/Orchestration/UI1_gemini_report.md",
+    "must_contain": [
+      "UIKit",
+      "BW_TextTable",
+      "run_tests",
+      "Passed",
+      "slot 2"
+    ],
+    "must_not_match": [
+      "Failed: [1-9]",
+      "GameFlow[.]Set[(]",
+      "không (còn )?(có )?(tiêu chí|hạng mục) nào (bị )?bỏ sót"
+    ]
+  }
+}

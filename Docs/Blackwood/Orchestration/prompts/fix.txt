@@ -1,0 +1,7 @@
+You are the EXECUTOR continuing round {R} of the Blackwood pipeline. Workspace: D:\github\Fork\refactored-adventure (Unity 6, unityMCP connected).
+The independent review Docs/Blackwood/Orchestration/{R}_review.md says KHÔNG ĐẠT (or the gate printed FAIL: see Temp/Blackwood/orch_baseline/{R}_gate.txt).
+Read GEMINI.md, CLAUDE.md, .agents/skills/unity-mcp-workflow/SKILL.md, Docs/Blackwood/Orchestration/LESSONS.md, {R}_plan.md, {R}_gemini_report.md and {R}_review.md.
+Fix EVERY item under "Lỗi cần sửa" and every FAIL line of the gate — nothing else. Same hard rules as the original round (only slot 2, no GameFlow.Set, no commit, no converter, no ThirdParty/Source scenes/GhostAI/FlashlightItem/PlayerArmIK, back up/restore Editor PlayerPrefs before any ending).
+Re-take any screenshot whose content changed, open it and describe it. Stop Play, read_console 0 errors, EditMode Blackwood.Tests Failed = 0, revert SDF fonts Unity rewrote.
+Run python -I -X utf8 Tools/Orchestration/orch_gate.py check {R} until PASS.
+Append a section "## Sửa theo bản chấm" to {R}_gemini_report.md listing each fix with file:line, paste the final gate output, then print a 5-line summary. Write in Vietnamese.

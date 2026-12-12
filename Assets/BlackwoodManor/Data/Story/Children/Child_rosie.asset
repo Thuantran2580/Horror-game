@@ -1,0 +1,101 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: cbb73616a2db2284083da6bc79adaae1, type: 3}
+  m_Name: Child_rosie
+  m_EditorClassIdentifier: Assembly-CSharp::Blackwood.Story.StoryChildAsset
+  key: rosie
+  fullName: Rosalind "Rosie"
+  shortName: Rosie
+  element: "H\u1ECFa"
+  zone: ngoai
+  age: 8
+  trait: "gan d\u1EA1, lu\xF4n mang theo \u0111\xE8n l\u1ED3ng"
+  deathDate: 20/12
+  death: "Rosie l\xE9n mang \u0111\xE8n l\u1ED3ng v\xE0 ch\u0103n ra r\u1EEBng cho
+    Annie. B\u1ECB b\u1EAFt qu\u1EA3 tang, b\u1ECB thi\xEAu tr\xEAn \u0111\u1ED1ng
+    l\u1EEDa sau Nh\xE0 Hale."
+  savedFor: annie
+  look: "\u0111\u1ED1m s\xE1ng m\xE0u cam, t\xE0n l\u1EEDa nh\u1ECF bay quanh, c\xF3
+    m\xF9i kh\xF3i"
+  clues:
+  - where: "Nh\u1EADt k\xFD b\xE0 Peake, trang 20/12 \u2014 kho d\u1EE5ng c\u1EE5"
+    zone: ngoai
+    star: 1
+    nightOnly: 0
+    reveals: "Rosie mang \u0111\xE8n v\xE0 ch\u0103n ra r\u1EEBng cho Annie; b\u1ECB
+      thi\xEAu, em xin n\u01B0\u1EDBc."
+    coopReader: 
+  - where: "\u0110\u1ED1ng tro v\xE0 c\u1ECDc ch\xE1y \u2014 sau Nh\xE0 Hale"
+    zone: ngoai
+    star: 0
+    nightOnly: 0
+    reveals: "N\u01A1i em ch\u1EBFt."
+    coopReader: 
+  - where: "H\xECnh v\u1EBD than tr\xEAn v\xE1ch gi\u1EBFng \u2014 gi\u1EEFa s\xE2n"
+    zone: ngoai
+    star: 1
+    nightOnly: 0
+    reveals: "M\u1ED9t b\xE9 g\xE1i \u0111\u1EE9ng d\u01B0\u1EDBi m\u01B0a, c\u01B0\u1EDDi.
+      \"Rosie th\xEDch m\u01B0a.\""
+    coopReader: 
+  - where: "Chi\u1EBFc \u0111\xE8n l\u1ED3ng v\u1EE1 \u2014 b\xE3i tro"
+    zone: ngoai
+    star: 0
+    nightOnly: 1
+    reveals: "Ban \u0111\xEAm \u0111\xE8n t\u1EF1 s\xE1ng l\u1EDD m\u1EDD: n\u01A1i
+      h\u1ED3n em quay v\u1EC1."
+    coopReader: Evelyn
+  dream: "(g\xF3c nh\xECn c\u1EE7a em) B\u1ECB tr\xF3i tr\xEAn \u0111\u1ED1ng c\u1EE7i,
+    l\u1EEDa li\u1EBFm ch\xE2n. Em xin n\u01B0\u1EDBc. M\u01B0a \u0111\u1ED5 xu\u1ED1ng,
+    nh\u01B0ng \u0111\xE3 qu\xE1 mu\u1ED9n."
+  relic:
+    name: "Ruy b\u0103ng \u0111\u1ECF ch\xE1y s\xE9m"
+    where: "trong \u0111\u1ED1ng tro sau Nh\xE0 Hale"
+    zone: ngoai
+    when: any
+    why: 
+  counter:
+    name: "N\u01B0\u1EDBc gi\u1EBFng (trong chai)"
+    element: "Th\u1EE7y"
+    where: "gi\u1EBFng gi\u1EEFa s\xE2n + chai r\u1ED7ng quanh s\xE2n"
+    zone: ngoai
+    effect: "l\u1EEDa quanh \u0111\u1ED1m s\xE1ng t\u1EAFt, nghe ti\u1EBFng em c\u01B0\u1EDDi
+      nh\u01B0 \u0111\u1EE9ng d\u01B0\u1EDBi m\u01B0a; em \u0111\u1EE9ng y\xEAn 30
+      gi\xE2y"
+  action: "ban \u0111\xEAm l\xFAc tr\u1EDDi m\u01B0a, t\u1EA1t n\u01B0\u1EDBc cho
+    l\u1EEDa quanh em t\u1EAFt, r\u1ED3i bu\u1ED9c d\u1EA3i ruy b\u0103ng l\xEAn
+    chi\u1EBFc \u0111\xE8n l\u1ED3ng c\u1EE7a em"
+  help: "Rosie th\u1EAFp s\xE1ng nh\u1EEFng ng\u1ECDn \u0111\xE8n d\u1ECDc \u0111\u01B0\u1EDDng
+    gi\u1EEFa c\xE1c nh\xE0; con qu\u1EF7 kh\xF4ng b\u01B0\u1EDBc v\xE0o v\xF9ng
+    s\xE1ng c\u1EE7a em"
+  wish:
+    desire: "mu\u1ED1n \u0111\u1EAFp ch\u0103n cho Toby, v\xEC Toby s\u1EE3 l\u1EA1nh
+      v\xE0 s\u1EE3 \u1EDF m\u1ED9t m\xECnh"
+    item: "T\u1EA5m ch\u0103n len Rosie gi\u1EA5u"
+    where: "k\u1EC7 tr\xEAn c\xF9ng kho d\u1EE5ng c\u1EE5"
+    zone: ngoai
+    toWhom: "mang xu\u1ED1ng \u0111\u01B0\u1EDDng h\u1EA7m \u0111\u1EAFp cho Toby"
+  finalAction: "d\u1EF1ng m\u1ED9t v\xF2ng l\u1EEDa ch\u1EB7n \u0111\u01B0\u1EDDng
+    con qu\u1EF7"
+  appear: "ban \u0111\xEAm, \u0111\u1ED1m s\xE1ng \u0111\u1EADu tr\xEAn chi\u1EBFc
+    \u0111\xE8n l\u1ED3ng v\u1EE1 \u1EDF b\xE3i tro sau Nh\xE0 Hale, l\xE0m \u0111\xE8n
+    s\xE1ng l\u1EDD m\u1EDD nh\u01B0 g\u1ECDi ng\u01B0\u1EDDi ch\u01A1i l\u1EA1i
+    g\u1EA7n"
+  wisp: cam
+  monster: demon
+  lines:
+  - "N\xF3ng qu\xE1\u2026 ai c\xF3 n\u01B0\u1EDBc kh\xF4ng\u2026"
+  - "\u0110\u1EEBng b\u1EADt \u0111\xE8n ngo\xE0i n\xE0y\u2026 n\xF3 th\u1EA5y \u0111\u1EA5y!"
+  - "Ruy b\u0103ng c\u1EE7a t\u1EDB\u2026 \u0111\xE8n s\xE1ng l\u1EA1i r\u1ED3i."
+  - "Toby s\u1EE3 l\u1EA1nh l\u1EAFm. T\u1EDB gi\u1EA5u t\u1EA5m ch\u0103n trong
+    kho\u2026"
+  - "\u1EA4m r\u1ED3i."

@@ -1,0 +1,56 @@
+{
+  "allowed": [
+    "Assets/BlackwoodManor/Editor/BlackwoodV11Placement.cs",
+    "Assets/BlackwoodManor/Prefabs/V11Props/Derived/*",
+    "Assets/BlackwoodManor/Materials/*",
+    "Assets/BlackwoodManor/Scenes/BW_Main.unity",
+    "Docs/Blackwood/Orchestration/R2_gemini_report.md"
+  ],
+  "forbidden": [
+    "Assets/ThirdParty/*", "Assets/TextMesh Pro/*", "Assets/Plugins/*",
+    "Assets/BlackwoodManor/Scenes/Source/*",
+    "*GhostAI.cs*", "*BlackwoodV11ModelSetup.cs*", "*BlackwoodM0Builder.cs*",
+    "*BlackwoodOldBasement.cs*", "*DoorInteractable.cs*", "*Flashlight*",
+    "Packages/*", "ProjectSettings/*"
+  ],
+  "must_change": ["Assets/BlackwoodManor/Editor/BlackwoodV11Placement.cs", "Assets/BlackwoodManor/Scenes/BW_Main.unity"],
+  "report": {
+    "path": "Temp/Blackwood/v11/placement_report.json",
+    "items_key": "items",
+    "expect_names": ["V11_TunnelCollapse", "V11_SkeletonHand", "V11_ToyShovel", "V11_TunnelBoards"],
+    "checks": [
+      {"name": "*", "field": "insidePlayBounds", "true": true},
+      {"name": "*", "field": "overlapsBlocked", "empty": true},
+      {"name": "*", "field": "groundGap", "min": -0.01, "max": 0.02, "allow_null": true},
+      {"name": "V11_GrandfatherClock", "field": "navMeshDistance", "max": 2},
+      {"name": "V11_MusicBox", "field": "navMeshDistance", "max": 2},
+      {"name": "V11_LeatherPouch", "field": "navMeshDistance", "max": 2},
+      {"name": "V11_PocketWatch", "field": "insideParentBounds", "true": true},
+      {"name": "V11_ConchShell", "field": "insideParentBounds", "true": true},
+      {"name": "V11_BrokenLantern", "field": "boundsSize.y", "min": 0.30, "max": 0.40},
+      {"name": "V11_TunnelCollapse", "field": "boundsSize.y", "min": 1.2},
+      {"name": "V11_TunnelCollapse", "field": "isStatic", "true": true},
+      {"name": "V11_TunnelCollapse", "field": "hasNavMeshObstacle", "true": true},
+      {"name": "V11_SkeletonHand", "field": "lengthMeters", "min": 0.10, "max": 0.14},
+      {"name": "V11_SkeletonHand", "field": "handInsideCollapseRatio", "max": 0.6},
+      {"name": "V11_SkeletonHand", "field": "isStatic", "false": true},
+      {"name": "V11_ToyShovel", "field": "lengthMeters", "min": 0.20, "max": 0.30},
+      {"name": "V11_ToyShovel", "field": "distanceToHand", "min": 0.5, "max": 1.5},
+      {"name": "V11_ToyShovel", "field": "isStatic", "false": true}
+    ],
+    "frozen": [
+      "V11_GrandfatherClock", "V11_PocketWatch", "V11_ConchShell", "V11_MusicBox", "V11_WishingWell",
+      "V11_GlassBottle_1", "V11_GlassBottle_2", "V11_GlassBottle_3", "V11_AshPile", "V11_BrokenLantern",
+      "V11_WoodenSwing", "V11_FlowerCrown", "V11_LeatherPouch", "V11_HurricaneLantern", "Support_ChildRoomTable"
+    ]
+  },
+  "images": [
+    {"glob": "Temp/Blackwood/v11/r2_*.png", "min": 4,
+     "fresh": ["r2_collapse_wide.png", "r2_hand_close.png", "r2_boards.png", "r2_play_collapse.png"]}
+  ],
+  "report_md": {
+    "path": "Docs/Blackwood/Orchestration/R2_gemini_report.md",
+    "must_contain": ["R2b", "MachineRoom", "2ndFloor"],
+    "must_not_match": ["không (có )?hạng mục nào bị bỏ sót"]
+  }
+}

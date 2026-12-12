@@ -1,0 +1,995 @@
+{
+  "schema": "blackwood-story/9",
+  "source": "Tools/Story/kb9_data.py",
+  "SINH": [
+    "Thủy",
+    "Mộc",
+    "Hỏa",
+    "Thổ",
+    "Kim"
+  ],
+  "KHAC": {
+    "Thủy": "Hỏa",
+    "Hỏa": "Kim",
+    "Kim": "Mộc",
+    "Mộc": "Thổ",
+    "Thổ": "Thủy"
+  },
+  "ZONES": {
+    "tret": "Tầng trệt dinh thự",
+    "lau2": "Tầng 2 dinh thự",
+    "ham": "Tầng hầm (hầm Nhà Hale + Đường Hầm Thợ Xây)",
+    "ngoai": "Ngoài trời (sân, đường, cổng, quanh Nhà Hale, kho dụng cụ)",
+    "suong": "Mép sương và màn sương",
+    "hale": "Nhà Hale (an toàn)",
+    "hamte": "Hầm tế dưới bếp (xà lim tới được qua lối tắt của Toby; Sảnh Tế chỉ mở đêm cuối)"
+  },
+  "SAFE_ZONES": [
+    "hale"
+  ],
+  "DAY_REACHABLE": [
+    "hale",
+    "ham",
+    "lau2",
+    "ngoai",
+    "suong",
+    "tret"
+  ],
+  "CHILDREN": [
+    {
+      "key": "ollie",
+      "name": "Oliver \"Ollie\"",
+      "short": "Ollie",
+      "el": "Thủy",
+      "zone": "tret",
+      "age": 9,
+      "trait": "mơ làm thủy thủ, bơi giỏi nhất trại",
+      "death_date": "18/12",
+      "death": "Lord ném búp bê của Annie xuống bể nước dưới bếp. Ollie lặn xuống nhặt cho em; Lord đậy nắp bể lại.",
+      "saved_for": "annie",
+      "look": "cậu bé ướt sũng, môi tím, để lại vệt chân nước trên sàn",
+      "hunt": "nghe tiếng nước, ly chén, tiếng chạy; tuần tra Nhà Bếp – Phòng Ăn – Tiền Sảnh; không lên cầu thang, không ra khỏi cửa chính",
+      "clues": [
+        {
+          "where": "Nhật ký bà Peake, trang 18/12 — ngăn kéo Nhà Bếp",
+          "zone": "tret",
+          "star": true,
+          "night_only": false,
+          "reveals": "Ollie lặn xuống bể nhặt búp bê cho Annie; Lord đậy nắp.",
+          "coop_reader": null
+        },
+        {
+          "where": "Vết cào nhỏ ở mặt trong nắp bể — Nhà Bếp",
+          "zone": "tret",
+          "star": false,
+          "night_only": true,
+          "reveals": "Cậu bé đã cố đẩy nắp lên.",
+          "coop_reader": "Evelyn"
+        },
+        {
+          "where": "Va li của Ollie — tủ áo khoác Tiền Sảnh",
+          "zone": "tret",
+          "star": true,
+          "night_only": false,
+          "reveals": "Ảnh mẹ và túi đất lấy từ mộ mẹ: \"Mẹ ơi, con sắp có nhà mới.\"",
+          "coop_reader": null
+        },
+        {
+          "where": "Sổ nhận nuôi trại Thánh Agnes — két sắt Phòng Làm Việc (mã 1924)",
+          "zone": "tret",
+          "star": false,
+          "night_only": false,
+          "reveals": "Tên thật và mùa sinh của cả 5 em.",
+          "coop_reader": null
+        }
+      ],
+      "dream": "Dưới làn nước tối, tay nắm chặt con búp bê, nắp bể sập xuống trên đầu.",
+      "relic": [
+        "Con thuyền gỗ nhỏ",
+        "đáy bể nước Nhà Bếp",
+        "tret",
+        "day",
+        "ban ngày nước rút mới với tới"
+      ],
+      "counter": [
+        "Túi đất mộ mẹ",
+        "Thổ",
+        "va li ở tủ áo khoác Tiền Sảnh",
+        "tret",
+        "Ollie quỳ xuống ôm nắm đất, khóc gọi mẹ 15 giây, không bước qua vệt đất trong 30 giây"
+      ],
+      "action": "ban đêm rắc đất cho em dừng lại, gọi \"Ollie\", rồi trao lại con thuyền gỗ",
+      "help": "vệt chân nước của Ollie dẫn tới những chỗ giấu đồ ở tầng trệt; em mở tủ chén bị kẹt",
+      "wish": [
+        "muốn Annie biết anh đã lặn xuống lấy được búp bê cho em",
+        "Bức vẽ của Ollie (hai anh em và con búp bê)",
+        "gầm bàn Phòng Ăn",
+        "tret",
+        "mang tới hốc cây sồi ở mép sương cho Annie xem"
+      ],
+      "final": "dội nước dập tắt bước chân con quỷ"
+    },
+    {
+      "key": "annie",
+      "name": "Annabelle \"Annie\"",
+      "short": "Annie",
+      "el": "Mộc",
+      "zone": "suong",
+      "age": 6,
+      "trait": "út, thích leo cây và xích đu",
+      "death_date": "19/12",
+      "death": "Annie chạy vào rừng tìm người cứu anh Ollie. Bị bắt, bị trói vào gốc sồi già ở mép rừng, chết vì lạnh trong đêm.",
+      "saved_for": "ollie",
+      "look": "bé gái gầy, váy ngủ trắng lấm bùn, chân trần, môi tái vì lạnh",
+      "hunt": "chỉ ở trong màn sương: đi vào nấc 2 là em bắt đầu chơi trốn tìm, đếm từ một tới mười; đếm xong mà người chơi chưa quay lại là bị bắt",
+      "clues": [
+        {
+          "where": "Nhật ký bà Peake, trang 19/12 — hộp thư gắn trên cây sồi",
+          "zone": "suong",
+          "star": true,
+          "night_only": false,
+          "reveals": "Annie chạy đi tìm người cứu anh Ollie; bà Peake đặt lại búp bê ở gốc sồi.",
+          "coop_reader": null
+        },
+        {
+          "where": "Sợi dây thừng mục quanh gốc sồi — mép sương phía tây",
+          "zone": "suong",
+          "star": false,
+          "night_only": false,
+          "reveals": "Nơi em bị trói.",
+          "coop_reader": null
+        },
+        {
+          "where": "Thư sơ Agnes buộc trên xích đu — mép sương",
+          "zone": "suong",
+          "star": true,
+          "night_only": false,
+          "reveals": "\"Nghe chuông là giờ cơm, các con nhớ về nhé.\"",
+          "coop_reader": null
+        },
+        {
+          "where": "Dấu chân trẻ con hướng vào rừng — mép sương phía nam",
+          "zone": "suong",
+          "star": false,
+          "night_only": true,
+          "reveals": "Con đường em đã chạy đêm 19/12.",
+          "coop_reader": "Alex"
+        }
+      ],
+      "dream": "Chạy trong rừng tuyết gọi người cứu anh Ollie. Tiếng chuông giờ cơm vọng từ ngôi nhà, mà em không về được nữa.",
+      "relic": [
+        "Búp bê vải",
+        "hốc cây sồi ở mép sương",
+        "suong",
+        "day",
+        "ban ngày sương lùi nên tới được an toàn"
+      ],
+      "counter": [
+        "Chuông bạc gọi giờ cơm",
+        "Kim",
+        "trạm gác cạnh cổng",
+        "ngoai",
+        "Annie reo \"Giờ cơm rồi!\" và chạy về, sương mỏng đi, người chơi quay lại được an toàn"
+      ],
+      "action": "ban đêm bước vào nấc 2 của màn sương cho tới khi em bắt đầu đếm, rung chuông để em chạy về, rồi theo em ra mép sương và đặt búp bê vào hốc cây sồi",
+      "help": "Annie thì thầm cảnh báo khi người chơi đi quá gần màn sương; em chỉ ra những dấu vết trẻ con giấu ở rìa khuôn viên",
+      "wish": [
+        "muốn cảm ơn chị Rosie đã mang đèn ra rừng tìm em",
+        "Vòng hoa dại Annie kết",
+        "xích đu ở mép sương",
+        "suong",
+        "đặt lên chiếc đèn lồng của Rosie ở bãi tro sau Nhà Hale"
+      ],
+      "final": "rễ cây trồi lên quấn chân con quỷ"
+    },
+    {
+      "key": "rosie",
+      "name": "Rosalind \"Rosie\"",
+      "short": "Rosie",
+      "el": "Hỏa",
+      "zone": "ngoai",
+      "age": 8,
+      "trait": "gan dạ, luôn mang theo đèn lồng",
+      "death_date": "20/12",
+      "death": "Rosie lén mang đèn lồng và chăn ra rừng cho Annie. Bị bắt quả tang, bị thiêu trên đống lửa sau Nhà Hale.",
+      "saved_for": "annie",
+      "look": "bé gái tóc cháy xém, váy đen muội, cầm chiếc đèn lồng vỡ, tàn lửa bay quanh",
+      "hunt": "bị ánh sáng thu hút: bật đèn pin ngoài trời là em thấy từ xa; tuần tra sân, đường, cổng, quanh Nhà Hale và kho dụng cụ; không vào dinh thự và Nhà Hale",
+      "clues": [
+        {
+          "where": "Nhật ký bà Peake, trang 20/12 — kho dụng cụ",
+          "zone": "ngoai",
+          "star": true,
+          "night_only": false,
+          "reveals": "Rosie mang đèn và chăn ra rừng cho Annie; bị thiêu, em xin nước.",
+          "coop_reader": null
+        },
+        {
+          "where": "Đống tro và cọc cháy — sau Nhà Hale",
+          "zone": "ngoai",
+          "star": false,
+          "night_only": false,
+          "reveals": "Nơi em chết.",
+          "coop_reader": null
+        },
+        {
+          "where": "Hình vẽ than trên vách giếng — giữa sân",
+          "zone": "ngoai",
+          "star": true,
+          "night_only": false,
+          "reveals": "Một bé gái đứng dưới mưa, cười. \"Rosie thích mưa.\"",
+          "coop_reader": null
+        },
+        {
+          "where": "Chiếc đèn lồng vỡ — bãi tro",
+          "zone": "ngoai",
+          "star": false,
+          "night_only": true,
+          "reveals": "Ban đêm đèn tự sáng lờ mờ: nơi hồn em quay về.",
+          "coop_reader": "Evelyn"
+        }
+      ],
+      "dream": "Bị trói trên đống củi, lửa liếm chân. Em xin nước. Mưa đổ xuống, nhưng đã quá muộn.",
+      "relic": [
+        "Ruy băng đỏ cháy sém",
+        "trong đống tro sau Nhà Hale",
+        "ngoai",
+        "any",
+        ""
+      ],
+      "counter": [
+        "Nước giếng (trong chai)",
+        "Thủy",
+        "giếng giữa sân + chai rỗng quanh sân",
+        "ngoai",
+        "lửa trên người em tắt, em ngẩng mặt như đứng dưới mưa, biến mất 25 giây; lúc mưa to em yếu và chậm hơn"
+      ],
+      "action": "ban đêm lúc trời mưa, tạt nước cho lửa tắt, rồi buộc dải ruy băng lên chiếc đèn lồng của em",
+      "help": "Rosie thắp sáng những ngọn đèn dọc đường giữa các nhà; ngoài trời bớt tối",
+      "wish": [
+        "muốn đắp chăn cho Toby, vì Toby sợ lạnh và sợ ở một mình",
+        "Tấm chăn len Rosie giấu",
+        "kệ trên cùng kho dụng cụ",
+        "ngoai",
+        "mang xuống đường hầm đắp cho Toby"
+      ],
+      "final": "dựng một vòng lửa chặn đường con quỷ"
+    },
+    {
+      "key": "toby",
+      "name": "Tobias \"Toby\"",
+      "short": "Toby",
+      "el": "Thổ",
+      "zone": "ham",
+      "age": 7,
+      "trait": "ít nói, thích đào đất, sợ ở một mình",
+      "death_date": "21/12",
+      "death": "Toby lén đào một lối thoát trong đường hầm cho mình và anh Henry. Con quỷ làm sập đường hầm, chôn sống em cạnh vách của 8 người thợ.",
+      "saved_for": "henry",
+      "look": "cậu bé lấm đầy đất, móng tay tróc, thở khò khè như ngạt",
+      "hunt": "chui lên từ đất, lần theo tiếng bước chân, bám riết vì sợ ở một mình; đường hầm tối đen, phải có đèn bão",
+      "clues": [
+        {
+          "where": "Nhật ký bà Peake, trang 21/12 — hầm Nhà Hale",
+          "zone": "ham",
+          "star": true,
+          "night_only": false,
+          "reveals": "Toby đào lối thoát cho mình và anh Henry; đường hầm sập.",
+          "coop_reader": null
+        },
+        {
+          "where": "Cái xẻng gỗ đồ chơi gãy — đoạn hầm sập",
+          "zone": "ham",
+          "star": false,
+          "night_only": false,
+          "reveals": "Em đã đào bằng thứ này.",
+          "coop_reader": null
+        },
+        {
+          "where": "Bản nhạc ru của trại Thánh Agnes — Phòng Tám Người",
+          "zone": "ham",
+          "star": true,
+          "night_only": false,
+          "reveals": "\"Mỗi tối sơ mở hộp nhạc, Toby mới chịu ngủ.\"",
+          "coop_reader": null
+        },
+        {
+          "where": "Hình vẽ bằng phấn trên vách — đoạn hầm sập",
+          "zone": "ham",
+          "star": false,
+          "night_only": true,
+          "reveals": "Hai cậu bé nắm tay nhau bước ra ánh sáng: \"Toby + Henry.\"",
+          "coop_reader": "Alex"
+        }
+      ],
+      "dream": "Đào, đào mãi. Đất trút xuống. Bóng tối. Xa xa, tiếng hộp nhạc.",
+      "relic": [
+        "Viên bi đất nung",
+        "bàn tay xương nhỏ thò ra ở đoạn hầm sập",
+        "ham",
+        "any",
+        ""
+      ],
+      "counter": [
+        "Hộp nhạc gỗ của trại",
+        "Mộc",
+        "Phòng Trẻ Em, tầng 2",
+        "lau2",
+        "Toby ngồi xuống ôm gối nghe nhạc như được ru ngủ trong 20 giây"
+      ],
+      "action": "ban đêm mở hộp nhạc, ngồi cạnh em tới hết bài, rồi đặt viên bi vào tay em",
+      "help": "Toby mở đoạn hầm sập thành lối tắt từ hầm Nhà Hale tới hành lang xà lim của hầm tế (cửa Sảnh Tế vẫn bị 5 dấu ấn phong kín)",
+      "wish": [
+        "muốn báo cho anh Henry rằng lối thoát đã đào xong",
+        "Bản đồ đường hầm Toby vẽ bằng phấn trên tấm ván",
+        "đoạn hầm sập",
+        "ham",
+        "mang tới chiếc đồng hồ lớn ở tầng 2 cho Henry"
+      ],
+      "final": "kéo đất sụt dưới chân con quỷ"
+    },
+    {
+      "key": "henry",
+      "name": "Henry",
+      "short": "Henry",
+      "el": "Kim",
+      "zone": "lau2",
+      "age": 11,
+      "trait": "anh cả, mê đồng hồ, sợ bóng tối",
+      "death_date": "22/12 (đông chí)",
+      "death": "Nghi lễ phải hoàn tất lúc nửa đêm theo chiếc đồng hồ lớn ở tầng 2. Henry trèo vào trong đồng hồ chặn bánh răng, bị nghiến chết đúng lúc chuông điểm mười hai.",
+      "saved_for": "all",
+      "look": "cậu bé cao gầy, thân người gãy gập như bị bánh răng nghiến, đi theo tiếng tích tắc",
+      "hunt": "nghe tiếng chân trong hành lang tầng 2; mỗi khi đồng hồ lớn điểm chuông (15 phút một lần) em lao tới chỗ người chơi; không xuống cầu thang",
+      "clues": [
+        {
+          "where": "Nhật ký bà Peake, trang 22/12 — Phòng Gia Nhân",
+          "zone": "lau2",
+          "star": true,
+          "night_only": false,
+          "reveals": "Henry trèo vào đồng hồ để chặn nghi lễ, chết lúc nửa đêm.",
+          "coop_reader": null
+        },
+        {
+          "where": "Bánh răng dính máu trong thân đồng hồ lớn — hành lang tầng 2",
+          "zone": "lau2",
+          "star": false,
+          "night_only": false,
+          "reveals": "Nơi em chết.",
+          "coop_reader": null
+        },
+        {
+          "where": "Ghi chú của sơ Agnes — Phòng Trẻ Em",
+          "zone": "lau2",
+          "star": true,
+          "night_only": false,
+          "reveals": "\"Henry sợ tối. Mỗi đêm phải để cho nó một cây nến.\"",
+          "coop_reader": null
+        },
+        {
+          "where": "Sổ tay vẽ bánh răng của Henry — Thư Viện",
+          "zone": "lau2",
+          "star": false,
+          "night_only": true,
+          "reveals": "\"Nếu đồng hồ không điểm mười hai, nghi lễ không thành.\" (chữ ẩn)",
+          "coop_reader": "Evelyn"
+        }
+      ],
+      "dream": "Trong ruột đồng hồ, bánh răng siết dần. Em đếm tiếng chuông, gọi tên từng đứa em.",
+      "relic": [
+        "Đồng hồ bỏ túi bạc",
+        "kẹt trong bánh răng đồng hồ lớn",
+        "lau2",
+        "day",
+        "ban ngày con lắc đứng yên mới gỡ ra được"
+      ],
+      "counter": [
+        "Cây nến của sơ Agnes",
+        "Hỏa",
+        "hộp nến trong Phòng Trẻ Em, tầng 2",
+        "lau2",
+        "Henry dừng lại trước ngọn lửa, thở chậm lại, không bước qua trong 30 giây"
+      ],
+      "action": "ban đêm thắp nến trước đồng hồ lớn, lên dây chiếc đồng hồ bỏ túi cho chạy lại rồi trao cho em: \"Không cần chặn nữa. Mọi người được về rồi.\"",
+      "help": "đồng hồ lớn ngừng điểm chuông; Henry cho biết 5 dấu ấn trên cửa Sảnh Tế sẽ tắt khi các em sẵn sàng",
+      "wish": [
+        "đã hứa với Ollie sẽ đưa cả nhóm ra biển",
+        "Vỏ ốc biển",
+        "Henry đưa khi được hóa giải (tầng 2)",
+        "lau2",
+        "đưa cho Ollie áp vào tai nghe tiếng sóng"
+      ],
+      "final": "hãm thời gian lại, làm con quỷ chậm như trong mơ"
+    }
+  ],
+  "ITEMS": [
+    [
+      "Đèn bão",
+      "A",
+      "Cả hai",
+      "Đi trong Đường Hầm Thợ Xây",
+      "1",
+      "trại của Julian, Nhà Hale (cạn dầu)",
+      "hale"
+    ],
+    [
+      "Can dầu",
+      "A",
+      "Cả hai",
+      "Đổ vào đèn bão (~90 giây cháy mỗi lần)",
+      "2 can",
+      "kho dụng cụ",
+      "ngoai"
+    ],
+    [
+      "Xà beng",
+      "A",
+      "Cả hai",
+      "Nạy ván chắn đầu đường hầm ở hầm Nhà Hale",
+      "1",
+      "kho dụng cụ",
+      "ngoai"
+    ],
+    [
+      "Mã két 1924",
+      "C",
+      "Cả hai",
+      "Mở két sắt Phòng Làm Việc (chỉ có manh mối phụ)",
+      "—",
+      "bức vẽ \"Nhà mới 1924\" của các em, Nhà Hale",
+      "hale"
+    ],
+    [
+      "Pin D",
+      "B",
+      "Cả hai",
+      "Đèn pin; thay bằng [R]",
+      "4",
+      "khắp nơi",
+      "any"
+    ],
+    [
+      "Pin AA",
+      "B",
+      "Evelyn",
+      "Máy ghi âm EVP",
+      "4",
+      "khắp nơi",
+      "any"
+    ],
+    [
+      "Sạc dự phòng",
+      "B",
+      "Alex",
+      "Điện thoại livestream + flash",
+      "3",
+      "khắp nơi",
+      "any"
+    ],
+    [
+      "Pin máy quay",
+      "B",
+      "Alex",
+      "Kính nhìn đêm",
+      "3",
+      "khắp nơi",
+      "any"
+    ],
+    [
+      "Cuộn phim",
+      "B",
+      "Evelyn",
+      "Chụp flash làm hiện dấu vết ẩn",
+      "6 kiểu",
+      "khắp nơi",
+      "any"
+    ],
+    [
+      "Muối ngửi",
+      "B",
+      "Cả hai",
+      "Hồi nhanh một ít lý trí",
+      "3",
+      "khắp nơi",
+      "any"
+    ],
+    [
+      "Chai thủy tinh",
+      "B",
+      "Cả hai",
+      "Ném gây tiếng động, dụ các em đi chỗ khác",
+      "3",
+      "sân, bếp, kho",
+      "any"
+    ],
+    [
+      "Chai rỗng",
+      "B",
+      "Cả hai",
+      "Múc nước giếng",
+      "3",
+      "quanh sân",
+      "ngoai"
+    ]
+  ],
+  "PLAN": [
+    [
+      1,
+      "Đêm mở đầu: bị cả 5 em truy sát, bị Annie bắt trong sương (bắt buộc).",
+      {}
+    ],
+    [
+      2,
+      "Ban ngày: tầng trệt (va li có túi đất, thuyền gỗ, manh mối ★ của Ollie) và ngoài trời (chuông bạc, chai rỗng, xà beng, can dầu, manh mối ★ của Rosie). Đêm: hóa giải Ollie.",
+      {
+        "ollie": 3
+      }
+    ],
+    [
+      3,
+      "Ban ngày: mép sương (búp bê, manh mối ★ của Annie) và ngoài trời (ruy băng). Đêm (chờ mưa): hóa giải Annie rồi Rosie; làm nguyện vọng của Ollie.",
+      {
+        "annie": 3,
+        "rosie": 3,
+        "ollie": 4
+      }
+    ],
+    [
+      4,
+      "Ban ngày: tầng 2 (đồng hồ bỏ túi, hộp nhạc, nến, manh mối ★ của Henry) và tầng hầm (manh mối ★ của Toby, viên bi). Đêm: hóa giải Henry và Toby; làm nguyện vọng của Annie.",
+      {
+        "henry": 3,
+        "toby": 3,
+        "annie": 4
+      }
+    ],
+    [
+      5,
+      "Đêm: làm nguyện vọng của Rosie, Toby, Henry.",
+      {
+        "rosie": 4,
+        "toby": 4,
+        "henry": 4
+      }
+    ],
+    [
+      6,
+      "Đêm: phá lời nguyền ở hầm tế.",
+      {}
+    ]
+  ],
+  "PLAN_DAY_ZONES": {
+    "1": [],
+    "2": [
+      "ngoai",
+      "tret"
+    ],
+    "3": [
+      "ngoai",
+      "suong"
+    ],
+    "4": [
+      "ham",
+      "lau2"
+    ],
+    "5": [],
+    "6": []
+  },
+  "DAYS": 7,
+  "RULES": {
+    "counter_uses_per_night": 3,
+    "counter_recharges_at_dawn": true,
+    "seals_on_ritual_door": 5,
+    "toby_shortcut_reaches_ritual_hall": false,
+    "toby_shortcut_reaches_cell": true,
+    "calendar_appears": "sáng Ngày 2",
+    "ghosts_hunt_by_day": false,
+    "death_skips_rest_of_night": true,
+    "lose_at": "bình minh sau đêm thứ 7",
+    "sanity_effects": "chỉ hiệu ứng giác quan: nhịp tim, méo hình, tiếng thì thầm",
+    "fake_clues": false,
+    "fake_ghosts": false,
+    "dream_starts": "lần ngủ đầu tiên ở Ngày 1",
+    "day_zone_limit": 2
+  },
+  "MODES": {
+    "single": {
+      "name": "Chơi đơn",
+      "players": [
+        1,
+        1
+      ],
+      "characters": [
+        "Evelyn",
+        "Alex"
+      ],
+      "pick": "chọn 1",
+      "night_lost_when": "người chơi bị giết",
+      "mimic_voice": "Julian (giọng làm sẵn)"
+    },
+    "coop": {
+      "name": "Co-op 2 người",
+      "players": [
+        2,
+        2
+      ],
+      "characters": [
+        "Evelyn",
+        "Alex"
+      ],
+      "pick": "mỗi người một nhân vật, không trùng",
+      "night_lost_when": "cả hai cùng bị giết",
+      "mimic_voice": "đồng đội (phát lại câu đã ghi, có đồng ý)"
+    }
+  },
+  "COOP": {
+    "shared_calendar": true,
+    "dead_player_wakes_in_bed_same_night": true,
+    "kid_speed_bonus": 0.1,
+    "counter_uses_shared": true,
+    "save_owner": "máy chủ phòng",
+    "two_person_tasks_required": false
+  },
+  "COOP_PHASE": 3,
+  "AI_FEATURES": [
+    {
+      "key": "mic",
+      "name": "Micro phản ứng tiếng động",
+      "modes": [
+        "single",
+        "coop"
+      ],
+      "kind": "local",
+      "consent": true,
+      "voice": true,
+      "leaves_device": false,
+      "required": false,
+      "phase": 1,
+      "what": "Đo độ to giọng thật của người chơi. La hét, nói to khi đang trốn thì em trong khu nghe thấy và lao tới; thì thầm thì an toàn.",
+      "fallback": "Tắt micro: chỉ còn tiếng động trong game (chạy, đồ đổ, đèn pin)."
+    },
+    {
+      "key": "voicechat",
+      "name": "Voice chat theo khoảng cách",
+      "modes": [
+        "coop"
+      ],
+      "kind": "p2p",
+      "consent": true,
+      "voice": true,
+      "leaves_device": true,
+      "required": false,
+      "phase": 3,
+      "what": "Hai người nói chuyện nghe to nhỏ theo khoảng cách; các em nghe được độ to của voice chat như tiếng động.",
+      "fallback": "Chat chữ và ra hiệu (ping) trên bản đồ sổ tay."
+    },
+    {
+      "key": "stream",
+      "name": "Khán giả livestream",
+      "modes": [
+        "single",
+        "coop"
+      ],
+      "kind": "dev",
+      "consent": false,
+      "voice": false,
+      "leaves_device": false,
+      "required": false,
+      "phase": 1,
+      "what": "Dùng AI viết sẵn vài nghìn bình luận theo tình huống (troll, cảnh báo ma sau lưng, tài khoản ma nói về Lord Blackwood), duyệt lại, lưu trong dữ liệu song ngữ. Lúc chơi, ChatDirector chọn câu theo sự kiện.",
+      "fallback": "Không cần: chạy offline sẵn."
+    },
+    {
+      "key": "mystery",
+      "name": "Bí ẩn khác nhau mỗi ván",
+      "modes": [
+        "single",
+        "coop"
+      ],
+      "kind": "local",
+      "consent": false,
+      "voice": false,
+      "leaves_device": false,
+      "required": false,
+      "phase": 2,
+      "what": "Mỗi ván có một mã ván: kỷ vật giấu ở 1 trong 2–3 chỗ trong cùng khu; mã két và bài thơ gợi ý sinh từ mẫu soạn sẵn. Bộ kiểm tra logic chạy trên mã ván trước khi bắt đầu để chắc ván đó giải được.",
+      "fallback": "Mã ván cố định (bố cục chuẩn của kịch bản)."
+    },
+    {
+      "key": "mimic",
+      "name": "Con quỷ nhại giọng",
+      "modes": [
+        "single",
+        "coop"
+      ],
+      "kind": "local",
+      "consent": true,
+      "voice": true,
+      "leaves_device": false,
+      "required": false,
+      "phase": 4,
+      "what": "Chơi đơn: con quỷ giả giọng Julian (giọng làm sẵn) gọi từ màn sương hoặc đường hầm. Co-op: game ghi vài câu đồng đội thật sự đã nói trong ván, cắt ghép và làm méo, phát lại sai ngữ cảnh để dụ người kia. Không sao chép giọng bằng AI.",
+      "fallback": "Từ chối ghi âm: con quỷ dùng giọng Julian ở cả hai chế độ."
+    },
+    {
+      "key": "keyword",
+      "name": "Con quỷ nghe lén từ khóa",
+      "modes": [
+        "coop"
+      ],
+      "kind": "local",
+      "consent": true,
+      "voice": true,
+      "leaves_device": false,
+      "required": false,
+      "phase": 4,
+      "what": "Một mô hình nhận dạng từ khóa nhỏ chạy trên máy (Unity AI Inference đã có trong dự án). Nói to tên phòng hoặc tên kỷ vật thì em trong khu đó đổi hướng tới nơi được nhắc.",
+      "fallback": "Tắt: các em chỉ dựa vào tiếng động."
+    },
+    {
+      "key": "dev",
+      "name": "AI trong sản xuất",
+      "modes": [],
+      "kind": "dev",
+      "consent": false,
+      "voice": false,
+      "leaves_device": false,
+      "required": false,
+      "phase": 0,
+      "what": "Giọng lồng tiếng (ElevenLabs), model 3D (TRELLIS / Tripo), viết nháp chữ và bình luận (mô hình ngôn ngữ). Khóa API giữ ngoài repo và ngoài bản build.",
+      "fallback": "—"
+    }
+  ],
+  "SHIP_API_KEYS": false,
+  "PLATFORMS": [
+    {
+      "key": "win",
+      "name": "Windows 10/11 64-bit",
+      "phase": 1,
+      "supported": true,
+      "gamepad": true,
+      "kbm": true,
+      "mic": "tùy chọn",
+      "gfx": "D3D11 mặc định, D3D12 tùy chọn",
+      "net": "Steam",
+      "why": "Đã có công cụ build; đa số người chơi PC."
+    },
+    {
+      "key": "deck",
+      "name": "Steam Deck / Linux (qua Proton)",
+      "phase": 3,
+      "supported": true,
+      "gamepad": true,
+      "kbm": false,
+      "mic": "tùy chọn",
+      "gfx": "Vulkan qua Proton; mức đồ họa riêng 800p/30 FPS",
+      "net": "Steam",
+      "why": "Chạy bản Windows qua Proton, không cần build riêng; chơi cùng người dùng Windows."
+    },
+    {
+      "key": "mac",
+      "name": "macOS (Apple Silicon)",
+      "phase": 5,
+      "supported": true,
+      "gamepad": true,
+      "kbm": true,
+      "mic": "tùy chọn (cần xin quyền)",
+      "gfx": "Metal",
+      "net": "Steam",
+      "why": "Có thể sau: cần máy Mac để build và ký ứng dụng; hiệu ứng sương thể tích tự viết phải kiểm tra lại."
+    },
+    {
+      "key": "console",
+      "name": "PlayStation / Xbox / Switch",
+      "phase": null,
+      "supported": false,
+      "gamepad": true,
+      "kbm": false,
+      "mic": "—",
+      "gfx": "—",
+      "net": "—",
+      "why": "Cần bộ dev, giấy phép và chứng nhận của hãng; ngoài khả năng nhóm 1–2 người hiện tại. Switch quá yếu cho sương thể tích."
+    },
+    {
+      "key": "mobile",
+      "name": "Android / iOS",
+      "phase": null,
+      "supported": false,
+      "gamepad": false,
+      "kbm": false,
+      "mic": "—",
+      "gfx": "—",
+      "net": "—",
+      "why": "URP + sương thể tích + điều khiển góc nhìn thứ nhất không hợp điện thoại."
+    }
+  ],
+  "TIERS": [
+    {
+      "name": "Thấp",
+      "scale": 0.75,
+      "shadow_lights": 4,
+      "fog": "Tắt (dùng sương thường)",
+      "draw": 120,
+      "post": "Tối giản",
+      "fps": 30
+    },
+    {
+      "name": "Steam Deck",
+      "scale": 0.85,
+      "shadow_lights": 6,
+      "fog": "Một nửa độ phân giải",
+      "draw": 140,
+      "post": "Cơ bản",
+      "fps": 30
+    },
+    {
+      "name": "Trung bình",
+      "scale": 1.0,
+      "shadow_lights": 8,
+      "fog": "Một nửa độ phân giải",
+      "draw": 150,
+      "post": "Đầy đủ",
+      "fps": 60
+    },
+    {
+      "name": "Cao",
+      "scale": 1.0,
+      "shadow_lights": 12,
+      "fog": "Đầy đủ",
+      "draw": 170,
+      "post": "Đầy đủ",
+      "fps": 60
+    },
+    {
+      "name": "Rất cao",
+      "scale": 1.0,
+      "shadow_lights": 16,
+      "fog": "Đầy đủ + nhiễu chi tiết",
+      "draw": 170,
+      "post": "Đầy đủ + DoF",
+      "fps": 60
+    }
+  ],
+  "MIN_SPEC": {
+    "os": "Windows 10 64-bit",
+    "cpu": "4 nhân (Intel i5 thế hệ 6 / Ryzen 3)",
+    "ram": "8 GB",
+    "gpu": "GTX 1050 Ti / RX 570, 4 GB VRAM",
+    "disk": "10 GB",
+    "tier": "Thấp",
+    "fps": 30
+  },
+  "REC_SPEC": {
+    "os": "Windows 10/11 64-bit",
+    "cpu": "6 nhân (i5 thế hệ 10 / Ryzen 5 3600)",
+    "ram": "16 GB",
+    "gpu": "GTX 1660 Super / RTX 2060, 6 GB VRAM",
+    "disk": "10 GB SSD",
+    "tier": "Cao",
+    "fps": 60
+  },
+  "PACKAGING": {
+    "scripting": "IL2CPP (bản phát hành), Mono (bản thử)",
+    "windows_gfx_order": [
+      "D3D11",
+      "D3D12"
+    ],
+    "offline_single": true,
+    "coop_needs": "Steam + mạng",
+    "save_dir": "Application.persistentDataPath (giữ tên khoahon_save_*.json)",
+    "old_basement_lights_max": 12,
+    "build_size_target_gb": 5
+  },
+  "META": {
+    "thuong": {
+      "name": "Thường (mặc định)",
+      "unlock": "có sẵn",
+      "carry": [
+        "tên thật các em đã biết",
+        "khu đã thấy kỷ vật (không chỉ chỗ cụ thể)",
+        "vạch khắc đếm ngày trên khung giường"
+      ],
+      "carry_kinds": [
+        "kien_thuc",
+        "kien_thuc",
+        "dau_vet"
+      ],
+      "lose": "giấc mơ tua lại từ lúc tới cổng; ván mới có ghi chú của chính người chơi ở trại Nhà Hale",
+      "note_counts_as_star": 1
+    },
+    "acmong": {
+      "name": "Ác Mộng",
+      "unlock": "sau khi thắng một lần",
+      "carry": [],
+      "carry_kinds": [],
+      "lose": "con quỷ nuốt linh hồn thật sự; thua hoàn toàn, về màn hình chính, xóa màn chơi",
+      "note_counts_as_star": 0,
+      "kid_speed_bonus": 0.15
+    }
+  },
+  "NEVER_CARRIED": [
+    "do_vat",
+    "ky_vat",
+    "giai_doan",
+    "khac_che"
+  ],
+  "ENDING_TOKEN": {
+    "item": "Vỏ ốc biển",
+    "origin": "henry",
+    "how": "Ở trận cuối, sau khi Cổ Vật vỡ, Ollie dúi lại chiếc vỏ ốc vào tay người chơi: \"Giữ lấy, nghe tiếng biển thay bọn em.\""
+  },
+  "JULIAN_TAPES": [
+    [
+      "Băng 1 — trại Nhà Hale",
+      "hale",
+      "Julian tới nơi, tìm thấy bức vẽ \"Nhà mới 1924\"."
+    ],
+    [
+      "Băng 2 — tủ chén Phòng Ăn",
+      "tret",
+      "Julian nghe tiếng nước nhỏ giọt và gọi được tên Ollie."
+    ],
+    [
+      "Băng 3 — xích đu mép sương",
+      "suong",
+      "Julian đặt búp bê lại hốc cây; Annie ngừng đếm một lúc."
+    ],
+    [
+      "Băng 4 — kho dụng cụ",
+      "ngoai",
+      "Julian hiểu vì sao Rosie ghét ánh sáng."
+    ],
+    [
+      "Băng 5 — Thư Viện tầng 2",
+      "lau2",
+      "Julian thấy đồng hồ lớn dừng ở 12 giờ ban ngày."
+    ],
+    [
+      "Băng 6 — hầm Nhà Hale",
+      "ham",
+      "Julian nghe tiếng đào dưới đất, ngày thứ sáu."
+    ],
+    [
+      "Băng cuối — xà lim hầm tế",
+      "hamte",
+      "\"Nếu ai nghe được… các em ở đây không xấu. Cứu chúng.\""
+    ]
+  ],
+  "JULIAN_FREED_WHEN": "hóa giải đủ 5 em và nghe đủ 7 cuộn băng",
+  "MOTIF": [
+    [
+      "Mở đầu",
+      "Bức vẽ \"Nhà mới 1924\" có dòng chữ trẻ con: \"Không ai bị bỏ lại.\""
+    ],
+    [
+      "Giữa game",
+      "Vòng nguyện vọng cuối: các em chỉ siêu thoát khi cả năm cùng xong."
+    ],
+    [
+      "Trận cuối",
+      "Cả năm em cùng giữ chân con quỷ cho người chơi."
+    ],
+    [
+      "Kết Siêu Thoát",
+      "Năm em vẫy tay; nếu đủ băng thì Julian cũng không bị bỏ lại."
+    ],
+    [
+      "Kết thua",
+      "Người chơi là người bị bỏ lại; ván sau tìm thấy ghi chú của chính mình."
+    ],
+    [
+      "Co-op",
+      "Một người ở lại tới hết ngày thứ bảy thì cả hai cùng thua."
+    ]
+  ],
+  "NEW_MASTER_NEXT": "Ở chế độ Thường, ván sau con quỷ mang khuôn mặt nhân vật đã nhận lời ở ván trước.",
+  "VERTICAL_SLICE": {
+    "child": "ollie",
+    "measure": [
+      "thời gian mỗi đêm",
+      "số lần chết",
+      "chỗ người chơi bị kẹt",
+      "tỉ lệ dùng đúng món khắc chế"
+    ]
+  }
+}

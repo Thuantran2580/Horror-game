@@ -1,0 +1,69 @@
+{
+  "allowed": [
+    "Assets/BlackwoodManor/Scripts/AI/RL/*",
+    "Assets/BlackwoodManor/Tests/Editor/*",
+    "Assets/BlackwoodManor/Editor/BlackwoodBuildTools.cs",
+    "Assets/BlackwoodManor/Scenes/BW_RLArena.unity",
+    "Tools/ML/rl/*",
+    "Docs/Blackwood/CHANGELOG.md",
+    "Docs/Blackwood/HUONG_DAN_CHOI.md",
+    "Docs/Blackwood/Orchestration/RL1b_gemini_report.md"
+  ],
+  "forbidden": [
+    "Assets/BlackwoodManor/Scenes/Source/*",
+    "Assets/BlackwoodManor/Scenes/BW_Main.unity",
+    "Assets/ThirdParty/*",
+    "Assets/Plugins/*",
+    "Assets/TextMesh Pro/*",
+    "Assets/BlackwoodManor/Scripts/Ghost/GhostAI.cs",
+    "Assets/BlackwoodManor/Scripts/Inventory/FlashlightItem.cs",
+    "Assets/BlackwoodManor/Scripts/Inventory/PlayerArmIK.cs",
+    "Packages/manifest.json"
+  ],
+  "ignore": [
+    "Assets/BlackwoodManor/Fonts/*SDF.asset",
+    "Tools/StoryLogic/bin/*",
+    "Tools/StoryLogic/obj/*",
+    "Tools/StoryLogic.Tests/bin/*",
+    "Tools/StoryLogic.Tests/obj/*",
+    "Builds/*",
+    "Tools/ML/.venv*",
+    "Tools/ML/rl/results/*",
+    "Tools/ML/yolo/runs/*",
+    "Tools/ML/*__pycache__*",
+    "Tools/ML/*.ipynb_checkpoints*",
+    "ProjectSettings/*",
+    "Temp/*"
+  ],
+  "must_change": [
+    "Assets/BlackwoodManor/Scripts/AI/RL/RunnerBot.cs",
+    "Assets/BlackwoodManor/Scripts/AI/RL/PeakeAgent.cs",
+    "Assets/BlackwoodManor/Tests/Editor/*",
+    "Docs/Blackwood/Orchestration/RL1b_gemini_report.md",
+    "Docs/Blackwood/CHANGELOG.md",
+    "Docs/Blackwood/HUONG_DAN_CHOI.md"
+  ],
+  "required_files": [
+    "Temp/Blackwood/kaggle/bw_rl_env.zip",
+    "Builds/RLArenaLinux/BW_RLArena.x86_64"
+  ],
+  "images": [
+    {"glob": "Temp/Blackwood/rl1b/*.png", "min": 1, "fresh": ["rl1b_smoke_reward.png"]}
+  ],
+  "report_md": {
+    "path": "Docs/Blackwood/Orchestration/RL1b_gemini_report.md",
+    "must_contain": [
+      "RL1B INSPECT FIX OK",
+      "RL1B NAVMESH FIX OK",
+      "SEEN_ENTERING_HIDE count=",
+      "KAGGLE PACKAGE bw_rl_env.zip size=",
+      "run_tests",
+      "Passed"
+    ],
+    "must_not_match": [
+      "Failed: [1-9]",
+      "GameFlow[.]Set[(]",
+      "SEEN_ENTERING_HIDE count=0\\b"
+    ]
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "gpu": "Tesla T4",
+  "train_hours": 7.03,
+  "epochs_done": 322,
+  "imgsz": 640,
+  "batch": 32,
+  "model": "yolov8n (COCO pretrained)",
+  "ultralytics": "8.4.226",
+  "torch": "2.11.0+cu130",
+  "resumed": false
+}

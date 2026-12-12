@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b8fddecb0b73afa448ab96b72a005642, type: 3}
+  m_Name: BW_VisionConfig
+  m_EditorClassIdentifier: Assembly-CSharp::Blackwood.AI.VisionConfig
+  desktopModel: {fileID: 5022602860645237092, guid: f4ee972cb5183ad419c20ef0d55052c1, type: 3}
+  androidModel: {fileID: 5022602860645237092, guid: 6fd6995512298c24daee42cfc25757f9, type: 3}
+  confidence: 0.25
+  nmsIou: 0.45
+  distantPeakeHeight: 0.2

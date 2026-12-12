@@ -1,0 +1,89 @@
+{
+  "allowed": [
+    "Assets/BlackwoodManor/Scripts/*",
+    "Assets/BlackwoodManor/Tests/Editor/*",
+    "Assets/BlackwoodManor/ML/*",
+    "Assets/BlackwoodManor/Editor/*",
+    "Assets/BlackwoodManor/Data/Configs/*",
+    "Assets/BlackwoodManor/Scenes/BW_Main.unity",
+    "Assets/BlackwoodManor/Prefabs/*",
+    "Tools/ML/*",
+    "Docs/Blackwood/AI_REPORT.md",
+    "Docs/Blackwood/CHANGELOG.md",
+    "Docs/Blackwood/HUONG_DAN_CHOI.md",
+    "Docs/Blackwood/Orchestration/YL1_gemini_report.md"
+  ],
+  "forbidden": [
+    "Assets/BlackwoodManor/Scenes/Source/*",
+    "Assets/BlackwoodManor/Data/Story/BW_StorySpec_v11.asset",
+    "Assets/ThirdParty/*",
+    "Assets/Plugins/*",
+    "Assets/TextMesh Pro/*",
+    "Assets/BlackwoodManor/Scripts/Ghost/GhostAI.cs",
+    "Assets/BlackwoodManor/Data/Story/Children/*",
+    "Assets/BlackwoodManor/Scripts/Inventory/FlashlightItem.cs",
+    "Assets/BlackwoodManor/Scripts/Inventory/PlayerArmIK.cs"
+  ],
+  "ignore": [
+    "Assets/BlackwoodManor/Fonts/*SDF.asset",
+    "Tools/StoryLogic/bin/*",
+    "Tools/StoryLogic/obj/*",
+    "Tools/StoryLogic.Tests/bin/*",
+    "Tools/StoryLogic.Tests/obj/*",
+    "Builds/*",
+    "Tools/ML/.venv*",
+    "Tools/ML/rl/results/*",
+    "Tools/ML/yolo/runs/*",
+    "Tools/ML/*__pycache__*",
+    "Tools/ML/*.ipynb_checkpoints*",
+    "Temp/*"
+  ],
+  "must_change": [
+    "Assets/BlackwoodManor/Scripts/Debug/YoloDataCapture.cs",
+    "Tools/ML/yolo/prepare_dataset.py",
+    "Tools/ML/yolo/train_yolo.ps1",
+    "Tools/ML/yolo/train_yolo.ipynb",
+    "Tools/ML/yolo/requirements.txt",
+    "Tools/ML/yolo/bw_dataset.yaml",
+    "Tools/ML/yolo/out/dataset_stats.json",
+    "Tools/ML/yolo/LICENSES.md",
+    "Docs/Blackwood/Orchestration/YL1_gemini_report.md",
+    "Docs/Blackwood/CHANGELOG.md",
+    "Docs/Blackwood/HUONG_DAN_CHOI.md"
+  ],
+  "required_files": [
+    "Tools/ML/yolo/train_yolo.ps1",
+    "Tools/ML/yolo/bw_dataset.yaml",
+    "Temp/Blackwood/kaggle/bw_yolo_dataset.zip"
+  ],
+  "images": [
+    {
+      "glob": "Temp/Blackwood/yl1/*.png",
+      "min": 4,
+      "fresh": [
+        "yl1_labels_day.png",
+        "yl1_labels_night.png",
+        "yl1_labels_peake.png",
+        "yl1_smoke_results.png"
+      ]
+    }
+  ],
+  "report_md": {
+    "path": "Docs/Blackwood/Orchestration/YL1_gemini_report.md",
+    "must_contain": [
+      "KAGGLE PACKAGE bw_yolo_dataset.zip size=",
+      "YOLO DATA images=",
+      "YOLO LABEL CHECK bad=",
+      "YOLO SMOKE sec_per_epoch=",
+      "train_yolo.ps1",
+      "AGPL",
+      "run_tests",
+      "Passed"
+    ],
+    "must_not_match": [
+      "Failed: [1-9]",
+      "GameFlow[.]Set[(]",
+      "không (còn )?(có )?(tiêu chí|hạng mục) nào (bị )?bỏ sót"
+    ]
+  }
+}

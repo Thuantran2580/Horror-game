@@ -1,0 +1,74 @@
+{
+  "allowed": [
+    "Assets/BlackwoodManor/Scripts/*",
+    "Assets/BlackwoodManor/Tests/Editor/*",
+    "Assets/BlackwoodManor/Editor/BlackwoodM0Builder.cs",
+    "Assets/BlackwoodManor/Editor/BlackwoodM0Playtest.cs",
+    "Assets/BlackwoodManor/Data/Configs/*",
+    "Assets/BlackwoodManor/Scenes/BW_Main.unity",
+    "Assets/BlackwoodManor/Prefabs/*",
+    "Assets/BlackwoodManor/Materials/*",
+    "Packages/manifest.json",
+    "Packages/packages-lock.json",
+    "ProjectSettings/*",
+    "Assets/BlackwoodManor/Editor/BlackwoodBuildTools.cs",
+    "Assets/BlackwoodManor/Settings/*",
+    "Assets/BlackwoodManor/Rendering/*",
+    "Docs/Blackwood/Orchestration/M1_gemini_report.md",
+    "Docs/Blackwood/CHANGELOG.md",
+    "Docs/Blackwood/HUONG_DAN_CHOI.md"
+  ],
+  "forbidden": [
+    "Assets/BlackwoodManor/Scenes/Source/*",
+    "Assets/BlackwoodManor/Data/Story/BW_StorySpec_v11.asset",
+    "Assets/ThirdParty/*",
+    "Assets/Plugins/*",
+    "Assets/TextMesh Pro/*",
+    "Assets/BlackwoodManor/Scripts/Ghost/GhostAI.cs",
+    "Assets/BlackwoodManor/Data/Story/Children/*",
+    "Assets/BlackwoodManor/Scripts/Inventory/FlashlightItem.cs",
+    "Assets/BlackwoodManor/Scripts/Inventory/PlayerArmIK.cs"
+  ],
+  "ignore": [
+    "Assets/BlackwoodManor/Fonts/*SDF.asset",
+    "Tools/StoryLogic/bin/*",
+    "Tools/StoryLogic/obj/*",
+    "Tools/StoryLogic.Tests/bin/*",
+    "Tools/StoryLogic.Tests/obj/*",
+    "Builds/*"
+  ],
+  "must_change": [
+    "Assets/BlackwoodManor/Scripts/Mobile/*",
+    "Assets/BlackwoodManor/Editor/BlackwoodBuildTools.cs",
+    "Docs/Blackwood/Orchestration/M1_gemini_report.md",
+    "Docs/Blackwood/CHANGELOG.md",
+    "Docs/Blackwood/HUONG_DAN_CHOI.md"
+  ],
+  "images": [
+    {
+      "glob": "Temp/Blackwood/m1/*.png",
+      "min": 4,
+      "fresh": [
+        "m1_touch_hud.png",
+        "m1_mobile_quality.png",
+        "m1_lobby_android.png",
+        "m1_pc_unchanged.png"
+      ]
+    }
+  ],
+  "report_md": {
+    "path": "Docs/Blackwood/Orchestration/M1_gemini_report.md",
+    "must_contain": [
+      "ANDROID BUILD OK",
+      "FPS",
+      "PLAYTEST OLLIE FREED",
+      "run_tests",
+      "Passed"
+    ],
+    "must_not_match": [
+      "Failed: [1-9]",
+      "GameFlow[.]Set[(]",
+      "không (còn )?(có )?(tiêu chí|hạng mục) nào (bị )?bỏ sót"
+    ]
+  }
+}

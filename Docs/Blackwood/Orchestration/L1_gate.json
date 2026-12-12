@@ -1,0 +1,50 @@
+{
+  "allowed": [
+    "Tools/StoryLogic/*",
+    "Tools/StoryLogic.Tests/*",
+    "Docs/Blackwood/Orchestration/L1_gemini_report.md"
+  ],
+  "forbidden": [
+    "Assets/*",
+    "Packages/*",
+    "ProjectSettings/*"
+  ],
+  "ignore": [
+    "Assets/BlackwoodManor/Editor/BlackwoodV11Placement.cs",
+    "Assets/BlackwoodManor/Fonts/*SDF.asset",
+    "Assets/BlackwoodManor/Materials/*",
+    "Assets/BlackwoodManor/Prefabs/V11Props/Derived/*",
+    "Assets/BlackwoodManor/Scenes/BW_Main.unity",
+    "Docs/Blackwood/Orchestration/R2_gemini_report.md",
+    "Docs/Blackwood/Orchestration/R2c_*",
+    "Docs/Blackwood/Orchestration/R3a_gemini_report.md",
+    "Tools/StoryLogic.Tests/bin/*",
+    "Tools/StoryLogic.Tests/obj/*",
+    "Tools/StoryLogic/bin/*",
+    "Tools/StoryLogic/obj/*"
+  ],
+  "must_change": [
+    "Tools/StoryLogic/*",
+    "Tools/StoryLogic.Tests/*",
+    "Docs/Blackwood/Orchestration/L1_gemini_report.md"
+  ],
+  "required_files": [
+    "Tools/StoryLogic/StoryLogic.csproj",
+    "Tools/StoryLogic.Tests/*.csproj"
+  ],
+  "report_md": {
+    "path": "Docs/Blackwood/Orchestration/L1_gemini_report.md",
+    "must_contain": [
+      "dotnet test",
+      "BuildConfig",
+      "GameClock",
+      "ChildRelease",
+      "Outcome",
+      "R4"
+    ],
+    "must_not_match": [
+      "Failed: [1-9]",
+      "không (còn )?(có )?(tiêu chí|hạng mục) nào (bị )?bỏ sót"
+    ]
+  }
+}

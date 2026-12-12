@@ -1,0 +1,56 @@
+# Blackwood co-op: server game headless + LLM cục bộ (Ollama).
+#   docker compose -f Docker/docker-compose.yml up -d --build      # chạy tất cả
+#   docker compose -f Docker/docker-compose.yml logs -f game-server
+#   docker compose -f Docker/docker-compose.yml down
+name: blackwood
+
+services:
+  game-server:
+    build:
+      context: ..
+      dockerfile: Docker/Dockerfile.server
+    image: blackwood/game-server:latest
+    ports:
+      - "${BW_PORT:-7777}:${BW_PORT:-7777}/udp"
+    environment:
+      BW_PORT: "${BW_PORT:-7777}"
+      BW_OLLAMA_ENABLED: "${BW_OLLAMA_ENABLED:-1}"
+      BW_OLLAMA_URL: "${BW_OLLAMA_URL:-http://ollama:11434}"
+      BW_OLLAMA_MODEL: "${BW_OLLAMA_MODEL:-qwen2.5:1.5b}"
+    restart: unless-stopped
+    healthcheck:
+      test:
+        - CMD-SHELL
+        - >-
+          test "$$(readlink /proc/1/exe)" = /srv/blackwood/BlackwoodServer.x86_64
+          && awk -v port="$$BW_PORT" '$$2 ~ (":" sprintf("%04X", port + 0) "$$") { ready=1 } END { exit !ready }' /proc/net/udp
+      interval: 5s
+      timeout: 2s
+      retries: 4
+      start_period: 25s
+    logging:
+      driver: json-file
+      options:
+        max-size: "10m"
+        max-file: "3"
+
+  ollama:
+    image: ollama/ollama:latest
+    ports:
+      - "11434:11434"        # để chơi Host/đơn trên máy này cũng gọi được http://127.0.0.1:11434
+    volumes:
+      - ollama-models:/root/.ollama
+    restart: unless-stopped
+
+  # Chạy một lần để tải model (lần đầu ~1 GB)
+  ollama-pull:
+    image: ollama/ollama:latest
+    depends_on:
+      - ollama
+    environment:
+      OLLAMA_HOST: "ollama:11434"
+    entrypoint: ["/bin/sh", "-c", "sleep 5 && ollama pull ${BW_OLLAMA_MODEL:-qwen2.5:1.5b}"]
+    restart: "no"
+
+volumes:
+  ollama-models:

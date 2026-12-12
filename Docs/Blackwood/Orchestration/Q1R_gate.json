@@ -1,0 +1,66 @@
+{
+  "allowed": [
+    "Assets/BlackwoodManor/Scripts/Net/CoopSessionManager.cs",
+    "Assets/BlackwoodManor/Scripts/Net/NetStorySync.cs",
+    "Assets/BlackwoodManor/Scripts/Net/NetPlayerProxy.cs",
+    "Assets/BlackwoodManor/Scripts/Net/CoopRules.cs",
+    "Assets/BlackwoodManor/Scripts/UI/DeathScreenManager.cs",
+    "Assets/BlackwoodManor/Scripts/UI/LoadingScreen.cs",
+    "Assets/BlackwoodManor/Tests/Editor/CoopNetTests.cs",
+    "Docs/Blackwood/CHANGELOG.md",
+    "Docs/Blackwood/HUONG_DAN_CHOI.md",
+    "Docs/Blackwood/Orchestration/Q1R_gemini_report.md"
+  ],
+  "forbidden": [
+    "Assets/BlackwoodManor/Scenes/Source/*",
+    "Assets/BlackwoodManor/Data/Story/BW_StorySpec_v11.asset",
+    "Assets/ThirdParty/*",
+    "Assets/Plugins/*",
+    "Assets/TextMesh Pro/*",
+    "Assets/BlackwoodManor/Scripts/Ghost/GhostAI.cs",
+    "Assets/BlackwoodManor/Data/Story/Children/*",
+    "Assets/BlackwoodManor/Scripts/Inventory/FlashlightItem.cs",
+    "Assets/BlackwoodManor/Scripts/Inventory/PlayerArmIK.cs",
+    "Packages/*",
+    "ProjectSettings/*"
+  ],
+  "ignore": [
+    "Assets/BlackwoodManor/Fonts/*SDF.asset",
+    "Tools/StoryLogic/bin/*",
+    "Tools/StoryLogic/obj/*",
+    "Tools/StoryLogic.Tests/bin/*",
+    "Tools/StoryLogic.Tests/obj/*",
+    "Builds/*"
+  ],
+  "must_change": [
+    "Assets/BlackwoodManor/Scripts/Net/CoopSessionManager.cs",
+    "Assets/BlackwoodManor/Scripts/Net/NetStorySync.cs",
+    "Docs/Blackwood/CHANGELOG.md",
+    "Docs/Blackwood/HUONG_DAN_CHOI.md",
+    "Docs/Blackwood/Orchestration/Q1R_gemini_report.md"
+  ],
+  "images": [
+    {
+      "glob": "Temp/Blackwood/q1r/*.png",
+      "min": 2,
+      "fresh": [
+        "q1r_menu_recovery.png",
+        "q1r_deferred_death.png"
+      ]
+    }
+  ],
+  "report_md": {
+    "path": "Docs/Blackwood/Orchestration/Q1R_gemini_report.md",
+    "must_contain": [
+      "Q1R MENU RECOVERY PASS",
+      "Q1R DEFERRED DEATH PASS",
+      "run_tests",
+      "Passed",
+      "slot 2"
+    ],
+    "must_not_match": [
+      "Failed: [1-9]",
+      "GameFlow[.]Set[(]"
+    ]
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "allowed": [
+    "Assets/BlackwoodManor/Scripts/Story/*",
+    "Assets/BlackwoodManor/Scripts/UI/MainMenuController.cs",
+    "Assets/BlackwoodManor/Scripts/UI/DeathScreenManager.cs",
+    "Assets/BlackwoodManor/Scripts/Core/*",
+    "Assets/BlackwoodManor/Scripts/Save/*",
+    "Assets/BlackwoodManor/Scripts/*/SaveData.cs",
+    "Assets/BlackwoodManor/Scripts/*/SaveSystem.cs",
+    "Assets/BlackwoodManor/Scripts/*/GameManager.cs",
+    "Assets/BlackwoodManor/Tests/Editor/*",
+    "Assets/BlackwoodManor/Editor/BlackwoodM0Builder.cs",
+    "Assets/BlackwoodManor/Editor/BlackwoodM0Playtest.cs",
+    "Assets/BlackwoodManor/Data/Configs/BW_TextTable.asset",
+    "Assets/BlackwoodManor/Data/Configs/BW_StoryCampaign_B.asset",
+    "Assets/BlackwoodManor/Scenes/BW_Main.unity",
+    "Docs/Blackwood/Orchestration/R5a_gemini_report.md"
+  ],
+  "forbidden": [
+    "Assets/BlackwoodManor/Scenes/Source/*",
+    "Assets/BlackwoodManor/Data/Story/BW_StorySpec_v11.asset",
+    "Assets/ThirdParty/*", "Assets/Plugins/*", "Assets/TextMesh Pro/*",
+    "Assets/BlackwoodManor/Scripts/Ghost/GhostAI.cs",
+    "Packages/*", "ProjectSettings/*"
+  ],
+  "ignore": [
+    "Assets/BlackwoodManor/Fonts/*SDF.asset",
+    "Tools/Blender/*",
+    "Docs/Blackwood/Orchestration/B1_*",
+    "Tools/StoryLogic/bin/*", "Tools/StoryLogic/obj/*",
+    "Tools/StoryLogic.Tests/bin/*", "Tools/StoryLogic.Tests/obj/*"
+  ],
+  "must_change": [
+    "Assets/BlackwoodManor/Scenes/BW_Main.unity",
+    "Assets/BlackwoodManor/Editor/BlackwoodM0Builder.cs",
+    "Assets/BlackwoodManor/Scripts/UI/DeathScreenManager.cs",
+    "Docs/Blackwood/Orchestration/R5a_gemini_report.md"
+  ],
+  "images": [{"glob": "Temp/Blackwood/r5a/*.png", "min": 4,
+              "fresh": ["r5a_spawn.png", "r5a_death.png", "r5a_respawn.png", "r5a_loaded.png"]}],
+  "report_md": {
+    "path": "Docs/Blackwood/Orchestration/R5a_gemini_report.md",
+    "must_contain": ["campaignConfig", "ownedCounters", "collectedIds", "BeVietnamPro", "run_tests", "Passed", "slot 2"],
+    "must_not_match": ["Failed: [1-9]", "GameFlow[.]Set[(]", "không (còn )?(có )?(tiêu chí|hạng mục) nào (bị )?bỏ sót"]
+  }
+}

@@ -1,0 +1,10 @@
+path: ../../../Temp/Blackwood/yolo_dataset
+train: images/train
+val: images/val
+test: images/test
+names:
+  0: peake
+  1: wisp
+  2: pickup
+  3: hiding_spot
+  4: door

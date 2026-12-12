@@ -1,0 +1,5542 @@
+{
+    "episodesPerPolicy": 200,
+    "episodes": [
+        {
+            "policy": "fsm",
+            "personality": "Explorer",
+            "seed": 42100,
+            "caught": false,
+            "seconds": 180.0016326904297,
+            "blinds": 0,
+            "outcome": "Timeout"
+        },
+        {
+            "policy": "fsm",
+            "personality": "Explorer",
+            "seed": 42101,
+            "caught": true,
+            "seconds": 26.0404052734375,
+            "blinds": 0,
+            "outcome": "Caught"
+        },
+        {
+            "policy": "fsm",
+            "personality": "Explorer",
+            "seed": 42102,
+            "caught": true,
+            "seconds": 34.34059524536133,
+            "blinds": 0,
+            "outcome": "Caught"
+        },
+        {
+            "policy": "fsm",
+            "personality": "Explorer",
+            "seed": 42103,
+            "caught": true,
+            "seconds": 111.5932846069336,
+            "blinds": 0,
+            "outcome": "Caught"
+        },
+        {
+            "policy": "fsm",
+            "personality": "Explorer",
+            "seed": 42104,
+            "caught": true,
+            "seconds": 83.7579574584961,
+            "blinds": 0,
+            "outcome": "Caught"
+        },
+        {
+            "policy": "fsm",
+            "personality": "Explorer",
+            "seed": 42105,
+            "caught": true,
+            "seconds": 73.31970977783203,
+            "blinds": 0,
+            "outcome": "Caught"
+        },
+        {
+            "policy": "fsm",
+            "personality": "Explorer",
+            "seed": 42106,
+            "caught": true,
+            "seconds": 32.24054718017578,
+            "blinds": 0,
+            "outcome": "Caught"
+        },
+        {
+            "policy": "fsm",
+            "personality": "Explorer",
+            "seed": 42107,
+            "caught": true,
+            "seconds": 151.93563842773438,
+            "blinds": 0,
+            "outcome": "Caught"
+        },
+        {
+            "policy": "fsm",
+            "personality": "Explorer",
+            "seed": 42108,
+            "caught": true,
+            "seconds": 10.720054626464844,
+            "blinds": 0,
+            "outcome": "Caught"
+        },
+        {
+            "policy": "fsm",
+            "personality": "Explorer",
+            "seed": 42109,
+            "caught": true,
+            "seconds": 117.81224060058594,
+            "blinds": 0,
+            "outcome": "Caught"
+        },
+        {
+            "policy": "fsm",
+            "personality": "Explorer",
+            "seed": 42110,
+            "caught": true,
+            "seconds": 145.69430541992188,
+            "blinds": 0,
+            "outcome": "Caught"
+        },
+        {
+            "policy": "fsm",
+            "personality": "Explorer",
+            "seed": 42111,
+            "caught": true,
+            "seconds": 11.560073852539063,
+            "blinds": 0,
+            "outcome": "Caught"
+        },
+        {
+            "policy": "fsm",
+            "personality": "Explorer",
+            "seed": 42112,
+            "caught": true,
+            "seconds": 120.31182098388672,
+            "blinds": 0,
+            "outcome": "Caught"
+        },
+        {
+            "policy": "fsm",
+            "personality": "Explorer",
+            "seed": 42113,
+            "caught": true,
+            "seconds": 8.079994201660157,
+            "blinds": 0,
+            "outcome": "Caught"
+        },
+        {
+            "policy": "fsm",
+            "personality": "Explorer",
+            "seed": 42114,
+            "caught": true,
+            "seconds": 26.0404052734375,
+            "blinds": 0,
+            "outcome": "Caught"
+        },
+        {
+            "policy": "fsm",
+            "personality": "Explorer",
+            "seed": 42115,
+            "caught": false,
+            "seconds": 180.0016326904297,
+            "blinds": 0,
+            "outcome": "Timeout"
+        },
+        {
+            "policy": "fsm",
+            "personality": "Explorer",
+            "seed": 42116,
+            "caught": true,
+            "seconds": 156.1565399169922,
+            "blinds": 0,
+            "outcome": "Caught"
+        },
+        {
+            "policy": "fsm",
+            "personality": "Explorer",
+            "seed": 42117,
+            "caught": true,
+            "seconds": 160.1573944091797,
+            "blinds": 0,
+            "outcome": "Caught"
+        },
+        {
+            "policy": "fsm",
+            "personality": "Explorer",
+            "seed": 42118,
+            "caught": true,
+            "seconds": 3.719996690750122,
+            "blinds": 0,
+            "outcome": "Caught"
+        },
+        {
+            "policy": "fsm",
+            "personality": "Explorer",
+            "seed": 42119,
+            "caught": true,
+            "seconds": 39.36071014404297,
+            "blinds": 0,
+            "outcome": "Caught"
+        },
+        {
+            "policy": "fsm",
+            "personality": "Explorer",
+            "seed": 42120,
+            "caught": true,
+            "seconds": 119.83190155029297,
+            "blinds": 0,
+            "outcome": "Caught"
+        },
+        {
+            "policy": "fsm",
+            "personality": "Explorer",
+            "seed": 42121,
+            "caught": false,
+            "seconds": 180.0016326904297,
+            "blinds": 0,
+            "outcome": "Timeout"
+        },
+        {
+            "policy": "fsm",
+            "personality": "Explorer",
+            "seed": 42122,
+            "caught": true,
+            "seconds": 13.360115051269532,
+            "blinds": 0,
+            "outcome": "Caught"
+        },
+        {
+            "policy": "fsm",
+            "personality": "Explorer",
+            "seed": 42123,
+            "caught": true,
+            "seconds": 49.28093719482422,
+            "blinds": 0,
+            "outcome": "Caught"
+        },
+        {
+            "policy": "fsm",
+            "personality": "Explorer",
+            "seed": 42124,
+            "caught": true,
+            "seconds": 16.280181884765626,
+            "blinds": 0,
+            "outcome": "Caught"
+        },
+        {
+            "policy": "fsm",
+            "personality": "Explorer",
+            "seed": 42125,
+            "caught": true,
+            "seconds": 8.480003356933594,
+            "blinds": 0,
+            "outcome": "Caught"
+        },
+        {
+            "policy": "fsm",
+            "personality": "Explorer",
+            "seed": 42126,
+            "caught": false,
+            "seconds": 180.0016326904297,
+            "blinds": 0,
+            "outcome": "Timeout"
+        },
+        {
+            "policy": "fsm",
+            "personality": "Explorer",
+            "seed": 42127,
+            "caught": true,
+            "seconds": 64.72115325927735,
+            "blinds": 0,
+            "outcome": "Caught"
+        },
+        {
+            "policy": "fsm",
+            "personality": "Explorer",
+            "seed": 42128,
+            "caught": true,
+            "seconds": 173.74029541015626,
+            "blinds": 0,
+            "outcome": "Caught"
+        },
+        {
+            "policy": "fsm",
+            "personality": "Explorer",
+            "seed": 42129,
+            "caught": true,
+            "seconds": 12.980106353759766,
+            "blinds": 0,
+            "outcome": "Caught"
+        },
+        {
+            "policy": "fsm",
+            "personality": "Explorer",
+            "seed": 42130,
+            "caught": true,
+            "seconds": 152.375732421875,
+            "blinds": 0,
+            "outcome": "Caught"
+        },
+        {
+            "policy": "fsm",
+            "personality": "Explorer",
+            "seed": 42131,
+            "caught": true,
+            "seconds": 142.0735321044922,
+            "blinds": 0,
+            "outcome": "Caught"
+        },
+        {
+            "policy": "fsm",
+            "personality": "Explorer",
+            "seed": 42132,
+            "caught": true,
+            "seconds": 11.520072937011719,
+            "blinds": 0,
+            "outcome": "Caught"
+        },
+        {
+            "policy": "fsm",
+            "personality": "Explorer",
+            "seed": 42133,
+            "caught": true,
+            "seconds": 122.61143493652344,
+            "blinds": 0,
+            "outcome": "Caught"
+        },
+        {
+            "policy": "fsm",
+            "personality": "Explorer",
+            "seed": 42134,
+            "caught": true,
+            "seconds": 17.700214385986329,
+            "blinds": 0,
+            "outcome": "Caught"
+        },
+        {
+            "policy": "fsm",
+            "personality": "Explorer",
+            "seed": 42135,
+            "caught": true,
+            "seconds": 59.52117156982422,
+            "blinds": 0,
+            "outcome": "Caught"
+        },
+        {
+            "policy": "fsm",
+            "personality": "Explorer",
+            "seed": 42136,
+            "caught": true,
+            "seconds": 58.02113723754883,
+            "blinds": 0,
+            "outcome": "Caught"
+        },
+        {
+            "policy": "fsm",
+            "personality": "Explorer",
+            "seed": 42137,
+            "caught": true,
+            "seconds": 126.77073669433594,
+            "blinds": 0,
+            "outcome": "Caught"
+        },
+        {
+            "policy": "fsm",
+            "personality": "Explorer",
+            "seed": 42138,
+            "caught": true,
+            "seconds": 12.18008804321289,
+            "blinds": 0,
+            "outcome": "Caught"
+        },
+        {
+            "policy": "fsm",
+            "personality": "Explorer",
+            "seed": 42139,
+            "caught": true,
+            "seconds": 52.561012268066409,
+            "blinds": 0,
+            "outcome": "Caught"
+        },
+        {
+            "policy": "fsm",
+            "personality": "Explorer",
+            "seed": 42140,
+            "caught": true,
+            "seconds": 83.73796081542969,
+            "blinds": 0,
+            "outcome": "Caught"
+        },
+        {
+            "policy": "fsm",
+            "personality": "Explorer",
+            "seed": 42141,
+            "caught": true,
+            "seconds": 153.61599731445313,
+            "blinds": 0,
+            "outcome": "Caught"
+        },
+        {
+            "policy": "fsm",
+            "personality": "Explorer",
+            "seed": 42142,
+            "caught": true,
+            "seconds": 11.300067901611329,
+            "blinds": 0,
+            "outcome": "Caught"
+        },
+        {
+            "policy": "fsm",
+            "personality": "Explorer",
+            "seed": 42143,
+            "caught": true,
+            "seconds": 148.7549591064453,
+            "blinds": 0,
+            "outcome": "Caught"
+        },
+        {
+            "policy": "fsm",
+            "personality": "Explorer",
+            "seed": 42144,
+            "caught": true,
+            "seconds": 14.980152130126954,
+            "blinds": 0,
+            "outcome": "Caught"
+        },
+        {
+            "policy": "fsm",
+            "personality": "Explorer",
+            "seed": 42145,
+            "caught": true,
+            "seconds": 158.81710815429688,
+            "blinds": 0,
+            "outcome": "Caught"
+        },
+        {
+            "policy": "fsm",
+            "personality": "Explorer",
+            "seed": 42146,
+            "caught": true,
+            "seconds": 2.2199981212615969,
+            "blinds": 0,
+            "outcome": "Caught"
+        },
+        {
+            "policy": "fsm",
+            "personality": "Explorer",
+            "seed": 42147,
+            "caught": true,
+            "seconds": 140.07310485839845,
+            "blinds": 0,
+            "outcome": "Caught"
+        },
+        {
+            "policy": "fsm",
+            "personality": "Explorer",
+            "seed": 42148,
+            "caught": true,
+            "seconds": 14.700145721435547,
+            "blinds": 0,
+            "outcome": "Caught"
+        },
+        {
+            "policy": "fsm",
+            "personality": "Explorer",
+            "seed": 42149,
+            "caught": true,
+            "seconds": 21.800308227539064,
+            "blinds": 0,
+            "outcome": "Caught"
+        },
+        {
+            "policy": "fsm",
+            "personality": "Hider",
+            "seed": 42150,
+            "caught": true,
+            "seconds": 10.860057830810547,
+            "blinds": 0,
+            "outcome": "Caught"
+        },
+        {
+            "policy": "fsm",
+            "personality": "Hider",
+            "seed": 42151,
+            "caught": false,
+            "seconds": 180.0016326904297,
+            "blinds": 0,
+            "outcome": "Timeout"
+        },
+        {
+            "policy": "fsm",
+            "personality": "Hider",
+            "seed": 42152,
+            "caught": true,
+            "seconds": 48.380916595458987,
+            "blinds": 0,
+            "outcome": "Caught"
+        },
+        {
+            "policy": "fsm",
+            "personality": "Hider",
+            "seed": 42153,
+            "caught": true,
+            "seconds": 3.359997034072876,
+            "blinds": 0,
+            "outcome": "Caught"
+        },
+        {
+            "policy": "fsm",
+            "personality": "Hider",
+            "seed": 42154,
+            "caught": true,
+            "seconds": 88.11722564697266,
+            "blinds": 0,
+            "outcome": "Caught"
+        },
+        {
+            "policy": "fsm",
+            "personality": "Hider",
+            "seed": 42155,
+            "caught": true,
+            "seconds": 24.200363159179689,
+            "blinds": 0,
+            "outcome": "Caught"
+        },
+        {
+            "policy": "fsm",
+            "personality": "Hider",
+            "seed": 42156,
+            "caught": true,
+            "seconds": 22.160316467285158,
+            "blinds": 0,
+            "outcome": "Caught"
+        },
+        {
+            "policy": "fsm",
+            "personality": "Hider",
+            "seed": 42157,
+            "caught": true,
+            "seconds": 6.59999418258667,
+            "blinds": 0,
+            "outcome": "Caught"
+        },
+        {
+            "policy": "fsm",
+            "personality": "Hider",
+            "seed": 42158,
+            "caught": true,
+            "seconds": 16.500186920166017,
+            "blinds": 0,
+            "outcome": "Caught"
+        },
+        {
+            "policy": "fsm",
+            "personality": "Hider",
+            "seed": 42159,
+            "caught": true,
+            "seconds": 28.200454711914064,
+            "blinds": 0,
+            "outcome": "Caught"
+        },
+        {
+            "policy": "fsm",
+            "personality": "Hider",
+            "seed": 42160,
+            "caught": true,
+            "seconds": 39.90072250366211,
+            "blinds": 0,
+            "outcome": "Caught"
+        },
+        {
+            "policy": "fsm",
+            "personality": "Hider",
+            "seed": 42161,
+            "caught": false,
+            "seconds": 180.0016326904297,
+            "blinds": 0,
+            "outcome": "Timeout"
+        },
+        {
+            "policy": "fsm",
+            "personality": "Hider",
+            "seed": 42162,
+            "caught": true,
+            "seconds": 37.68067169189453,
+            "blinds": 0,
+            "outcome": "Caught"
+        },
+        {
+            "policy": "fsm",
+            "personality": "Hider",
+            "seed": 42163,
+            "caught": true,
+            "seconds": 7.779993057250977,
+            "blinds": 0,
+            "outcome": "Caught"
+        },
+        {
+            "policy": "fsm",
+            "personality": "Hider",
+            "seed": 42164,
+            "caught": false,
+            "seconds": 180.0016326904297,
+            "blinds": 0,
+            "outcome": "Timeout"
+        },
+        {
+            "policy": "fsm",
+            "personality": "Hider",
+            "seed": 42165,
+            "caught": false,
+            "seconds": 180.0016326904297,
+            "blinds": 0,
+            "outcome": "Timeout"
+        },
+        {
+            "policy": "fsm",
+            "personality": "Hider",
+            "seed": 42166,
+            "caught": true,
+            "seconds": 30.5205078125,
+            "blinds": 0,
+            "outcome": "Caught"
+        },
+        {
+            "policy": "fsm",
+            "personality": "Hider",
+            "seed": 42167,
+            "caught": true,
+            "seconds": 19.000244140625,
+            "blinds": 0,
+            "outcome": "Caught"
+        },
+        {
+            "policy": "fsm",
+            "personality": "Hider",
+            "seed": 42168,
+            "caught": true,
+            "seconds": 17.160202026367189,
+            "blinds": 0,
+            "outcome": "Caught"
+        },
+        {
+            "policy": "fsm",
+            "personality": "Hider",
+            "seed": 42169,
+            "caught": false,
+            "seconds": 180.0016326904297,
+            "blinds": 0,
+            "outcome": "Timeout"
+        },
+        {
+            "policy": "fsm",
+            "personality": "Hider",
+            "seed": 42170,
+            "caught": true,
+            "seconds": 24.260364532470704,
+            "blinds": 0,
+            "outcome": "Caught"
+        },
+        {
+            "policy": "fsm",
+            "personality": "Hider",
+            "seed": 42171,
+            "caught": true,
+            "seconds": 39.88072204589844,
+            "blinds": 0,
+            "outcome": "Caught"
+        },
+        {
+            "policy": "fsm",
+            "personality": "Hider",
+            "seed": 42172,
+            "caught": false,
+            "seconds": 180.0016326904297,
+            "blinds": 0,
+            "outcome": "Timeout"
+        },
+        {
+            "policy": "fsm",
+            "personality": "Hider",
+            "seed": 42173,
+            "caught": true,
+            "seconds": 21.100292205810548,
+            "blinds": 0,
+            "outcome": "Caught"
+        },
+        {
+            "policy": "fsm",
+            "personality": "Hider",
+            "seed": 42174,
+            "caught": true,
+            "seconds": 71.54000854492188,
+            "blinds": 0,
+            "outcome": "Caught"
+        },
+        {
+            "policy": "fsm",
+            "personality": "Hider",
+            "seed": 42175,
+            "caught": true,
+            "seconds": 30.560508728027345,
+            "blinds": 0,
+            "outcome": "Caught"
+        },
+        {
+            "policy": "fsm",
+            "personality": "Hider",
+            "seed": 42176,
+            "caught": true,
+            "seconds": 24.7603759765625,
+            "blinds": 0,
+            "outcome": "Caught"
+        },
+        {
+            "policy": "fsm",
+            "personality": "Hider",
+            "seed": 42177,
+            "caught": true,
+            "seconds": 35.260616302490237,
+            "blinds": 0,
+            "outcome": "Caught"
+        },
+        {
+            "policy": "fsm",
+            "personality": "Hider",
+            "seed": 42178,
+            "caught": true,
+            "seconds": 20.420276641845704,
+            "blinds": 0,
+            "outcome": "Caught"
+        },
+        {
+            "policy": "fsm",
+            "personality": "Hider",
+            "seed": 42179,
+            "caught": true,
+            "seconds": 30.980518341064454,
+            "blinds": 0,
+            "outcome": "Caught"
+        },
+        {
+            "policy": "fsm",
+            "personality": "Hider",
+            "seed": 42180,
+            "caught": true,
+            "seconds": 14.360137939453125,
+            "blinds": 0,
+            "outcome": "Caught"
+        },
+        {
+            "policy": "fsm",
+            "personality": "Hider",
+            "seed": 42181,
+            "caught": true,
+            "seconds": 82.89810180664063,
+            "blinds": 0,
+            "outcome": "Caught"
+        },
+        {
+            "policy": "fsm",
+            "personality": "Hider",
+            "seed": 42182,
+            "caught": false,
+            "seconds": 180.0016326904297,
+            "blinds": 0,
+            "outcome": "Timeout"
+        },
+        {
+            "policy": "fsm",
+            "personality": "Hider",
+            "seed": 42183,
+            "caught": true,
+            "seconds": 14.760147094726563,
+            "blinds": 0,
+            "outcome": "Caught"
+        },
+        {
+            "policy": "fsm",
+            "personality": "Hider",
+            "seed": 42184,
+            "caught": true,
+            "seconds": 72.51984405517578,
+            "blinds": 0,
+            "outcome": "Caught"
+        },
+        {
+            "policy": "fsm",
+            "personality": "Hider",
+            "seed": 42185,
+            "caught": true,
+            "seconds": 20.960289001464845,
+            "blinds": 0,
+            "outcome": "Caught"
+        },
+        {
+            "policy": "fsm",
+            "personality": "Hider",
+            "seed": 42186,
+            "caught": true,
+            "seconds": 22.560325622558595,
+            "blinds": 0,
+            "outcome": "Caught"
+        },
+        {
+            "policy": "fsm",
+            "personality": "Hider",
+            "seed": 42187,
+            "caught": true,
+            "seconds": 137.012451171875,
+            "blinds": 0,
+            "outcome": "Caught"
+        },
+        {
+            "policy": "fsm",
+            "personality": "Hider",
+            "seed": 42188,
+            "caught": false,
+            "seconds": 180.0016326904297,
+            "blinds": 0,
+            "outcome": "Timeout"
+        },
+        {
+            "policy": "fsm",
+            "personality": "Hider",
+            "seed": 42189,
+            "caught": true,
+            "seconds": 53.80104064941406,
+            "blinds": 0,
+            "outcome": "Caught"
+        },
+        {
+            "policy": "fsm",
+            "personality": "Hider",
+            "seed": 42190,
+            "caught": true,
+            "seconds": 129.9109344482422,
+            "blinds": 0,
+            "outcome": "Caught"
+        },
+        {
+            "policy": "fsm",
+            "personality": "Hider",
+            "seed": 42191,
+            "caught": false,
+            "seconds": 180.0016326904297,
+            "blinds": 0,
+            "outcome": "Timeout"
+        },
+        {
+            "policy": "fsm",
+            "personality": "Hider",
+            "seed": 42192,
+            "caught": true,
+            "seconds": 25.980403900146486,
+            "blinds": 0,
+            "outcome": "Caught"
+        },
+        {
+            "policy": "fsm",
+            "personality": "Hider",
+            "seed": 42193,
+            "caught": true,
+            "seconds": 32.78055953979492,
+            "blinds": 0,
+            "outcome": "Caught"
+        },
+        {
+            "policy": "fsm",
+            "personality": "Hider",
+            "seed": 42194,
+            "caught": true,
+            "seconds": 35.10061264038086,
+            "blinds": 0,
+            "outcome": "Caught"
+        },
+        {
+            "policy": "fsm",
+            "personality": "Hider",
+            "seed": 42195,
+            "caught": true,
+            "seconds": 31.400527954101564,
+            "blinds": 0,
+            "outcome": "Caught"
+        },
+        {
+            "policy": "fsm",
+            "personality": "Hider",
+            "seed": 42196,
+            "caught": true,
+            "seconds": 22.660327911376954,
+            "blinds": 0,
+            "outcome": "Caught"
+        },
+        {
+            "policy": "fsm",
+            "personality": "Hider",
+            "seed": 42197,
+            "caught": true,
+            "seconds": 23.300342559814454,
+            "blinds": 0,
+            "outcome": "Caught"
+        },
+        {
+            "policy": "fsm",
+            "personality": "Hider",
+            "seed": 42198,
+            "caught": true,
+            "seconds": 30.30050277709961,
+            "blinds": 0,
+            "outcome": "Caught"
+        },
+        {
+            "policy": "fsm",
+            "personality": "Hider",
+            "seed": 42199,
+            "caught": false,
+            "seconds": 180.0016326904297,
+            "blinds": 0,
+            "outcome": "Timeout"
+        },
+        {
+            "policy": "fsm",
+            "personality": "Sprinter",
+            "seed": 42200,
+            "caught": true,
+            "seconds": 25.060382843017579,
+            "blinds": 0,
+            "outcome": "Caught"
+        },
+        {
+            "policy": "fsm",
+            "personality": "Sprinter",
+            "seed": 42201,
+            "caught": true,
+            "seconds": 24.700374603271486,
+            "blinds": 0,
+            "outcome": "Caught"
+        },
+        {
+            "policy": "fsm",
+            "personality": "Sprinter",
+            "seed": 42202,
+            "caught": true,
+            "seconds": 26.200408935546876,
+            "blinds": 0,
+            "outcome": "Caught"
+        },
+        {
+            "policy": "fsm",
+            "personality": "Sprinter",
+            "seed": 42203,
+            "caught": false,
+            "seconds": 51.380985260009769,
+            "blinds": 0,
+            "outcome": "BotSafeInHale"
+        },
+        {
+            "policy": "fsm",
+            "personality": "Sprinter",
+            "seed": 42204,
+            "caught": false,
+            "seconds": 63.1612548828125,
+            "blinds": 0,
+            "outcome": "BotSafeInHale"
+        },
+        {
+            "policy": "fsm",
+            "personality": "Sprinter",
+            "seed": 42205,
+            "caught": true,
+            "seconds": 12.360092163085938,
+            "blinds": 0,
+            "outcome": "Caught"
+        },
+        {
+            "policy": "fsm",
+            "personality": "Sprinter",
+            "seed": 42206,
+            "caught": false,
+            "seconds": 66.00093841552735,
+            "blinds": 0,
+            "outcome": "BotSafeInHale"
+        },
+        {
+            "policy": "fsm",
+            "personality": "Sprinter",
+            "seed": 42207,
+            "caught": false,
+            "seconds": 47.48089599609375,
+            "blinds": 0,
+            "outcome": "BotSafeInHale"
+        },
+        {
+            "policy": "fsm",
+            "personality": "Sprinter",
+            "seed": 42208,
+            "caught": false,
+            "seconds": 62.28123474121094,
+            "blinds": 0,
+            "outcome": "BotSafeInHale"
+        },
+        {
+            "policy": "fsm",
+            "personality": "Sprinter",
+            "seed": 42209,
+            "caught": false,
+            "seconds": 32.68055725097656,
+            "blinds": 0,
+            "outcome": "BotSafeInHale"
+        },
+        {
+            "policy": "fsm",
+            "personality": "Sprinter",
+            "seed": 42210,
+            "caught": false,
+            "seconds": 52.761016845703128,
+            "blinds": 0,
+            "outcome": "BotSafeInHale"
+        },
+        {
+            "policy": "fsm",
+            "personality": "Sprinter",
+            "seed": 42211,
+            "caught": true,
+            "seconds": 11.820079803466797,
+            "blinds": 0,
+            "outcome": "Caught"
+        },
+        {
+            "policy": "fsm",
+            "personality": "Sprinter",
+            "seed": 42212,
+            "caught": false,
+            "seconds": 62.781246185302737,
+            "blinds": 0,
+            "outcome": "BotSafeInHale"
+        },
+        {
+            "policy": "fsm",
+            "personality": "Sprinter",
+            "seed": 42213,
+            "caught": false,
+            "seconds": 62.70124435424805,
+            "blinds": 0,
+            "outcome": "BotSafeInHale"
+        },
+        {
+            "policy": "fsm",
+            "personality": "Sprinter",
+            "seed": 42214,
+            "caught": false,
+            "seconds": 61.02120590209961,
+            "blinds": 0,
+            "outcome": "BotSafeInHale"
+        },
+        {
+            "policy": "fsm",
+            "personality": "Sprinter",
+            "seed": 42215,
+            "caught": true,
+            "seconds": 10.760055541992188,
+            "blinds": 0,
+            "outcome": "Caught"
+        },
+        {
+            "policy": "fsm",
+            "personality": "Sprinter",
+            "seed": 42216,
+            "caught": false,
+            "seconds": 37.940677642822269,
+            "blinds": 0,
+            "outcome": "BotSafeInHale"
+        },
+        {
+            "policy": "fsm",
+            "personality": "Sprinter",
+            "seed": 42217,
+            "caught": true,
+            "seconds": 14.720146179199219,
+            "blinds": 0,
+            "outcome": "Caught"
+        },
+        {
+            "policy": "fsm",
+            "personality": "Sprinter",
+            "seed": 42218,
+            "caught": false,
+            "seconds": 63.56126403808594,
+            "blinds": 0,
+            "outcome": "BotSafeInHale"
+        },
+        {
+            "policy": "fsm",
+            "personality": "Sprinter",
+            "seed": 42219,
+            "caught": false,
+            "seconds": 56.081092834472659,
+            "blinds": 0,
+            "outcome": "BotSafeInHale"
+        },
+        {
+            "policy": "fsm",
+            "personality": "Sprinter",
+            "seed": 42220,
+            "caught": false,
+            "seconds": 50.78097152709961,
+            "blinds": 0,
+            "outcome": "BotSafeInHale"
+        },
+        {
+            "policy": "fsm",
+            "personality": "Sprinter",
+            "seed": 42221,
+            "caught": false,
+            "seconds": 54.94106674194336,
+            "blinds": 0,
+            "outcome": "BotSafeInHale"
+        },
+        {
+            "policy": "fsm",
+            "personality": "Sprinter",
+            "seed": 42222,
+            "caught": false,
+            "seconds": 49.980953216552737,
+            "blinds": 0,
+            "outcome": "BotSafeInHale"
+        },
+        {
+            "policy": "fsm",
+            "personality": "Sprinter",
+            "seed": 42223,
+            "caught": false,
+            "seconds": 50.28096008300781,
+            "blinds": 0,
+            "outcome": "BotSafeInHale"
+        },
+        {
+            "policy": "fsm",
+            "personality": "Sprinter",
+            "seed": 42224,
+            "caught": true,
+            "seconds": 11.820079803466797,
+            "blinds": 0,
+            "outcome": "Caught"
+        },
+        {
+            "policy": "fsm",
+            "personality": "Sprinter",
+            "seed": 42225,
+            "caught": false,
+            "seconds": 63.46126174926758,
+            "blinds": 0,
+            "outcome": "BotSafeInHale"
+        },
+        {
+            "policy": "fsm",
+            "personality": "Sprinter",
+            "seed": 42226,
+            "caught": false,
+            "seconds": 66.54084777832031,
+            "blinds": 0,
+            "outcome": "BotSafeInHale"
+        },
+        {
+            "policy": "fsm",
+            "personality": "Sprinter",
+            "seed": 42227,
+            "caught": false,
+            "seconds": 63.68126678466797,
+            "blinds": 0,
+            "outcome": "BotSafeInHale"
+        },
+        {
+            "policy": "fsm",
+            "personality": "Sprinter",
+            "seed": 42228,
+            "caught": false,
+            "seconds": 49.2209358215332,
+            "blinds": 0,
+            "outcome": "BotSafeInHale"
+        },
+        {
+            "policy": "fsm",
+            "personality": "Sprinter",
+            "seed": 42229,
+            "caught": true,
+            "seconds": 2.4799978733062746,
+            "blinds": 0,
+            "outcome": "Caught"
+        },
+        {
+            "policy": "fsm",
+            "personality": "Sprinter",
+            "seed": 42230,
+            "caught": true,
+            "seconds": 6.659994125366211,
+            "blinds": 0,
+            "outcome": "Caught"
+        },
+        {
+            "policy": "fsm",
+            "personality": "Sprinter",
+            "seed": 42231,
+            "caught": true,
+            "seconds": 4.739995956420898,
+            "blinds": 0,
+            "outcome": "Caught"
+        },
+        {
+            "policy": "fsm",
+            "personality": "Sprinter",
+            "seed": 42232,
+            "caught": true,
+            "seconds": 38.360687255859378,
+            "blinds": 0,
+            "outcome": "Caught"
+        },
+        {
+            "policy": "fsm",
+            "personality": "Sprinter",
+            "seed": 42233,
+            "caught": false,
+            "seconds": 43.920814514160159,
+            "blinds": 0,
+            "outcome": "BotSafeInHale"
+        },
+        {
+            "policy": "fsm",
+            "personality": "Sprinter",
+            "seed": 42234,
+            "caught": true,
+            "seconds": 3.9799964427948,
+            "blinds": 0,
+            "outcome": "Caught"
+        },
+        {
+            "policy": "fsm",
+            "personality": "Sprinter",
+            "seed": 42235,
+            "caught": true,
+            "seconds": 14.30013656616211,
+            "blinds": 0,
+            "outcome": "Caught"
+        },
+        {
+            "policy": "fsm",
+            "personality": "Sprinter",
+            "seed": 42236,
+            "caught": false,
+            "seconds": 41.70076370239258,
+            "blinds": 0,
+            "outcome": "BotSafeInHale"
+        },
+        {
+            "policy": "fsm",
+            "personality": "Sprinter",
+            "seed": 42237,
+            "caught": false,
+            "seconds": 70.40019989013672,
+            "blinds": 0,
+            "outcome": "BotSafeInHale"
+        },
+        {
+            "policy": "fsm",
+            "personality": "Sprinter",
+            "seed": 42238,
+            "caught": false,
+            "seconds": 70.92011260986328,
+            "blinds": 0,
+            "outcome": "BotSafeInHale"
+        },
+        {
+            "policy": "fsm",
+            "personality": "Sprinter",
+            "seed": 42239,
+            "caught": false,
+            "seconds": 51.600990295410159,
+            "blinds": 0,
+            "outcome": "BotSafeInHale"
+        },
+        {
+            "policy": "fsm",
+            "personality": "Sprinter",
+            "seed": 42240,
+            "caught": true,
+            "seconds": 7.859992980957031,
+            "blinds": 0,
+            "outcome": "Caught"
+        },
+        {
+            "policy": "fsm",
+            "personality": "Sprinter",
+            "seed": 42241,
+            "caught": false,
+            "seconds": 66.14091491699219,
+            "blinds": 0,
+            "outcome": "BotSafeInHale"
+        },
+        {
+            "policy": "fsm",
+            "personality": "Sprinter",
+            "seed": 42242,
+            "caught": false,
+            "seconds": 62.28123474121094,
+            "blinds": 0,
+            "outcome": "BotSafeInHale"
+        },
+        {
+            "policy": "fsm",
+            "personality": "Sprinter",
+            "seed": 42243,
+            "caught": false,
+            "seconds": 43.10079574584961,
+            "blinds": 0,
+            "outcome": "BotSafeInHale"
+        },
+        {
+            "policy": "fsm",
+            "personality": "Sprinter",
+            "seed": 42244,
+            "caught": false,
+            "seconds": 56.24109649658203,
+            "blinds": 0,
+            "outcome": "BotSafeInHale"
+        },
+        {
+            "policy": "fsm",
+            "personality": "Sprinter",
+            "seed": 42245,
+            "caught": true,
+            "seconds": 17.320205688476564,
+            "blinds": 0,
+            "outcome": "Caught"
+        },
+        {
+            "policy": "fsm",
+            "personality": "Sprinter",
+            "seed": 42246,
+            "caught": false,
+            "seconds": 40.78074264526367,
+            "blinds": 0,
+            "outcome": "BotSafeInHale"
+        },
+        {
+            "policy": "fsm",
+            "personality": "Sprinter",
+            "seed": 42247,
+            "caught": false,
+            "seconds": 102.09487915039063,
+            "blinds": 0,
+            "outcome": "BotSafeInHale"
+        },
+        {
+            "policy": "fsm",
+            "personality": "Sprinter",
+            "seed": 42248,
+            "caught": false,
+            "seconds": 55.94108963012695,
+            "blinds": 0,
+            "outcome": "BotSafeInHale"
+        },
+        {
+            "policy": "fsm",
+            "personality": "Sprinter",
+            "seed": 42249,
+            "caught": false,
+            "seconds": 49.52094268798828,
+            "blinds": 0,
+            "outcome": "BotSafeInHale"
+        },
+        {
+            "policy": "fsm",
+            "personality": "Flashlighter",
+            "seed": 42250,
+            "caught": true,
+            "seconds": 137.15248107910157,
+            "blinds": 0,
+            "outcome": "Caught"
+        },
+        {
+            "policy": "fsm",
+            "personality": "Flashlighter",
+            "seed": 42251,
+            "caught": true,
+            "seconds": 5.819994926452637,
+            "blinds": 0,
+            "outcome": "Caught"
+        },
+        {
+            "policy": "fsm",
+            "personality": "Flashlighter",
+            "seed": 42252,
+            "caught": true,
+            "seconds": 144.3740234375,
+            "blinds": 0,
+            "outcome": "Caught"
+        },
+        {
+            "policy": "fsm",
+            "personality": "Flashlighter",
+            "seed": 42253,
+            "caught": true,
+            "seconds": 54.08104705810547,
+            "blinds": 0,
+            "outcome": "Caught"
+        },
+        {
+            "policy": "fsm",
+            "personality": "Flashlighter",
+            "seed": 42254,
+            "caught": true,
+            "seconds": 165.5985565185547,
+            "blinds": 0,
+            "outcome": "Caught"
+        },
+        {
+            "policy": "fsm",
+            "personality": "Flashlighter",
+            "seed": 42255,
+            "caught": true,
+            "seconds": 68.18057250976563,
+            "blinds": 0,
+            "outcome": "Caught"
+        },
+        {
+            "policy": "fsm",
+            "personality": "Flashlighter",
+            "seed": 42256,
+            "caught": true,
+            "seconds": 52.84101867675781,
+            "blinds": 0,
+            "outcome": "Caught"
+        },
+        {
+            "policy": "fsm",
+            "personality": "Flashlighter",
+            "seed": 42257,
+            "caught": true,
+            "seconds": 16.12017822265625,
+            "blinds": 0,
+            "outcome": "Caught"
+        },
+        {
+            "policy": "fsm",
+            "personality": "Flashlighter",
+            "seed": 42258,
+            "caught": true,
+            "seconds": 14.780147552490235,
+            "blinds": 0,
+            "outcome": "Caught"
+        },
+        {
+            "policy": "fsm",
+            "personality": "Flashlighter",
+            "seed": 42259,
+            "caught": true,
+            "seconds": 46.40087127685547,
+            "blinds": 0,
+            "outcome": "Caught"
+        },
+        {
+            "policy": "fsm",
+            "personality": "Flashlighter",
+            "seed": 42260,
+            "caught": true,
+            "seconds": 14.760147094726563,
+            "blinds": 0,
+            "outcome": "Caught"
+        },
+        {
+            "policy": "fsm",
+            "personality": "Flashlighter",
+            "seed": 42261,
+            "caught": true,
+            "seconds": 22.880332946777345,
+            "blinds": 0,
+            "outcome": "Caught"
+        },
+        {
+            "policy": "fsm",
+            "personality": "Flashlighter",
+            "seed": 42262,
+            "caught": true,
+            "seconds": 60.14118576049805,
+            "blinds": 0,
+            "outcome": "Caught"
+        },
+        {
+            "policy": "fsm",
+            "personality": "Flashlighter",
+            "seed": 42263,
+            "caught": true,
+            "seconds": 5.899994850158691,
+            "blinds": 0,
+            "outcome": "Caught"
+        },
+        {
+            "policy": "fsm",
+            "personality": "Flashlighter",
+            "seed": 42264,
+            "caught": true,
+            "seconds": 17.160202026367189,
+            "blinds": 0,
+            "outcome": "Caught"
+        },
+        {
+            "policy": "fsm",
+            "personality": "Flashlighter",
+            "seed": 42265,
+            "caught": true,
+            "seconds": 34.58060073852539,
+            "blinds": 0,
+            "outcome": "Caught"
+        },
+        {
+            "policy": "fsm",
+            "personality": "Flashlighter",
+            "seed": 42266,
+            "caught": true,
+            "seconds": 52.48101043701172,
+            "blinds": 0,
+            "outcome": "Caught"
+        },
+        {
+            "policy": "fsm",
+            "personality": "Flashlighter",
+            "seed": 42267,
+            "caught": true,
+            "seconds": 153.29592895507813,
+            "blinds": 0,
+            "outcome": "Caught"
+        },
+        {
+            "policy": "fsm",
+            "personality": "Flashlighter",
+            "seed": 42268,
+            "caught": true,
+            "seconds": 103.9345703125,
+            "blinds": 0,
+            "outcome": "Caught"
+        },
+        {
+            "policy": "fsm",
+            "personality": "Flashlighter",
+            "seed": 42269,
+            "caught": true,
+            "seconds": 128.2105712890625,
+            "blinds": 0,
+            "outcome": "Caught"
+        },
+        {
+            "policy": "fsm",
+            "personality": "Flashlighter",
+            "seed": 42270,
+            "caught": true,
+            "seconds": 11.54007339477539,
+            "blinds": 0,
+            "outcome": "Caught"
+        },
+        {
+            "policy": "fsm",
+            "personality": "Flashlighter",
+            "seed": 42271,
+            "caught": true,
+            "seconds": 8.279998779296875,
+            "blinds": 0,
+            "outcome": "Caught"
+        },
+        {
+            "policy": "fsm",
+            "personality": "Flashlighter",
+            "seed": 42272,
+            "caught": true,
+            "seconds": 21.380298614501954,
+            "blinds": 0,
+            "outcome": "Caught"
+        },
+        {
+            "policy": "fsm",
+            "personality": "Flashlighter",
+            "seed": 42273,
+            "caught": true,
+            "seconds": 144.83412170410157,
+            "blinds": 0,
+            "outcome": "Caught"
+        },
+        {
+            "policy": "fsm",
+            "personality": "Flashlighter",
+            "seed": 42274,
+            "caught": true,
+            "seconds": 10.080039978027344,
+            "blinds": 0,
+            "outcome": "Caught"
+        },
+        {
+            "policy": "fsm",
+            "personality": "Flashlighter",
+            "seed": 42275,
+            "caught": true,
+            "seconds": 111.09336853027344,
+            "blinds": 1,
+            "outcome": "Caught"
+        },
+        {
+            "policy": "fsm",
+            "personality": "Flashlighter",
+            "seed": 42276,
+            "caught": true,
+            "seconds": 95.01606750488281,
+            "blinds": 0,
+            "outcome": "Caught"
+        },
+        {
+            "policy": "fsm",
+            "personality": "Flashlighter",
+            "seed": 42277,
+            "caught": true,
+            "seconds": 17.440208435058595,
+            "blinds": 0,
+            "outcome": "Caught"
+        },
+        {
+            "policy": "fsm",
+            "personality": "Flashlighter",
+            "seed": 42278,
+            "caught": true,
+            "seconds": 4.9199957847595219,
+            "blinds": 0,
+            "outcome": "Caught"
+        },
+        {
+            "policy": "fsm",
+            "personality": "Flashlighter",
+            "seed": 42279,
+            "caught": true,
+            "seconds": 56.20109558105469,
+            "blinds": 0,
+            "outcome": "Caught"
+        },
+        {
+            "policy": "fsm",
+            "personality": "Flashlighter",
+            "seed": 42280,
+            "caught": true,
+            "seconds": 76.25921630859375,
+            "blinds": 0,
+            "outcome": "Caught"
+        },
+        {
+            "policy": "fsm",
+            "personality": "Flashlighter",
+            "seed": 42281,
+            "caught": true,
+            "seconds": 13.080108642578125,
+            "blinds": 0,
+            "outcome": "Caught"
+        },
+        {
+            "policy": "fsm",
+            "personality": "Flashlighter",
+            "seed": 42282,
+            "caught": true,
+            "seconds": 15.90017318725586,
+            "blinds": 0,
+            "outcome": "Caught"
+        },
+        {
+            "policy": "fsm",
+            "personality": "Flashlighter",
+            "seed": 42283,
+            "caught": true,
+            "seconds": 115.39264678955078,
+            "blinds": 0,
+            "outcome": "Caught"
+        },
+        {
+            "policy": "fsm",
+            "personality": "Flashlighter",
+            "seed": 42284,
+            "caught": true,
+            "seconds": 17.50020980834961,
+            "blinds": 0,
+            "outcome": "Caught"
+        },
+        {
+            "policy": "fsm",
+            "personality": "Flashlighter",
+            "seed": 42285,
+            "caught": true,
+            "seconds": 18.280227661132814,
+            "blinds": 0,
+            "outcome": "Caught"
+        },
+        {
+            "policy": "fsm",
+            "personality": "Flashlighter",
+            "seed": 42286,
+            "caught": false,
+            "seconds": 180.0016326904297,
+            "blinds": 0,
+            "outcome": "Timeout"
+        },
+        {
+            "policy": "fsm",
+            "personality": "Flashlighter",
+            "seed": 42287,
+            "caught": true,
+            "seconds": 142.2935791015625,
+            "blinds": 0,
+            "outcome": "Caught"
+        },
+        {
+            "policy": "fsm",
+            "personality": "Flashlighter",
+            "seed": 42288,
+            "caught": true,
+            "seconds": 23.660350799560548,
+            "blinds": 0,
+            "outcome": "Caught"
+        },
+        {
+            "policy": "fsm",
+            "personality": "Flashlighter",
+            "seed": 42289,
+            "caught": true,
+            "seconds": 53.10102462768555,
+            "blinds": 0,
+            "outcome": "Caught"
+        },
+        {
+            "policy": "fsm",
+            "personality": "Flashlighter",
+            "seed": 42290,
+            "caught": true,
+            "seconds": 17.18020248413086,
+            "blinds": 0,
+            "outcome": "Caught"
+        },
+        {
+            "policy": "fsm",
+            "personality": "Flashlighter",
+            "seed": 42291,
+            "caught": true,
+            "seconds": 11.440071105957032,
+            "blinds": 0,
+            "outcome": "Caught"
+        },
+        {
+            "policy": "fsm",
+            "personality": "Flashlighter",
+            "seed": 42292,
+            "caught": true,
+            "seconds": 113.05303955078125,
+            "blinds": 0,
+            "outcome": "Caught"
+        },
+        {
+            "policy": "fsm",
+            "personality": "Flashlighter",
+            "seed": 42293,
+            "caught": true,
+            "seconds": 159.45724487304688,
+            "blinds": 0,
+            "outcome": "Caught"
+        },
+        {
+            "policy": "fsm",
+            "personality": "Flashlighter",
+            "seed": 42294,
+            "caught": true,
+            "seconds": 143.49383544921876,
+            "blinds": 0,
+            "outcome": "Caught"
+        },
+        {
+            "policy": "fsm",
+            "personality": "Flashlighter",
+            "seed": 42295,
+            "caught": true,
+            "seconds": 49.760948181152347,
+            "blinds": 0,
+            "outcome": "Caught"
+        },
+        {
+            "policy": "fsm",
+            "personality": "Flashlighter",
+            "seed": 42296,
+            "caught": true,
+            "seconds": 9.640029907226563,
+            "blinds": 0,
+            "outcome": "Caught"
+        },
+        {
+            "policy": "fsm",
+            "personality": "Flashlighter",
+            "seed": 42297,
+            "caught": true,
+            "seconds": 9.480026245117188,
+            "blinds": 0,
+            "outcome": "Caught"
+        },
+        {
+            "policy": "fsm",
+            "personality": "Flashlighter",
+            "seed": 42298,
+            "caught": true,
+            "seconds": 13.940128326416016,
+            "blinds": 0,
+            "outcome": "Caught"
+        },
+        {
+            "policy": "fsm",
+            "personality": "Flashlighter",
+            "seed": 42299,
+            "caught": true,
+            "seconds": 76.99909210205078,
+            "blinds": 0,
+            "outcome": "Caught"
+        },
+        {
+            "policy": "rl",
+            "personality": "Explorer",
+            "seed": 42100,
+            "caught": true,
+            "seconds": 82.07823944091797,
+            "blinds": 0,
+            "outcome": "Caught"
+        },
+        {
+            "policy": "rl",
+            "personality": "Explorer",
+            "seed": 42101,
+            "caught": true,
+            "seconds": 25.900402069091798,
+            "blinds": 0,
+            "outcome": "Caught"
+        },
+        {
+            "policy": "rl",
+            "personality": "Explorer",
+            "seed": 42102,
+            "caught": true,
+            "seconds": 50.100955963134769,
+            "blinds": 0,
+            "outcome": "Caught"
+        },
+        {
+            "policy": "rl",
+            "personality": "Explorer",
+            "seed": 42103,
+            "caught": false,
+            "seconds": 180.0016326904297,
+            "blinds": 0,
+            "outcome": "Timeout"
+        },
+        {
+            "policy": "rl",
+            "personality": "Explorer",
+            "seed": 42104,
+            "caught": true,
+            "seconds": 73.57966613769531,
+            "blinds": 0,
+            "outcome": "Caught"
+        },
+        {
+            "policy": "rl",
+            "personality": "Explorer",
+            "seed": 42105,
+            "caught": true,
+            "seconds": 22.120315551757814,
+            "blinds": 0,
+            "outcome": "Caught"
+        },
+        {
+            "policy": "rl",
+            "personality": "Explorer",
+            "seed": 42106,
+            "caught": true,
+            "seconds": 18.200225830078126,
+            "blinds": 0,
+            "outcome": "Caught"
+        },
+        {
+            "policy": "rl",
+            "personality": "Explorer",
+            "seed": 42107,
+            "caught": false,
+            "seconds": 180.0016326904297,
+            "blinds": 0,
+            "outcome": "Timeout"
+        },
+        {
+            "policy": "rl",
+            "personality": "Explorer",
+            "seed": 42108,
+            "caught": true,
+            "seconds": 10.820056915283204,
+            "blinds": 0,
+            "outcome": "Caught"
+        },
+        {
+            "policy": "rl",
+            "personality": "Explorer",
+            "seed": 42109,
+            "caught": true,
+            "seconds": 58.90115737915039,
+            "blinds": 0,
+            "outcome": "Caught"
+        },
+        {
+            "policy": "rl",
+            "personality": "Explorer",
+            "seed": 42110,
+            "caught": false,
+            "seconds": 180.0016326904297,
+            "blinds": 0,
+            "outcome": "Timeout"
+        },
+        {
+            "policy": "rl",
+            "personality": "Explorer",
+            "seed": 42111,
+            "caught": true,
+            "seconds": 11.400070190429688,
+            "blinds": 0,
+            "outcome": "Caught"
+        },
+        {
+            "policy": "rl",
+            "personality": "Explorer",
+            "seed": 42112,
+            "caught": true,
+            "seconds": 51.6409912109375,
+            "blinds": 0,
+            "outcome": "Caught"
+        },
+        {
+            "policy": "rl",
+            "personality": "Explorer",
+            "seed": 42113,
+            "caught": true,
+            "seconds": 8.179996490478516,
+            "blinds": 0,
+            "outcome": "Caught"
+        },
+        {
+            "policy": "rl",
+            "personality": "Explorer",
+            "seed": 42114,
+            "caught": false,
+            "seconds": 180.0016326904297,
+            "blinds": 0,
+            "outcome": "Timeout"
+        },
+        {
+            "policy": "rl",
+            "personality": "Explorer",
+            "seed": 42115,
+            "caught": true,
+            "seconds": 18.56023406982422,
+            "blinds": 0,
+            "outcome": "Caught"
+        },
+        {
+            "policy": "rl",
+            "personality": "Explorer",
+            "seed": 42116,
+            "caught": false,
+            "seconds": 180.0016326904297,
+            "blinds": 0,
+            "outcome": "Timeout"
+        },
+        {
+            "policy": "rl",
+            "personality": "Explorer",
+            "seed": 42117,
+            "caught": true,
+            "seconds": 54.901065826416019,
+            "blinds": 0,
+            "outcome": "Caught"
+        },
+        {
+            "policy": "rl",
+            "personality": "Explorer",
+            "seed": 42118,
+            "caught": true,
+            "seconds": 3.6199967861175539,
+            "blinds": 0,
+            "outcome": "Caught"
+        },
+        {
+            "policy": "rl",
+            "personality": "Explorer",
+            "seed": 42119,
+            "caught": true,
+            "seconds": 33.32057189941406,
+            "blinds": 0,
+            "outcome": "Caught"
+        },
+        {
+            "policy": "rl",
+            "personality": "Explorer",
+            "seed": 42120,
+            "caught": false,
+            "seconds": 180.0016326904297,
+            "blinds": 0,
+            "outcome": "Timeout"
+        },
+        {
+            "policy": "rl",
+            "personality": "Explorer",
+            "seed": 42121,
+            "caught": true,
+            "seconds": 95.47599029541016,
+            "blinds": 0,
+            "outcome": "Caught"
+        },
+        {
+            "policy": "rl",
+            "personality": "Explorer",
+            "seed": 42122,
+            "caught": true,
+            "seconds": 13.14011001586914,
+            "blinds": 0,
+            "outcome": "Caught"
+        },
+        {
+            "policy": "rl",
+            "personality": "Explorer",
+            "seed": 42123,
+            "caught": true,
+            "seconds": 48.02090835571289,
+            "blinds": 0,
+            "outcome": "Caught"
+        },
+        {
+            "policy": "rl",
+            "personality": "Explorer",
+            "seed": 42124,
+            "caught": true,
+            "seconds": 15.740169525146485,
+            "blinds": 0,
+            "outcome": "Caught"
+        },
+        {
+            "policy": "rl",
+            "personality": "Explorer",
+            "seed": 42125,
+            "caught": true,
+            "seconds": 5.819994926452637,
+            "blinds": 0,
+            "outcome": "Caught"
+        },
+        {
+            "policy": "rl",
+            "personality": "Explorer",
+            "seed": 42126,
+            "caught": true,
+            "seconds": 137.652587890625,
+            "blinds": 0,
+            "outcome": "Caught"
+        },
+        {
+            "policy": "rl",
+            "personality": "Explorer",
+            "seed": 42127,
+            "caught": true,
+            "seconds": 45.080841064453128,
+            "blinds": 0,
+            "outcome": "Caught"
+        },
+        {
+            "policy": "rl",
+            "personality": "Explorer",
+            "seed": 42128,
+            "caught": true,
+            "seconds": 68.4205322265625,
+            "blinds": 0,
+            "outcome": "Caught"
+        },
+        {
+            "policy": "rl",
+            "personality": "Explorer",
+            "seed": 42129,
+            "caught": true,
+            "seconds": 15.360160827636719,
+            "blinds": 0,
+            "outcome": "Caught"
+        },
+        {
+            "policy": "rl",
+            "personality": "Explorer",
+            "seed": 42130,
+            "caught": true,
+            "seconds": 178.3612823486328,
+            "blinds": 0,
+            "outcome": "Caught"
+        },
+        {
+            "policy": "rl",
+            "personality": "Explorer",
+            "seed": 42131,
+            "caught": false,
+            "seconds": 180.0016326904297,
+            "blinds": 0,
+            "outcome": "Timeout"
+        },
+        {
+            "policy": "rl",
+            "personality": "Explorer",
+            "seed": 42132,
+            "caught": true,
+            "seconds": 11.600074768066407,
+            "blinds": 0,
+            "outcome": "Caught"
+        },
+        {
+            "policy": "rl",
+            "personality": "Explorer",
+            "seed": 42133,
+            "caught": false,
+            "seconds": 180.0016326904297,
+            "blinds": 0,
+            "outcome": "Timeout"
+        },
+        {
+            "policy": "rl",
+            "personality": "Explorer",
+            "seed": 42134,
+            "caught": true,
+            "seconds": 17.92021942138672,
+            "blinds": 0,
+            "outcome": "Caught"
+        },
+        {
+            "policy": "rl",
+            "personality": "Explorer",
+            "seed": 42135,
+            "caught": true,
+            "seconds": 54.82106399536133,
+            "blinds": 0,
+            "outcome": "Caught"
+        },
+        {
+            "policy": "rl",
+            "personality": "Explorer",
+            "seed": 42136,
+            "caught": true,
+            "seconds": 75.03942108154297,
+            "blinds": 0,
+            "outcome": "Caught"
+        },
+        {
+            "policy": "rl",
+            "personality": "Explorer",
+            "seed": 42137,
+            "caught": false,
+            "seconds": 180.0016326904297,
+            "blinds": 0,
+            "outcome": "Timeout"
+        },
+        {
+            "policy": "rl",
+            "personality": "Explorer",
+            "seed": 42138,
+            "caught": true,
+            "seconds": 12.92010498046875,
+            "blinds": 0,
+            "outcome": "Caught"
+        },
+        {
+            "policy": "rl",
+            "personality": "Explorer",
+            "seed": 42139,
+            "caught": true,
+            "seconds": 28.82046890258789,
+            "blinds": 0,
+            "outcome": "Caught"
+        },
+        {
+            "policy": "rl",
+            "personality": "Explorer",
+            "seed": 42140,
+            "caught": true,
+            "seconds": 66.8407974243164,
+            "blinds": 0,
+            "outcome": "Caught"
+        },
+        {
+            "policy": "rl",
+            "personality": "Explorer",
+            "seed": 42141,
+            "caught": true,
+            "seconds": 63.441261291503909,
+            "blinds": 0,
+            "outcome": "Caught"
+        },
+        {
+            "policy": "rl",
+            "personality": "Explorer",
+            "seed": 42142,
+            "caught": true,
+            "seconds": 9.640029907226563,
+            "blinds": 0,
+            "outcome": "Caught"
+        },
+        {
+            "policy": "rl",
+            "personality": "Explorer",
+            "seed": 42143,
+            "caught": true,
+            "seconds": 91.57664489746094,
+            "blinds": 0,
+            "outcome": "Caught"
+        },
+        {
+            "policy": "rl",
+            "personality": "Explorer",
+            "seed": 42144,
+            "caught": true,
+            "seconds": 15.400161743164063,
+            "blinds": 0,
+            "outcome": "Caught"
+        },
+        {
+            "policy": "rl",
+            "personality": "Explorer",
+            "seed": 42145,
+            "caught": false,
+            "seconds": 180.0016326904297,
+            "blinds": 0,
+            "outcome": "Timeout"
+        },
+        {
+            "policy": "rl",
+            "personality": "Explorer",
+            "seed": 42146,
+            "caught": true,
+            "seconds": 2.079998254776001,
+            "blinds": 0,
+            "outcome": "Caught"
+        },
+        {
+            "policy": "rl",
+            "personality": "Explorer",
+            "seed": 42147,
+            "caught": true,
+            "seconds": 19.500255584716798,
+            "blinds": 0,
+            "outcome": "Caught"
+        },
+        {
+            "policy": "rl",
+            "personality": "Explorer",
+            "seed": 42148,
+            "caught": true,
+            "seconds": 14.760147094726563,
+            "blinds": 0,
+            "outcome": "Caught"
+        },
+        {
+            "policy": "rl",
+            "personality": "Explorer",
+            "seed": 42149,
+            "caught": true,
+            "seconds": 32.10054397583008,
+            "blinds": 0,
+            "outcome": "Caught"
+        },
+        {
+            "policy": "rl",
+            "personality": "Hider",
+            "seed": 42150,
+            "caught": true,
+            "seconds": 11.900081634521485,
+            "blinds": 0,
+            "outcome": "Caught"
+        },
+        {
+            "policy": "rl",
+            "personality": "Hider",
+            "seed": 42151,
+            "caught": true,
+            "seconds": 31.06052017211914,
+            "blinds": 0,
+            "outcome": "Caught"
+        },
+        {
+            "policy": "rl",
+            "personality": "Hider",
+            "seed": 42152,
+            "caught": true,
+            "seconds": 58.90115737915039,
+            "blinds": 0,
+            "outcome": "Caught"
+        },
+        {
+            "policy": "rl",
+            "personality": "Hider",
+            "seed": 42153,
+            "caught": true,
+            "seconds": 3.779996633529663,
+            "blinds": 0,
+            "outcome": "Caught"
+        },
+        {
+            "policy": "rl",
+            "personality": "Hider",
+            "seed": 42154,
+            "caught": true,
+            "seconds": 24.00035858154297,
+            "blinds": 0,
+            "outcome": "Caught"
+        },
+        {
+            "policy": "rl",
+            "personality": "Hider",
+            "seed": 42155,
+            "caught": true,
+            "seconds": 26.56041717529297,
+            "blinds": 0,
+            "outcome": "Caught"
+        },
+        {
+            "policy": "rl",
+            "personality": "Hider",
+            "seed": 42156,
+            "caught": true,
+            "seconds": 22.74032974243164,
+            "blinds": 0,
+            "outcome": "Caught"
+        },
+        {
+            "policy": "rl",
+            "personality": "Hider",
+            "seed": 42157,
+            "caught": true,
+            "seconds": 6.839993953704834,
+            "blinds": 0,
+            "outcome": "Caught"
+        },
+        {
+            "policy": "rl",
+            "personality": "Hider",
+            "seed": 42158,
+            "caught": true,
+            "seconds": 24.800376892089845,
+            "blinds": 0,
+            "outcome": "Caught"
+        },
+        {
+            "policy": "rl",
+            "personality": "Hider",
+            "seed": 42159,
+            "caught": true,
+            "seconds": 28.72046661376953,
+            "blinds": 0,
+            "outcome": "Caught"
+        },
+        {
+            "policy": "rl",
+            "personality": "Hider",
+            "seed": 42160,
+            "caught": true,
+            "seconds": 33.020565032958987,
+            "blinds": 0,
+            "outcome": "Caught"
+        },
+        {
+            "policy": "rl",
+            "personality": "Hider",
+            "seed": 42161,
+            "caught": true,
+            "seconds": 35.56062316894531,
+            "blinds": 0,
+            "outcome": "Caught"
+        },
+        {
+            "policy": "rl",
+            "personality": "Hider",
+            "seed": 42162,
+            "caught": true,
+            "seconds": 46.040863037109378,
+            "blinds": 0,
+            "outcome": "Caught"
+        },
+        {
+            "policy": "rl",
+            "personality": "Hider",
+            "seed": 42163,
+            "caught": true,
+            "seconds": 7.819993019104004,
+            "blinds": 0,
+            "outcome": "Caught"
+        },
+        {
+            "policy": "rl",
+            "personality": "Hider",
+            "seed": 42164,
+            "caught": true,
+            "seconds": 30.760513305664064,
+            "blinds": 0,
+            "outcome": "Caught"
+        },
+        {
+            "policy": "rl",
+            "personality": "Hider",
+            "seed": 42165,
+            "caught": true,
+            "seconds": 7.939992904663086,
+            "blinds": 0,
+            "outcome": "Caught"
+        },
+        {
+            "policy": "rl",
+            "personality": "Hider",
+            "seed": 42166,
+            "caught": true,
+            "seconds": 29.840492248535158,
+            "blinds": 0,
+            "outcome": "Caught"
+        },
+        {
+            "policy": "rl",
+            "personality": "Hider",
+            "seed": 42167,
+            "caught": true,
+            "seconds": 18.840240478515626,
+            "blinds": 0,
+            "outcome": "Caught"
+        },
+        {
+            "policy": "rl",
+            "personality": "Hider",
+            "seed": 42168,
+            "caught": true,
+            "seconds": 15.400161743164063,
+            "blinds": 0,
+            "outcome": "Caught"
+        },
+        {
+            "policy": "rl",
+            "personality": "Hider",
+            "seed": 42169,
+            "caught": true,
+            "seconds": 33.54057693481445,
+            "blinds": 0,
+            "outcome": "Caught"
+        },
+        {
+            "policy": "rl",
+            "personality": "Hider",
+            "seed": 42170,
+            "caught": true,
+            "seconds": 24.24036407470703,
+            "blinds": 0,
+            "outcome": "Caught"
+        },
+        {
+            "policy": "rl",
+            "personality": "Hider",
+            "seed": 42171,
+            "caught": true,
+            "seconds": 48.380916595458987,
+            "blinds": 0,
+            "outcome": "Caught"
+        },
+        {
+            "policy": "rl",
+            "personality": "Hider",
+            "seed": 42172,
+            "caught": true,
+            "seconds": 26.14040756225586,
+            "blinds": 0,
+            "outcome": "Caught"
+        },
+        {
+            "policy": "rl",
+            "personality": "Hider",
+            "seed": 42173,
+            "caught": true,
+            "seconds": 24.400367736816408,
+            "blinds": 0,
+            "outcome": "Caught"
+        },
+        {
+            "policy": "rl",
+            "personality": "Hider",
+            "seed": 42174,
+            "caught": true,
+            "seconds": 25.60039520263672,
+            "blinds": 0,
+            "outcome": "Caught"
+        },
+        {
+            "policy": "rl",
+            "personality": "Hider",
+            "seed": 42175,
+            "caught": true,
+            "seconds": 26.340412139892579,
+            "blinds": 0,
+            "outcome": "Caught"
+        },
+        {
+            "policy": "rl",
+            "personality": "Hider",
+            "seed": 42176,
+            "caught": true,
+            "seconds": 25.08038330078125,
+            "blinds": 0,
+            "outcome": "Caught"
+        },
+        {
+            "policy": "rl",
+            "personality": "Hider",
+            "seed": 42177,
+            "caught": true,
+            "seconds": 42.620784759521487,
+            "blinds": 0,
+            "outcome": "Caught"
+        },
+        {
+            "policy": "rl",
+            "personality": "Hider",
+            "seed": 42178,
+            "caught": true,
+            "seconds": 20.140270233154298,
+            "blinds": 0,
+            "outcome": "Caught"
+        },
+        {
+            "policy": "rl",
+            "personality": "Hider",
+            "seed": 42179,
+            "caught": true,
+            "seconds": 30.94051742553711,
+            "blinds": 0,
+            "outcome": "Caught"
+        },
+        {
+            "policy": "rl",
+            "personality": "Hider",
+            "seed": 42180,
+            "caught": true,
+            "seconds": 14.5201416015625,
+            "blinds": 0,
+            "outcome": "Caught"
+        },
+        {
+            "policy": "rl",
+            "personality": "Hider",
+            "seed": 42181,
+            "caught": true,
+            "seconds": 33.30057144165039,
+            "blinds": 0,
+            "outcome": "Caught"
+        },
+        {
+            "policy": "rl",
+            "personality": "Hider",
+            "seed": 42182,
+            "caught": true,
+            "seconds": 46.3808708190918,
+            "blinds": 0,
+            "outcome": "Caught"
+        },
+        {
+            "policy": "rl",
+            "personality": "Hider",
+            "seed": 42183,
+            "caught": true,
+            "seconds": 15.520164489746094,
+            "blinds": 0,
+            "outcome": "Caught"
+        },
+        {
+            "policy": "rl",
+            "personality": "Hider",
+            "seed": 42184,
+            "caught": true,
+            "seconds": 23.720352172851564,
+            "blinds": 0,
+            "outcome": "Caught"
+        },
+        {
+            "policy": "rl",
+            "personality": "Hider",
+            "seed": 42185,
+            "caught": true,
+            "seconds": 20.740283966064454,
+            "blinds": 0,
+            "outcome": "Caught"
+        },
+        {
+            "policy": "rl",
+            "personality": "Hider",
+            "seed": 42186,
+            "caught": true,
+            "seconds": 25.20038604736328,
+            "blinds": 0,
+            "outcome": "Caught"
+        },
+        {
+            "policy": "rl",
+            "personality": "Hider",
+            "seed": 42187,
+            "caught": true,
+            "seconds": 36.4206428527832,
+            "blinds": 0,
+            "outcome": "Caught"
+        },
+        {
+            "policy": "rl",
+            "personality": "Hider",
+            "seed": 42188,
+            "caught": true,
+            "seconds": 49.80094909667969,
+            "blinds": 0,
+            "outcome": "Caught"
+        },
+        {
+            "policy": "rl",
+            "personality": "Hider",
+            "seed": 42189,
+            "caught": true,
+            "seconds": 9.220020294189454,
+            "blinds": 0,
+            "outcome": "Caught"
+        },
+        {
+            "policy": "rl",
+            "personality": "Hider",
+            "seed": 42190,
+            "caught": true,
+            "seconds": 91.89659118652344,
+            "blinds": 0,
+            "outcome": "Caught"
+        },
+        {
+            "policy": "rl",
+            "personality": "Hider",
+            "seed": 42191,
+            "caught": true,
+            "seconds": 81.63831329345703,
+            "blinds": 0,
+            "outcome": "Caught"
+        },
+        {
+            "policy": "rl",
+            "personality": "Hider",
+            "seed": 42192,
+            "caught": true,
+            "seconds": 26.420413970947267,
+            "blinds": 0,
+            "outcome": "Caught"
+        },
+        {
+            "policy": "rl",
+            "personality": "Hider",
+            "seed": 42193,
+            "caught": true,
+            "seconds": 27.780445098876954,
+            "blinds": 0,
+            "outcome": "Caught"
+        },
+        {
+            "policy": "rl",
+            "personality": "Hider",
+            "seed": 42194,
+            "caught": true,
+            "seconds": 49.660945892333987,
+            "blinds": 0,
+            "outcome": "Caught"
+        },
+        {
+            "policy": "rl",
+            "personality": "Hider",
+            "seed": 42195,
+            "caught": true,
+            "seconds": 28.80046844482422,
+            "blinds": 0,
+            "outcome": "Caught"
+        },
+        {
+            "policy": "rl",
+            "personality": "Hider",
+            "seed": 42196,
+            "caught": true,
+            "seconds": 25.460391998291017,
+            "blinds": 0,
+            "outcome": "Caught"
+        },
+        {
+            "policy": "rl",
+            "personality": "Hider",
+            "seed": 42197,
+            "caught": true,
+            "seconds": 29.300479888916017,
+            "blinds": 0,
+            "outcome": "Caught"
+        },
+        {
+            "policy": "rl",
+            "personality": "Hider",
+            "seed": 42198,
+            "caught": true,
+            "seconds": 30.96051788330078,
+            "blinds": 0,
+            "outcome": "Caught"
+        },
+        {
+            "policy": "rl",
+            "personality": "Hider",
+            "seed": 42199,
+            "caught": true,
+            "seconds": 75.23938751220703,
+            "blinds": 0,
+            "outcome": "Caught"
+        },
+        {
+            "policy": "rl",
+            "personality": "Sprinter",
+            "seed": 42200,
+            "caught": true,
+            "seconds": 25.000381469726564,
+            "blinds": 0,
+            "outcome": "Caught"
+        },
+        {
+            "policy": "rl",
+            "personality": "Sprinter",
+            "seed": 42201,
+            "caught": false,
+            "seconds": 62.20123291015625,
+            "blinds": 0,
+            "outcome": "BotSafeInHale"
+        },
+        {
+            "policy": "rl",
+            "personality": "Sprinter",
+            "seed": 42202,
+            "caught": false,
+            "seconds": 62.50123977661133,
+            "blinds": 0,
+            "outcome": "BotSafeInHale"
+        },
+        {
+            "policy": "rl",
+            "personality": "Sprinter",
+            "seed": 42203,
+            "caught": false,
+            "seconds": 51.24098205566406,
+            "blinds": 0,
+            "outcome": "BotSafeInHale"
+        },
+        {
+            "policy": "rl",
+            "personality": "Sprinter",
+            "seed": 42204,
+            "caught": false,
+            "seconds": 62.94124984741211,
+            "blinds": 0,
+            "outcome": "BotSafeInHale"
+        },
+        {
+            "policy": "rl",
+            "personality": "Sprinter",
+            "seed": 42205,
+            "caught": true,
+            "seconds": 12.540096282958985,
+            "blinds": 0,
+            "outcome": "Caught"
+        },
+        {
+            "policy": "rl",
+            "personality": "Sprinter",
+            "seed": 42206,
+            "caught": false,
+            "seconds": 66.42086791992188,
+            "blinds": 0,
+            "outcome": "BotSafeInHale"
+        },
+        {
+            "policy": "rl",
+            "personality": "Sprinter",
+            "seed": 42207,
+            "caught": false,
+            "seconds": 46.84088134765625,
+            "blinds": 0,
+            "outcome": "BotSafeInHale"
+        },
+        {
+            "policy": "rl",
+            "personality": "Sprinter",
+            "seed": 42208,
+            "caught": false,
+            "seconds": 62.581241607666019,
+            "blinds": 0,
+            "outcome": "BotSafeInHale"
+        },
+        {
+            "policy": "rl",
+            "personality": "Sprinter",
+            "seed": 42209,
+            "caught": false,
+            "seconds": 32.96056365966797,
+            "blinds": 0,
+            "outcome": "BotSafeInHale"
+        },
+        {
+            "policy": "rl",
+            "personality": "Sprinter",
+            "seed": 42210,
+            "caught": true,
+            "seconds": 15.520164489746094,
+            "blinds": 0,
+            "outcome": "Caught"
+        },
+        {
+            "policy": "rl",
+            "personality": "Sprinter",
+            "seed": 42211,
+            "caught": true,
+            "seconds": 13.640121459960938,
+            "blinds": 0,
+            "outcome": "Caught"
+        },
+        {
+            "policy": "rl",
+            "personality": "Sprinter",
+            "seed": 42212,
+            "caught": false,
+            "seconds": 62.86124801635742,
+            "blinds": 0,
+            "outcome": "BotSafeInHale"
+        },
+        {
+            "policy": "rl",
+            "personality": "Sprinter",
+            "seed": 42213,
+            "caught": false,
+            "seconds": 64.96111297607422,
+            "blinds": 0,
+            "outcome": "BotSafeInHale"
+        },
+        {
+            "policy": "rl",
+            "personality": "Sprinter",
+            "seed": 42214,
+            "caught": false,
+            "seconds": 60.561195373535159,
+            "blinds": 0,
+            "outcome": "BotSafeInHale"
+        },
+        {
+            "policy": "rl",
+            "personality": "Sprinter",
+            "seed": 42215,
+            "caught": true,
+            "seconds": 11.360069274902344,
+            "blinds": 0,
+            "outcome": "Caught"
+        },
+        {
+            "policy": "rl",
+            "personality": "Sprinter",
+            "seed": 42216,
+            "caught": false,
+            "seconds": 37.920677185058597,
+            "blinds": 0,
+            "outcome": "BotSafeInHale"
+        },
+        {
+            "policy": "rl",
+            "personality": "Sprinter",
+            "seed": 42217,
+            "caught": true,
+            "seconds": 15.500164031982422,
+            "blinds": 0,
+            "outcome": "Caught"
+        },
+        {
+            "policy": "rl",
+            "personality": "Sprinter",
+            "seed": 42218,
+            "caught": false,
+            "seconds": 63.68126678466797,
+            "blinds": 0,
+            "outcome": "BotSafeInHale"
+        },
+        {
+            "policy": "rl",
+            "personality": "Sprinter",
+            "seed": 42219,
+            "caught": false,
+            "seconds": 63.3012580871582,
+            "blinds": 0,
+            "outcome": "BotSafeInHale"
+        },
+        {
+            "policy": "rl",
+            "personality": "Sprinter",
+            "seed": 42220,
+            "caught": false,
+            "seconds": 51.22098159790039,
+            "blinds": 0,
+            "outcome": "BotSafeInHale"
+        },
+        {
+            "policy": "rl",
+            "personality": "Sprinter",
+            "seed": 42221,
+            "caught": false,
+            "seconds": 54.7010612487793,
+            "blinds": 0,
+            "outcome": "BotSafeInHale"
+        },
+        {
+            "policy": "rl",
+            "personality": "Sprinter",
+            "seed": 42222,
+            "caught": false,
+            "seconds": 50.70096969604492,
+            "blinds": 0,
+            "outcome": "BotSafeInHale"
+        },
+        {
+            "policy": "rl",
+            "personality": "Sprinter",
+            "seed": 42223,
+            "caught": false,
+            "seconds": 50.58096694946289,
+            "blinds": 0,
+            "outcome": "BotSafeInHale"
+        },
+        {
+            "policy": "rl",
+            "personality": "Sprinter",
+            "seed": 42224,
+            "caught": true,
+            "seconds": 11.520072937011719,
+            "blinds": 0,
+            "outcome": "Caught"
+        },
+        {
+            "policy": "rl",
+            "personality": "Sprinter",
+            "seed": 42225,
+            "caught": false,
+            "seconds": 63.221256256103519,
+            "blinds": 0,
+            "outcome": "BotSafeInHale"
+        },
+        {
+            "policy": "rl",
+            "personality": "Sprinter",
+            "seed": 42226,
+            "caught": false,
+            "seconds": 57.42112350463867,
+            "blinds": 0,
+            "outcome": "BotSafeInHale"
+        },
+        {
+            "policy": "rl",
+            "personality": "Sprinter",
+            "seed": 42227,
+            "caught": false,
+            "seconds": 63.28125762939453,
+            "blinds": 0,
+            "outcome": "BotSafeInHale"
+        },
+        {
+            "policy": "rl",
+            "personality": "Sprinter",
+            "seed": 42228,
+            "caught": false,
+            "seconds": 52.08100128173828,
+            "blinds": 0,
+            "outcome": "BotSafeInHale"
+        },
+        {
+            "policy": "rl",
+            "personality": "Sprinter",
+            "seed": 42229,
+            "caught": true,
+            "seconds": 2.3999979496002199,
+            "blinds": 0,
+            "outcome": "Caught"
+        },
+        {
+            "policy": "rl",
+            "personality": "Sprinter",
+            "seed": 42230,
+            "caught": true,
+            "seconds": 6.619994163513184,
+            "blinds": 0,
+            "outcome": "Caught"
+        },
+        {
+            "policy": "rl",
+            "personality": "Sprinter",
+            "seed": 42231,
+            "caught": true,
+            "seconds": 5.119995594024658,
+            "blinds": 0,
+            "outcome": "Caught"
+        },
+        {
+            "policy": "rl",
+            "personality": "Sprinter",
+            "seed": 42232,
+            "caught": true,
+            "seconds": 24.56037139892578,
+            "blinds": 0,
+            "outcome": "Caught"
+        },
+        {
+            "policy": "rl",
+            "personality": "Sprinter",
+            "seed": 42233,
+            "caught": false,
+            "seconds": 44.660831451416019,
+            "blinds": 0,
+            "outcome": "BotSafeInHale"
+        },
+        {
+            "policy": "rl",
+            "personality": "Sprinter",
+            "seed": 42234,
+            "caught": true,
+            "seconds": 3.919996500015259,
+            "blinds": 0,
+            "outcome": "Caught"
+        },
+        {
+            "policy": "rl",
+            "personality": "Sprinter",
+            "seed": 42235,
+            "caught": false,
+            "seconds": 64.8811264038086,
+            "blinds": 0,
+            "outcome": "BotSafeInHale"
+        },
+        {
+            "policy": "rl",
+            "personality": "Sprinter",
+            "seed": 42236,
+            "caught": false,
+            "seconds": 39.480712890625,
+            "blinds": 0,
+            "outcome": "BotSafeInHale"
+        },
+        {
+            "policy": "rl",
+            "personality": "Sprinter",
+            "seed": 42237,
+            "caught": false,
+            "seconds": 74.95943450927735,
+            "blinds": 0,
+            "outcome": "BotSafeInHale"
+        },
+        {
+            "policy": "rl",
+            "personality": "Sprinter",
+            "seed": 42238,
+            "caught": true,
+            "seconds": 22.340320587158204,
+            "blinds": 0,
+            "outcome": "Caught"
+        },
+        {
+            "policy": "rl",
+            "personality": "Sprinter",
+            "seed": 42239,
+            "caught": false,
+            "seconds": 52.441009521484378,
+            "blinds": 0,
+            "outcome": "BotSafeInHale"
+        },
+        {
+            "policy": "rl",
+            "personality": "Sprinter",
+            "seed": 42240,
+            "caught": false,
+            "seconds": 52.26100540161133,
+            "blinds": 0,
+            "outcome": "BotSafeInHale"
+        },
+        {
+            "policy": "rl",
+            "personality": "Sprinter",
+            "seed": 42241,
+            "caught": false,
+            "seconds": 67.08075714111328,
+            "blinds": 0,
+            "outcome": "BotSafeInHale"
+        },
+        {
+            "policy": "rl",
+            "personality": "Sprinter",
+            "seed": 42242,
+            "caught": true,
+            "seconds": 14.540142059326172,
+            "blinds": 0,
+            "outcome": "Caught"
+        },
+        {
+            "policy": "rl",
+            "personality": "Sprinter",
+            "seed": 42243,
+            "caught": false,
+            "seconds": 44.40082550048828,
+            "blinds": 0,
+            "outcome": "BotSafeInHale"
+        },
+        {
+            "policy": "rl",
+            "personality": "Sprinter",
+            "seed": 42244,
+            "caught": false,
+            "seconds": 57.401123046875,
+            "blinds": 0,
+            "outcome": "BotSafeInHale"
+        },
+        {
+            "policy": "rl",
+            "personality": "Sprinter",
+            "seed": 42245,
+            "caught": true,
+            "seconds": 15.740169525146485,
+            "blinds": 0,
+            "outcome": "Caught"
+        },
+        {
+            "policy": "rl",
+            "personality": "Sprinter",
+            "seed": 42246,
+            "caught": false,
+            "seconds": 41.4007568359375,
+            "blinds": 0,
+            "outcome": "BotSafeInHale"
+        },
+        {
+            "policy": "rl",
+            "personality": "Sprinter",
+            "seed": 42247,
+            "caught": true,
+            "seconds": 43.44080352783203,
+            "blinds": 0,
+            "outcome": "Caught"
+        },
+        {
+            "policy": "rl",
+            "personality": "Sprinter",
+            "seed": 42248,
+            "caught": true,
+            "seconds": 16.940196990966798,
+            "blinds": 0,
+            "outcome": "Caught"
+        },
+        {
+            "policy": "rl",
+            "personality": "Sprinter",
+            "seed": 42249,
+            "caught": false,
+            "seconds": 44.14081954956055,
+            "blinds": 0,
+            "outcome": "BotSafeInHale"
+        },
+        {
+            "policy": "rl",
+            "personality": "Flashlighter",
+            "seed": 42250,
+            "caught": true,
+            "seconds": 32.96056365966797,
+            "blinds": 0,
+            "outcome": "Caught"
+        },
+        {
+            "policy": "rl",
+            "personality": "Flashlighter",
+            "seed": 42251,
+            "caught": true,
+            "seconds": 5.899994850158691,
+            "blinds": 0,
+            "outcome": "Caught"
+        },
+        {
+            "policy": "rl",
+            "personality": "Flashlighter",
+            "seed": 42252,
+            "caught": true,
+            "seconds": 164.39830017089845,
+            "blinds": 0,
+            "outcome": "Caught"
+        },
+        {
+            "policy": "rl",
+            "personality": "Flashlighter",
+            "seed": 42253,
+            "caught": true,
+            "seconds": 56.04109191894531,
+            "blinds": 0,
+            "outcome": "Caught"
+        },
+        {
+            "policy": "rl",
+            "personality": "Flashlighter",
+            "seed": 42254,
+            "caught": false,
+            "seconds": 180.0016326904297,
+            "blinds": 0,
+            "outcome": "Timeout"
+        },
+        {
+            "policy": "rl",
+            "personality": "Flashlighter",
+            "seed": 42255,
+            "caught": true,
+            "seconds": 20.48027801513672,
+            "blinds": 0,
+            "outcome": "Caught"
+        },
+        {
+            "policy": "rl",
+            "personality": "Flashlighter",
+            "seed": 42256,
+            "caught": true,
+            "seconds": 126.55077362060547,
+            "blinds": 0,
+            "outcome": "Caught"
+        },
+        {
+            "policy": "rl",
+            "personality": "Flashlighter",
+            "seed": 42257,
+            "caught": false,
+            "seconds": 180.0016326904297,
+            "blinds": 1,
+            "outcome": "Timeout"
+        },
+        {
+            "policy": "rl",
+            "personality": "Flashlighter",
+            "seed": 42258,
+            "caught": true,
+            "seconds": 15.06015396118164,
+            "blinds": 0,
+            "outcome": "Caught"
+        },
+        {
+            "policy": "rl",
+            "personality": "Flashlighter",
+            "seed": 42259,
+            "caught": true,
+            "seconds": 93.89625549316406,
+            "blinds": 0,
+            "outcome": "Caught"
+        },
+        {
+            "policy": "rl",
+            "personality": "Flashlighter",
+            "seed": 42260,
+            "caught": true,
+            "seconds": 15.16015625,
+            "blinds": 0,
+            "outcome": "Caught"
+        },
+        {
+            "policy": "rl",
+            "personality": "Flashlighter",
+            "seed": 42261,
+            "caught": true,
+            "seconds": 29.700489044189454,
+            "blinds": 0,
+            "outcome": "Caught"
+        },
+        {
+            "policy": "rl",
+            "personality": "Flashlighter",
+            "seed": 42262,
+            "caught": true,
+            "seconds": 30.600509643554689,
+            "blinds": 0,
+            "outcome": "Caught"
+        },
+        {
+            "policy": "rl",
+            "personality": "Flashlighter",
+            "seed": 42263,
+            "caught": true,
+            "seconds": 6.839993953704834,
+            "blinds": 0,
+            "outcome": "Caught"
+        },
+        {
+            "policy": "rl",
+            "personality": "Flashlighter",
+            "seed": 42264,
+            "caught": false,
+            "seconds": 180.0016326904297,
+            "blinds": 1,
+            "outcome": "Timeout"
+        },
+        {
+            "policy": "rl",
+            "personality": "Flashlighter",
+            "seed": 42265,
+            "caught": true,
+            "seconds": 29.000473022460939,
+            "blinds": 0,
+            "outcome": "Caught"
+        },
+        {
+            "policy": "rl",
+            "personality": "Flashlighter",
+            "seed": 42266,
+            "caught": true,
+            "seconds": 95.9159164428711,
+            "blinds": 0,
+            "outcome": "Caught"
+        },
+        {
+            "policy": "rl",
+            "personality": "Flashlighter",
+            "seed": 42267,
+            "caught": false,
+            "seconds": 180.0016326904297,
+            "blinds": 0,
+            "outcome": "Timeout"
+        },
+        {
+            "policy": "rl",
+            "personality": "Flashlighter",
+            "seed": 42268,
+            "caught": true,
+            "seconds": 34.000587463378909,
+            "blinds": 0,
+            "outcome": "Caught"
+        },
+        {
+            "policy": "rl",
+            "personality": "Flashlighter",
+            "seed": 42269,
+            "caught": true,
+            "seconds": 69.28038787841797,
+            "blinds": 0,
+            "outcome": "Caught"
+        },
+        {
+            "policy": "rl",
+            "personality": "Flashlighter",
+            "seed": 42270,
+            "caught": true,
+            "seconds": 11.040061950683594,
+            "blinds": 0,
+            "outcome": "Caught"
+        },
+        {
+            "policy": "rl",
+            "personality": "Flashlighter",
+            "seed": 42271,
+            "caught": true,
+            "seconds": 7.819993019104004,
+            "blinds": 0,
+            "outcome": "Caught"
+        },
+        {
+            "policy": "rl",
+            "personality": "Flashlighter",
+            "seed": 42272,
+            "caught": true,
+            "seconds": 28.82046890258789,
+            "blinds": 1,
+            "outcome": "Caught"
+        },
+        {
+            "policy": "rl",
+            "personality": "Flashlighter",
+            "seed": 42273,
+            "caught": false,
+            "seconds": 180.0016326904297,
+            "blinds": 1,
+            "outcome": "Timeout"
+        },
+        {
+            "policy": "rl",
+            "personality": "Flashlighter",
+            "seed": 42274,
+            "caught": true,
+            "seconds": 13.760124206542969,
+            "blinds": 0,
+            "outcome": "Caught"
+        },
+        {
+            "policy": "rl",
+            "personality": "Flashlighter",
+            "seed": 42275,
+            "caught": true,
+            "seconds": 77.25904846191406,
+            "blinds": 0,
+            "outcome": "Caught"
+        },
+        {
+            "policy": "rl",
+            "personality": "Flashlighter",
+            "seed": 42276,
+            "caught": true,
+            "seconds": 113.03304290771485,
+            "blinds": 0,
+            "outcome": "Caught"
+        },
+        {
+            "policy": "rl",
+            "personality": "Flashlighter",
+            "seed": 42277,
+            "caught": true,
+            "seconds": 18.700237274169923,
+            "blinds": 0,
+            "outcome": "Caught"
+        },
+        {
+            "policy": "rl",
+            "personality": "Flashlighter",
+            "seed": 42278,
+            "caught": true,
+            "seconds": 4.939995765686035,
+            "blinds": 0,
+            "outcome": "Caught"
+        },
+        {
+            "policy": "rl",
+            "personality": "Flashlighter",
+            "seed": 42279,
+            "caught": true,
+            "seconds": 55.30107498168945,
+            "blinds": 0,
+            "outcome": "Caught"
+        },
+        {
+            "policy": "rl",
+            "personality": "Flashlighter",
+            "seed": 42280,
+            "caught": true,
+            "seconds": 110.43347930908203,
+            "blinds": 0,
+            "outcome": "Caught"
+        },
+        {
+            "policy": "rl",
+            "personality": "Flashlighter",
+            "seed": 42281,
+            "caught": true,
+            "seconds": 13.900127410888672,
+            "blinds": 0,
+            "outcome": "Caught"
+        },
+        {
+            "policy": "rl",
+            "personality": "Flashlighter",
+            "seed": 42282,
+            "caught": true,
+            "seconds": 16.34018325805664,
+            "blinds": 0,
+            "outcome": "Caught"
+        },
+        {
+            "policy": "rl",
+            "personality": "Flashlighter",
+            "seed": 42283,
+            "caught": true,
+            "seconds": 28.640464782714845,
+            "blinds": 0,
+            "outcome": "Caught"
+        },
+        {
+            "policy": "rl",
+            "personality": "Flashlighter",
+            "seed": 42284,
+            "caught": true,
+            "seconds": 17.980220794677736,
+            "blinds": 0,
+            "outcome": "Caught"
+        },
+        {
+            "policy": "rl",
+            "personality": "Flashlighter",
+            "seed": 42285,
+            "caught": true,
+            "seconds": 16.32018280029297,
+            "blinds": 0,
+            "outcome": "Caught"
+        },
+        {
+            "policy": "rl",
+            "personality": "Flashlighter",
+            "seed": 42286,
+            "caught": false,
+            "seconds": 180.0016326904297,
+            "blinds": 0,
+            "outcome": "Timeout"
+        },
+        {
+            "policy": "rl",
+            "personality": "Flashlighter",
+            "seed": 42287,
+            "caught": false,
+            "seconds": 180.0016326904297,
+            "blinds": 0,
+            "outcome": "Timeout"
+        },
+        {
+            "policy": "rl",
+            "personality": "Flashlighter",
+            "seed": 42288,
+            "caught": true,
+            "seconds": 23.980358123779298,
+            "blinds": 0,
+            "outcome": "Caught"
+        },
+        {
+            "policy": "rl",
+            "personality": "Flashlighter",
+            "seed": 42289,
+            "caught": true,
+            "seconds": 54.62105941772461,
+            "blinds": 0,
+            "outcome": "Caught"
+        },
+        {
+            "policy": "rl",
+            "personality": "Flashlighter",
+            "seed": 42290,
+            "caught": true,
+            "seconds": 135.5121307373047,
+            "blinds": 0,
+            "outcome": "Caught"
+        },
+        {
+            "policy": "rl",
+            "personality": "Flashlighter",
+            "seed": 42291,
+            "caught": true,
+            "seconds": 11.060062408447266,
+            "blinds": 0,
+            "outcome": "Caught"
+        },
+        {
+            "policy": "rl",
+            "personality": "Flashlighter",
+            "seed": 42292,
+            "caught": true,
+            "seconds": 66.8008041381836,
+            "blinds": 0,
+            "outcome": "Caught"
+        },
+        {
+            "policy": "rl",
+            "personality": "Flashlighter",
+            "seed": 42293,
+            "caught": true,
+            "seconds": 93.6962890625,
+            "blinds": 0,
+            "outcome": "Caught"
+        },
+        {
+            "policy": "rl",
+            "personality": "Flashlighter",
+            "seed": 42294,
+            "caught": false,
+            "seconds": 180.0016326904297,
+            "blinds": 0,
+            "outcome": "Timeout"
+        },
+        {
+            "policy": "rl",
+            "personality": "Flashlighter",
+            "seed": 42295,
+            "caught": true,
+            "seconds": 49.94095230102539,
+            "blinds": 0,
+            "outcome": "Caught"
+        },
+        {
+            "policy": "rl",
+            "personality": "Flashlighter",
+            "seed": 42296,
+            "caught": true,
+            "seconds": 9.280021667480469,
+            "blinds": 0,
+            "outcome": "Caught"
+        },
+        {
+            "policy": "rl",
+            "personality": "Flashlighter",
+            "seed": 42297,
+            "caught": true,
+            "seconds": 11.64007568359375,
+            "blinds": 0,
+            "outcome": "Caught"
+        },
+        {
+            "policy": "rl",
+            "personality": "Flashlighter",
+            "seed": 42298,
+            "caught": true,
+            "seconds": 14.060131072998047,
+            "blinds": 0,
+            "outcome": "Caught"
+        },
+        {
+            "policy": "rl",
+            "personality": "Flashlighter",
+            "seed": 42299,
+            "caught": true,
+            "seconds": 54.30105209350586,
+            "blinds": 0,
+            "outcome": "Caught"
+        },
+        {
+            "policy": "random",
+            "personality": "Explorer",
+            "seed": 42100,
+            "caught": false,
+            "seconds": 180.0016326904297,
+            "blinds": 0,
+            "outcome": "Timeout"
+        },
+        {
+            "policy": "random",
+            "personality": "Explorer",
+            "seed": 42101,
+            "caught": false,
+            "seconds": 180.0016326904297,
+            "blinds": 0,
+            "outcome": "Timeout"
+        },
+        {
+            "policy": "random",
+            "personality": "Explorer",
+            "seed": 42102,
+            "caught": false,
+            "seconds": 180.0016326904297,
+            "blinds": 0,
+            "outcome": "Timeout"
+        },
+        {
+            "policy": "random",
+            "personality": "Explorer",
+            "seed": 42103,
+            "caught": false,
+            "seconds": 180.0016326904297,
+            "blinds": 0,
+            "outcome": "Timeout"
+        },
+        {
+            "policy": "random",
+            "personality": "Explorer",
+            "seed": 42104,
+            "caught": false,
+            "seconds": 180.0016326904297,
+            "blinds": 0,
+            "outcome": "Timeout"
+        },
+        {
+            "policy": "random",
+            "personality": "Explorer",
+            "seed": 42105,
+            "caught": false,
+            "seconds": 180.0016326904297,
+            "blinds": 0,
+            "outcome": "Timeout"
+        },
+        {
+            "policy": "random",
+            "personality": "Explorer",
+            "seed": 42106,
+            "caught": false,
+            "seconds": 180.0016326904297,
+            "blinds": 0,
+            "outcome": "Timeout"
+        },
+        {
+            "policy": "random",
+            "personality": "Explorer",
+            "seed": 42107,
+            "caught": false,
+            "seconds": 180.0016326904297,
+            "blinds": 0,
+            "outcome": "Timeout"
+        },
+        {
+            "policy": "random",
+            "personality": "Explorer",
+            "seed": 42108,
+            "caught": false,
+            "seconds": 180.0016326904297,
+            "blinds": 0,
+            "outcome": "Timeout"
+        },
+        {
+            "policy": "random",
+            "personality": "Explorer",
+            "seed": 42109,
+            "caught": false,
+            "seconds": 180.0016326904297,
+            "blinds": 0,
+            "outcome": "Timeout"
+        },
+        {
+            "policy": "random",
+            "personality": "Explorer",
+            "seed": 42110,
+            "caught": false,
+            "seconds": 180.0016326904297,
+            "blinds": 0,
+            "outcome": "Timeout"
+        },
+        {
+            "policy": "random",
+            "personality": "Explorer",
+            "seed": 42111,
+            "caught": false,
+            "seconds": 180.0016326904297,
+            "blinds": 0,
+            "outcome": "Timeout"
+        },
+        {
+            "policy": "random",
+            "personality": "Explorer",
+            "seed": 42112,
+            "caught": false,
+            "seconds": 180.0016326904297,
+            "blinds": 0,
+            "outcome": "Timeout"
+        },
+        {
+            "policy": "random",
+            "personality": "Explorer",
+            "seed": 42113,
+            "caught": true,
+            "seconds": 57.5411262512207,
+            "blinds": 0,
+            "outcome": "Caught"
+        },
+        {
+            "policy": "random",
+            "personality": "Explorer",
+            "seed": 42114,
+            "caught": false,
+            "seconds": 180.0016326904297,
+            "blinds": 0,
+            "outcome": "Timeout"
+        },
+        {
+            "policy": "random",
+            "personality": "Explorer",
+            "seed": 42115,
+            "caught": false,
+            "seconds": 180.0016326904297,
+            "blinds": 0,
+            "outcome": "Timeout"
+        },
+        {
+            "policy": "random",
+            "personality": "Explorer",
+            "seed": 42116,
+            "caught": false,
+            "seconds": 180.0016326904297,
+            "blinds": 0,
+            "outcome": "Timeout"
+        },
+        {
+            "policy": "random",
+            "personality": "Explorer",
+            "seed": 42117,
+            "caught": false,
+            "seconds": 180.0016326904297,
+            "blinds": 0,
+            "outcome": "Timeout"
+        },
+        {
+            "policy": "random",
+            "personality": "Explorer",
+            "seed": 42118,
+            "caught": false,
+            "seconds": 180.0016326904297,
+            "blinds": 0,
+            "outcome": "Timeout"
+        },
+        {
+            "policy": "random",
+            "personality": "Explorer",
+            "seed": 42119,
+            "caught": false,
+            "seconds": 180.0016326904297,
+            "blinds": 0,
+            "outcome": "Timeout"
+        },
+        {
+            "policy": "random",
+            "personality": "Explorer",
+            "seed": 42120,
+            "caught": false,
+            "seconds": 180.0016326904297,
+            "blinds": 0,
+            "outcome": "Timeout"
+        },
+        {
+            "policy": "random",
+            "personality": "Explorer",
+            "seed": 42121,
+            "caught": false,
+            "seconds": 180.0016326904297,
+            "blinds": 0,
+            "outcome": "Timeout"
+        },
+        {
+            "policy": "random",
+            "personality": "Explorer",
+            "seed": 42122,
+            "caught": false,
+            "seconds": 180.0016326904297,
+            "blinds": 0,
+            "outcome": "Timeout"
+        },
+        {
+            "policy": "random",
+            "personality": "Explorer",
+            "seed": 42123,
+            "caught": false,
+            "seconds": 180.0016326904297,
+            "blinds": 0,
+            "outcome": "Timeout"
+        },
+        {
+            "policy": "random",
+            "personality": "Explorer",
+            "seed": 42124,
+            "caught": false,
+            "seconds": 180.0016326904297,
+            "blinds": 0,
+            "outcome": "Timeout"
+        },
+        {
+            "policy": "random",
+            "personality": "Explorer",
+            "seed": 42125,
+            "caught": true,
+            "seconds": 7.339993476867676,
+            "blinds": 0,
+            "outcome": "Caught"
+        },
+        {
+            "policy": "random",
+            "personality": "Explorer",
+            "seed": 42126,
+            "caught": false,
+            "seconds": 180.0016326904297,
+            "blinds": 0,
+            "outcome": "Timeout"
+        },
+        {
+            "policy": "random",
+            "personality": "Explorer",
+            "seed": 42127,
+            "caught": false,
+            "seconds": 180.0016326904297,
+            "blinds": 0,
+            "outcome": "Timeout"
+        },
+        {
+            "policy": "random",
+            "personality": "Explorer",
+            "seed": 42128,
+            "caught": false,
+            "seconds": 180.0016326904297,
+            "blinds": 0,
+            "outcome": "Timeout"
+        },
+        {
+            "policy": "random",
+            "personality": "Explorer",
+            "seed": 42129,
+            "caught": false,
+            "seconds": 180.0016326904297,
+            "blinds": 0,
+            "outcome": "Timeout"
+        },
+        {
+            "policy": "random",
+            "personality": "Explorer",
+            "seed": 42130,
+            "caught": false,
+            "seconds": 180.0016326904297,
+            "blinds": 0,
+            "outcome": "Timeout"
+        },
+        {
+            "policy": "random",
+            "personality": "Explorer",
+            "seed": 42131,
+            "caught": false,
+            "seconds": 180.0016326904297,
+            "blinds": 0,
+            "outcome": "Timeout"
+        },
+        {
+            "policy": "random",
+            "personality": "Explorer",
+            "seed": 42132,
+            "caught": false,
+            "seconds": 180.0016326904297,
+            "blinds": 0,
+            "outcome": "Timeout"
+        },
+        {
+            "policy": "random",
+            "personality": "Explorer",
+            "seed": 42133,
+            "caught": false,
+            "seconds": 180.0016326904297,
+            "blinds": 0,
+            "outcome": "Timeout"
+        },
+        {
+            "policy": "random",
+            "personality": "Explorer",
+            "seed": 42134,
+            "caught": true,
+            "seconds": 23.740352630615236,
+            "blinds": 0,
+            "outcome": "Caught"
+        },
+        {
+            "policy": "random",
+            "personality": "Explorer",
+            "seed": 42135,
+            "caught": false,
+            "seconds": 180.0016326904297,
+            "blinds": 0,
+            "outcome": "Timeout"
+        },
+        {
+            "policy": "random",
+            "personality": "Explorer",
+            "seed": 42136,
+            "caught": false,
+            "seconds": 180.0016326904297,
+            "blinds": 0,
+            "outcome": "Timeout"
+        },
+        {
+            "policy": "random",
+            "personality": "Explorer",
+            "seed": 42137,
+            "caught": false,
+            "seconds": 180.0016326904297,
+            "blinds": 0,
+            "outcome": "Timeout"
+        },
+        {
+            "policy": "random",
+            "personality": "Explorer",
+            "seed": 42138,
+            "caught": false,
+            "seconds": 180.0016326904297,
+            "blinds": 0,
+            "outcome": "Timeout"
+        },
+        {
+            "policy": "random",
+            "personality": "Explorer",
+            "seed": 42139,
+            "caught": true,
+            "seconds": 37.58066940307617,
+            "blinds": 0,
+            "outcome": "Caught"
+        },
+        {
+            "policy": "random",
+            "personality": "Explorer",
+            "seed": 42140,
+            "caught": false,
+            "seconds": 180.0016326904297,
+            "blinds": 0,
+            "outcome": "Timeout"
+        },
+        {
+            "policy": "random",
+            "personality": "Explorer",
+            "seed": 42141,
+            "caught": false,
+            "seconds": 180.0016326904297,
+            "blinds": 0,
+            "outcome": "Timeout"
+        },
+        {
+            "policy": "random",
+            "personality": "Explorer",
+            "seed": 42142,
+            "caught": true,
+            "seconds": 13.800125122070313,
+            "blinds": 0,
+            "outcome": "Caught"
+        },
+        {
+            "policy": "random",
+            "personality": "Explorer",
+            "seed": 42143,
+            "caught": false,
+            "seconds": 180.0016326904297,
+            "blinds": 0,
+            "outcome": "Timeout"
+        },
+        {
+            "policy": "random",
+            "personality": "Explorer",
+            "seed": 42144,
+            "caught": false,
+            "seconds": 180.0016326904297,
+            "blinds": 0,
+            "outcome": "Timeout"
+        },
+        {
+            "policy": "random",
+            "personality": "Explorer",
+            "seed": 42145,
+            "caught": true,
+            "seconds": 49.62094497680664,
+            "blinds": 0,
+            "outcome": "Caught"
+        },
+        {
+            "policy": "random",
+            "personality": "Explorer",
+            "seed": 42146,
+            "caught": true,
+            "seconds": 2.3999979496002199,
+            "blinds": 0,
+            "outcome": "Caught"
+        },
+        {
+            "policy": "random",
+            "personality": "Explorer",
+            "seed": 42147,
+            "caught": false,
+            "seconds": 180.0016326904297,
+            "blinds": 0,
+            "outcome": "Timeout"
+        },
+        {
+            "policy": "random",
+            "personality": "Explorer",
+            "seed": 42148,
+            "caught": false,
+            "seconds": 180.0016326904297,
+            "blinds": 0,
+            "outcome": "Timeout"
+        },
+        {
+            "policy": "random",
+            "personality": "Explorer",
+            "seed": 42149,
+            "caught": false,
+            "seconds": 180.0016326904297,
+            "blinds": 0,
+            "outcome": "Timeout"
+        },
+        {
+            "policy": "random",
+            "personality": "Hider",
+            "seed": 42150,
+            "caught": true,
+            "seconds": 21.500301361083986,
+            "blinds": 0,
+            "outcome": "Caught"
+        },
+        {
+            "policy": "random",
+            "personality": "Hider",
+            "seed": 42151,
+            "caught": false,
+            "seconds": 180.0016326904297,
+            "blinds": 0,
+            "outcome": "Timeout"
+        },
+        {
+            "policy": "random",
+            "personality": "Hider",
+            "seed": 42152,
+            "caught": false,
+            "seconds": 180.0016326904297,
+            "blinds": 0,
+            "outcome": "Timeout"
+        },
+        {
+            "policy": "random",
+            "personality": "Hider",
+            "seed": 42153,
+            "caught": true,
+            "seconds": 3.6399967670440676,
+            "blinds": 0,
+            "outcome": "Caught"
+        },
+        {
+            "policy": "random",
+            "personality": "Hider",
+            "seed": 42154,
+            "caught": true,
+            "seconds": 25.160385131835939,
+            "blinds": 0,
+            "outcome": "Caught"
+        },
+        {
+            "policy": "random",
+            "personality": "Hider",
+            "seed": 42155,
+            "caught": true,
+            "seconds": 154.97628784179688,
+            "blinds": 0,
+            "outcome": "Caught"
+        },
+        {
+            "policy": "random",
+            "personality": "Hider",
+            "seed": 42156,
+            "caught": true,
+            "seconds": 103.47464752197266,
+            "blinds": 0,
+            "outcome": "Caught"
+        },
+        {
+            "policy": "random",
+            "personality": "Hider",
+            "seed": 42157,
+            "caught": true,
+            "seconds": 29.600486755371095,
+            "blinds": 0,
+            "outcome": "Caught"
+        },
+        {
+            "policy": "random",
+            "personality": "Hider",
+            "seed": 42158,
+            "caught": true,
+            "seconds": 127.5905990600586,
+            "blinds": 0,
+            "outcome": "Caught"
+        },
+        {
+            "policy": "random",
+            "personality": "Hider",
+            "seed": 42159,
+            "caught": true,
+            "seconds": 130.17098999023438,
+            "blinds": 0,
+            "outcome": "Caught"
+        },
+        {
+            "policy": "random",
+            "personality": "Hider",
+            "seed": 42160,
+            "caught": true,
+            "seconds": 54.681060791015628,
+            "blinds": 0,
+            "outcome": "Caught"
+        },
+        {
+            "policy": "random",
+            "personality": "Hider",
+            "seed": 42161,
+            "caught": false,
+            "seconds": 180.0016326904297,
+            "blinds": 0,
+            "outcome": "Timeout"
+        },
+        {
+            "policy": "random",
+            "personality": "Hider",
+            "seed": 42162,
+            "caught": true,
+            "seconds": 101.93490600585938,
+            "blinds": 0,
+            "outcome": "Caught"
+        },
+        {
+            "policy": "random",
+            "personality": "Hider",
+            "seed": 42163,
+            "caught": false,
+            "seconds": 180.0016326904297,
+            "blinds": 0,
+            "outcome": "Timeout"
+        },
+        {
+            "policy": "random",
+            "personality": "Hider",
+            "seed": 42164,
+            "caught": false,
+            "seconds": 180.0016326904297,
+            "blinds": 0,
+            "outcome": "Timeout"
+        },
+        {
+            "policy": "random",
+            "personality": "Hider",
+            "seed": 42165,
+            "caught": true,
+            "seconds": 20.420276641845704,
+            "blinds": 0,
+            "outcome": "Caught"
+        },
+        {
+            "policy": "random",
+            "personality": "Hider",
+            "seed": 42166,
+            "caught": true,
+            "seconds": 142.45361328125,
+            "blinds": 0,
+            "outcome": "Caught"
+        },
+        {
+            "policy": "random",
+            "personality": "Hider",
+            "seed": 42167,
+            "caught": true,
+            "seconds": 142.85369873046876,
+            "blinds": 0,
+            "outcome": "Caught"
+        },
+        {
+            "policy": "random",
+            "personality": "Hider",
+            "seed": 42168,
+            "caught": true,
+            "seconds": 95.89591979980469,
+            "blinds": 0,
+            "outcome": "Caught"
+        },
+        {
+            "policy": "random",
+            "personality": "Hider",
+            "seed": 42169,
+            "caught": false,
+            "seconds": 180.0016326904297,
+            "blinds": 0,
+            "outcome": "Timeout"
+        },
+        {
+            "policy": "random",
+            "personality": "Hider",
+            "seed": 42170,
+            "caught": true,
+            "seconds": 122.41146850585938,
+            "blinds": 0,
+            "outcome": "Caught"
+        },
+        {
+            "policy": "random",
+            "personality": "Hider",
+            "seed": 42171,
+            "caught": true,
+            "seconds": 50.740970611572269,
+            "blinds": 0,
+            "outcome": "Caught"
+        },
+        {
+            "policy": "random",
+            "personality": "Hider",
+            "seed": 42172,
+            "caught": false,
+            "seconds": 180.0016326904297,
+            "blinds": 0,
+            "outcome": "Timeout"
+        },
+        {
+            "policy": "random",
+            "personality": "Hider",
+            "seed": 42173,
+            "caught": true,
+            "seconds": 139.01287841796876,
+            "blinds": 0,
+            "outcome": "Caught"
+        },
+        {
+            "policy": "random",
+            "personality": "Hider",
+            "seed": 42174,
+            "caught": true,
+            "seconds": 112.99304962158203,
+            "blinds": 0,
+            "outcome": "Caught"
+        },
+        {
+            "policy": "random",
+            "personality": "Hider",
+            "seed": 42175,
+            "caught": true,
+            "seconds": 31.800537109375,
+            "blinds": 0,
+            "outcome": "Caught"
+        },
+        {
+            "policy": "random",
+            "personality": "Hider",
+            "seed": 42176,
+            "caught": true,
+            "seconds": 123.1113510131836,
+            "blinds": 0,
+            "outcome": "Caught"
+        },
+        {
+            "policy": "random",
+            "personality": "Hider",
+            "seed": 42177,
+            "caught": true,
+            "seconds": 138.63279724121095,
+            "blinds": 0,
+            "outcome": "Caught"
+        },
+        {
+            "policy": "random",
+            "personality": "Hider",
+            "seed": 42178,
+            "caught": true,
+            "seconds": 93.57630920410156,
+            "blinds": 0,
+            "outcome": "Caught"
+        },
+        {
+            "policy": "random",
+            "personality": "Hider",
+            "seed": 42179,
+            "caught": false,
+            "seconds": 180.0016326904297,
+            "blinds": 0,
+            "outcome": "Timeout"
+        },
+        {
+            "policy": "random",
+            "personality": "Hider",
+            "seed": 42180,
+            "caught": false,
+            "seconds": 180.0016326904297,
+            "blinds": 0,
+            "outcome": "Timeout"
+        },
+        {
+            "policy": "random",
+            "personality": "Hider",
+            "seed": 42181,
+            "caught": false,
+            "seconds": 180.0016326904297,
+            "blinds": 0,
+            "outcome": "Timeout"
+        },
+        {
+            "policy": "random",
+            "personality": "Hider",
+            "seed": 42182,
+            "caught": false,
+            "seconds": 180.0016326904297,
+            "blinds": 0,
+            "outcome": "Timeout"
+        },
+        {
+            "policy": "random",
+            "personality": "Hider",
+            "seed": 42183,
+            "caught": true,
+            "seconds": 26.100406646728517,
+            "blinds": 0,
+            "outcome": "Caught"
+        },
+        {
+            "policy": "random",
+            "personality": "Hider",
+            "seed": 42184,
+            "caught": false,
+            "seconds": 180.0016326904297,
+            "blinds": 0,
+            "outcome": "Timeout"
+        },
+        {
+            "policy": "random",
+            "personality": "Hider",
+            "seed": 42185,
+            "caught": true,
+            "seconds": 20.440277099609376,
+            "blinds": 0,
+            "outcome": "Caught"
+        },
+        {
+            "policy": "random",
+            "personality": "Hider",
+            "seed": 42186,
+            "caught": true,
+            "seconds": 104.83441925048828,
+            "blinds": 0,
+            "outcome": "Caught"
+        },
+        {
+            "policy": "random",
+            "personality": "Hider",
+            "seed": 42187,
+            "caught": false,
+            "seconds": 180.0016326904297,
+            "blinds": 0,
+            "outcome": "Timeout"
+        },
+        {
+            "policy": "random",
+            "personality": "Hider",
+            "seed": 42188,
+            "caught": false,
+            "seconds": 180.0016326904297,
+            "blinds": 0,
+            "outcome": "Timeout"
+        },
+        {
+            "policy": "random",
+            "personality": "Hider",
+            "seed": 42189,
+            "caught": false,
+            "seconds": 180.0016326904297,
+            "blinds": 0,
+            "outcome": "Timeout"
+        },
+        {
+            "policy": "random",
+            "personality": "Hider",
+            "seed": 42190,
+            "caught": false,
+            "seconds": 180.0016326904297,
+            "blinds": 0,
+            "outcome": "Timeout"
+        },
+        {
+            "policy": "random",
+            "personality": "Hider",
+            "seed": 42191,
+            "caught": false,
+            "seconds": 180.0016326904297,
+            "blinds": 0,
+            "outcome": "Timeout"
+        },
+        {
+            "policy": "random",
+            "personality": "Hider",
+            "seed": 42192,
+            "caught": false,
+            "seconds": 180.0016326904297,
+            "blinds": 0,
+            "outcome": "Timeout"
+        },
+        {
+            "policy": "random",
+            "personality": "Hider",
+            "seed": 42193,
+            "caught": true,
+            "seconds": 94.61613464355469,
+            "blinds": 0,
+            "outcome": "Caught"
+        },
+        {
+            "policy": "random",
+            "personality": "Hider",
+            "seed": 42194,
+            "caught": false,
+            "seconds": 180.0016326904297,
+            "blinds": 0,
+            "outcome": "Timeout"
+        },
+        {
+            "policy": "random",
+            "personality": "Hider",
+            "seed": 42195,
+            "caught": true,
+            "seconds": 114.1928482055664,
+            "blinds": 0,
+            "outcome": "Caught"
+        },
+        {
+            "policy": "random",
+            "personality": "Hider",
+            "seed": 42196,
+            "caught": false,
+            "seconds": 180.0016326904297,
+            "blinds": 0,
+            "outcome": "Timeout"
+        },
+        {
+            "policy": "random",
+            "personality": "Hider",
+            "seed": 42197,
+            "caught": true,
+            "seconds": 55.72108459472656,
+            "blinds": 0,
+            "outcome": "Caught"
+        },
+        {
+            "policy": "random",
+            "personality": "Hider",
+            "seed": 42198,
+            "caught": true,
+            "seconds": 124.03119659423828,
+            "blinds": 0,
+            "outcome": "Caught"
+        },
+        {
+            "policy": "random",
+            "personality": "Hider",
+            "seed": 42199,
+            "caught": true,
+            "seconds": 162.63792419433595,
+            "blinds": 0,
+            "outcome": "Caught"
+        },
+        {
+            "policy": "random",
+            "personality": "Sprinter",
+            "seed": 42200,
+            "caught": true,
+            "seconds": 32.600555419921878,
+            "blinds": 0,
+            "outcome": "Caught"
+        },
+        {
+            "policy": "random",
+            "personality": "Sprinter",
+            "seed": 42201,
+            "caught": true,
+            "seconds": 69.74031066894531,
+            "blinds": 0,
+            "outcome": "Caught"
+        },
+        {
+            "policy": "random",
+            "personality": "Sprinter",
+            "seed": 42202,
+            "caught": true,
+            "seconds": 32.24054718017578,
+            "blinds": 0,
+            "outcome": "Caught"
+        },
+        {
+            "policy": "random",
+            "personality": "Sprinter",
+            "seed": 42203,
+            "caught": false,
+            "seconds": 52.121002197265628,
+            "blinds": 0,
+            "outcome": "BotSafeInHale"
+        },
+        {
+            "policy": "random",
+            "personality": "Sprinter",
+            "seed": 42204,
+            "caught": false,
+            "seconds": 64.48119354248047,
+            "blinds": 0,
+            "outcome": "BotSafeInHale"
+        },
+        {
+            "policy": "random",
+            "personality": "Sprinter",
+            "seed": 42205,
+            "caught": true,
+            "seconds": 16.500186920166017,
+            "blinds": 0,
+            "outcome": "Caught"
+        },
+        {
+            "policy": "random",
+            "personality": "Sprinter",
+            "seed": 42206,
+            "caught": false,
+            "seconds": 60.021183013916019,
+            "blinds": 0,
+            "outcome": "BotSafeInHale"
+        },
+        {
+            "policy": "random",
+            "personality": "Sprinter",
+            "seed": 42207,
+            "caught": false,
+            "seconds": 142.133544921875,
+            "blinds": 0,
+            "outcome": "BotSafeInHale"
+        },
+        {
+            "policy": "random",
+            "personality": "Sprinter",
+            "seed": 42208,
+            "caught": false,
+            "seconds": 78.61882019042969,
+            "blinds": 0,
+            "outcome": "BotSafeInHale"
+        },
+        {
+            "policy": "random",
+            "personality": "Sprinter",
+            "seed": 42209,
+            "caught": false,
+            "seconds": 32.820560455322269,
+            "blinds": 0,
+            "outcome": "BotSafeInHale"
+        },
+        {
+            "policy": "random",
+            "personality": "Sprinter",
+            "seed": 42210,
+            "caught": false,
+            "seconds": 46.680877685546878,
+            "blinds": 0,
+            "outcome": "BotSafeInHale"
+        },
+        {
+            "policy": "random",
+            "personality": "Sprinter",
+            "seed": 42211,
+            "caught": true,
+            "seconds": 13.740123748779297,
+            "blinds": 0,
+            "outcome": "Caught"
+        },
+        {
+            "policy": "random",
+            "personality": "Sprinter",
+            "seed": 42212,
+            "caught": true,
+            "seconds": 23.720352172851564,
+            "blinds": 0,
+            "outcome": "Caught"
+        },
+        {
+            "policy": "random",
+            "personality": "Sprinter",
+            "seed": 42213,
+            "caught": true,
+            "seconds": 48.78092575073242,
+            "blinds": 0,
+            "outcome": "Caught"
+        },
+        {
+            "policy": "random",
+            "personality": "Sprinter",
+            "seed": 42214,
+            "caught": false,
+            "seconds": 59.681175231933597,
+            "blinds": 0,
+            "outcome": "BotSafeInHale"
+        },
+        {
+            "policy": "random",
+            "personality": "Sprinter",
+            "seed": 42215,
+            "caught": true,
+            "seconds": 8.139995574951172,
+            "blinds": 0,
+            "outcome": "Caught"
+        },
+        {
+            "policy": "random",
+            "personality": "Sprinter",
+            "seed": 42216,
+            "caught": false,
+            "seconds": 37.88067626953125,
+            "blinds": 0,
+            "outcome": "BotSafeInHale"
+        },
+        {
+            "policy": "random",
+            "personality": "Sprinter",
+            "seed": 42217,
+            "caught": true,
+            "seconds": 18.280227661132814,
+            "blinds": 0,
+            "outcome": "Caught"
+        },
+        {
+            "policy": "random",
+            "personality": "Sprinter",
+            "seed": 42218,
+            "caught": false,
+            "seconds": 65.5610122680664,
+            "blinds": 0,
+            "outcome": "BotSafeInHale"
+        },
+        {
+            "policy": "random",
+            "personality": "Sprinter",
+            "seed": 42219,
+            "caught": false,
+            "seconds": 51.74099349975586,
+            "blinds": 0,
+            "outcome": "BotSafeInHale"
+        },
+        {
+            "policy": "random",
+            "personality": "Sprinter",
+            "seed": 42220,
+            "caught": false,
+            "seconds": 73.73963928222656,
+            "blinds": 0,
+            "outcome": "BotSafeInHale"
+        },
+        {
+            "policy": "random",
+            "personality": "Sprinter",
+            "seed": 42221,
+            "caught": false,
+            "seconds": 54.841064453125,
+            "blinds": 0,
+            "outcome": "BotSafeInHale"
+        },
+        {
+            "policy": "random",
+            "personality": "Sprinter",
+            "seed": 42222,
+            "caught": false,
+            "seconds": 49.26093673706055,
+            "blinds": 0,
+            "outcome": "BotSafeInHale"
+        },
+        {
+            "policy": "random",
+            "personality": "Sprinter",
+            "seed": 42223,
+            "caught": false,
+            "seconds": 50.520965576171878,
+            "blinds": 0,
+            "outcome": "BotSafeInHale"
+        },
+        {
+            "policy": "random",
+            "personality": "Sprinter",
+            "seed": 42224,
+            "caught": false,
+            "seconds": 65.70098876953125,
+            "blinds": 0,
+            "outcome": "BotSafeInHale"
+        },
+        {
+            "policy": "random",
+            "personality": "Sprinter",
+            "seed": 42225,
+            "caught": false,
+            "seconds": 68.16057586669922,
+            "blinds": 0,
+            "outcome": "BotSafeInHale"
+        },
+        {
+            "policy": "random",
+            "personality": "Sprinter",
+            "seed": 42226,
+            "caught": false,
+            "seconds": 40.720741271972659,
+            "blinds": 0,
+            "outcome": "BotSafeInHale"
+        },
+        {
+            "policy": "random",
+            "personality": "Sprinter",
+            "seed": 42227,
+            "caught": false,
+            "seconds": 65.46102905273438,
+            "blinds": 0,
+            "outcome": "BotSafeInHale"
+        },
+        {
+            "policy": "random",
+            "personality": "Sprinter",
+            "seed": 42228,
+            "caught": false,
+            "seconds": 49.680946350097659,
+            "blinds": 0,
+            "outcome": "BotSafeInHale"
+        },
+        {
+            "policy": "random",
+            "personality": "Sprinter",
+            "seed": 42229,
+            "caught": true,
+            "seconds": 3.059997320175171,
+            "blinds": 0,
+            "outcome": "Caught"
+        },
+        {
+            "policy": "random",
+            "personality": "Sprinter",
+            "seed": 42230,
+            "caught": true,
+            "seconds": 7.19999361038208,
+            "blinds": 0,
+            "outcome": "Caught"
+        },
+        {
+            "policy": "random",
+            "personality": "Sprinter",
+            "seed": 42231,
+            "caught": true,
+            "seconds": 4.119996547698975,
+            "blinds": 0,
+            "outcome": "Caught"
+        },
+        {
+            "policy": "random",
+            "personality": "Sprinter",
+            "seed": 42232,
+            "caught": true,
+            "seconds": 74.97943115234375,
+            "blinds": 0,
+            "outcome": "Caught"
+        },
+        {
+            "policy": "random",
+            "personality": "Sprinter",
+            "seed": 42233,
+            "caught": false,
+            "seconds": 43.56080627441406,
+            "blinds": 0,
+            "outcome": "BotSafeInHale"
+        },
+        {
+            "policy": "random",
+            "personality": "Sprinter",
+            "seed": 42234,
+            "caught": true,
+            "seconds": 3.7999966144561769,
+            "blinds": 0,
+            "outcome": "Caught"
+        },
+        {
+            "policy": "random",
+            "personality": "Sprinter",
+            "seed": 42235,
+            "caught": true,
+            "seconds": 16.940196990966798,
+            "blinds": 0,
+            "outcome": "Caught"
+        },
+        {
+            "policy": "random",
+            "personality": "Sprinter",
+            "seed": 42236,
+            "caught": false,
+            "seconds": 38.40068817138672,
+            "blinds": 0,
+            "outcome": "BotSafeInHale"
+        },
+        {
+            "policy": "random",
+            "personality": "Sprinter",
+            "seed": 42237,
+            "caught": true,
+            "seconds": 84.03791046142578,
+            "blinds": 0,
+            "outcome": "Caught"
+        },
+        {
+            "policy": "random",
+            "personality": "Sprinter",
+            "seed": 42238,
+            "caught": false,
+            "seconds": 95.87592315673828,
+            "blinds": 0,
+            "outcome": "BotSafeInHale"
+        },
+        {
+            "policy": "random",
+            "personality": "Sprinter",
+            "seed": 42239,
+            "caught": false,
+            "seconds": 50.04095458984375,
+            "blinds": 0,
+            "outcome": "BotSafeInHale"
+        },
+        {
+            "policy": "random",
+            "personality": "Sprinter",
+            "seed": 42240,
+            "caught": false,
+            "seconds": 38.240684509277347,
+            "blinds": 0,
+            "outcome": "BotSafeInHale"
+        },
+        {
+            "policy": "random",
+            "personality": "Sprinter",
+            "seed": 42241,
+            "caught": false,
+            "seconds": 67.84062957763672,
+            "blinds": 0,
+            "outcome": "BotSafeInHale"
+        },
+        {
+            "policy": "random",
+            "personality": "Sprinter",
+            "seed": 42242,
+            "caught": true,
+            "seconds": 22.900333404541017,
+            "blinds": 0,
+            "outcome": "Caught"
+        },
+        {
+            "policy": "random",
+            "personality": "Sprinter",
+            "seed": 42243,
+            "caught": false,
+            "seconds": 43.040794372558597,
+            "blinds": 0,
+            "outcome": "BotSafeInHale"
+        },
+        {
+            "policy": "random",
+            "personality": "Sprinter",
+            "seed": 42244,
+            "caught": false,
+            "seconds": 55.30107498168945,
+            "blinds": 0,
+            "outcome": "BotSafeInHale"
+        },
+        {
+            "policy": "random",
+            "personality": "Sprinter",
+            "seed": 42245,
+            "caught": false,
+            "seconds": 66.54084777832031,
+            "blinds": 0,
+            "outcome": "BotSafeInHale"
+        },
+        {
+            "policy": "random",
+            "personality": "Sprinter",
+            "seed": 42246,
+            "caught": false,
+            "seconds": 41.5407600402832,
+            "blinds": 0,
+            "outcome": "BotSafeInHale"
+        },
+        {
+            "policy": "random",
+            "personality": "Sprinter",
+            "seed": 42247,
+            "caught": true,
+            "seconds": 168.45916748046876,
+            "blinds": 0,
+            "outcome": "Caught"
+        },
+        {
+            "policy": "random",
+            "personality": "Sprinter",
+            "seed": 42248,
+            "caught": true,
+            "seconds": 17.94021987915039,
+            "blinds": 0,
+            "outcome": "Caught"
+        },
+        {
+            "policy": "random",
+            "personality": "Sprinter",
+            "seed": 42249,
+            "caught": false,
+            "seconds": 50.8609733581543,
+            "blinds": 0,
+            "outcome": "BotSafeInHale"
+        },
+        {
+            "policy": "random",
+            "personality": "Flashlighter",
+            "seed": 42250,
+            "caught": true,
+            "seconds": 42.520782470703128,
+            "blinds": 1,
+            "outcome": "Caught"
+        },
+        {
+            "policy": "random",
+            "personality": "Flashlighter",
+            "seed": 42251,
+            "caught": true,
+            "seconds": 94.23619842529297,
+            "blinds": 2,
+            "outcome": "Caught"
+        },
+        {
+            "policy": "random",
+            "personality": "Flashlighter",
+            "seed": 42252,
+            "caught": false,
+            "seconds": 180.0016326904297,
+            "blinds": 0,
+            "outcome": "Timeout"
+        },
+        {
+            "policy": "random",
+            "personality": "Flashlighter",
+            "seed": 42253,
+            "caught": false,
+            "seconds": 180.0016326904297,
+            "blinds": 0,
+            "outcome": "Timeout"
+        },
+        {
+            "policy": "random",
+            "personality": "Flashlighter",
+            "seed": 42254,
+            "caught": false,
+            "seconds": 180.0016326904297,
+            "blinds": 0,
+            "outcome": "Timeout"
+        },
+        {
+            "policy": "random",
+            "personality": "Flashlighter",
+            "seed": 42255,
+            "caught": true,
+            "seconds": 73.81962585449219,
+            "blinds": 1,
+            "outcome": "Caught"
+        },
+        {
+            "policy": "random",
+            "personality": "Flashlighter",
+            "seed": 42256,
+            "caught": false,
+            "seconds": 180.0016326904297,
+            "blinds": 0,
+            "outcome": "Timeout"
+        },
+        {
+            "policy": "random",
+            "personality": "Flashlighter",
+            "seed": 42257,
+            "caught": false,
+            "seconds": 180.0016326904297,
+            "blinds": 1,
+            "outcome": "Timeout"
+        },
+        {
+            "policy": "random",
+            "personality": "Flashlighter",
+            "seed": 42258,
+            "caught": false,
+            "seconds": 180.0016326904297,
+            "blinds": 0,
+            "outcome": "Timeout"
+        },
+        {
+            "policy": "random",
+            "personality": "Flashlighter",
+            "seed": 42259,
+            "caught": true,
+            "seconds": 25.040382385253908,
+            "blinds": 1,
+            "outcome": "Caught"
+        },
+        {
+            "policy": "random",
+            "personality": "Flashlighter",
+            "seed": 42260,
+            "caught": false,
+            "seconds": 180.0016326904297,
+            "blinds": 1,
+            "outcome": "Timeout"
+        },
+        {
+            "policy": "random",
+            "personality": "Flashlighter",
+            "seed": 42261,
+            "caught": true,
+            "seconds": 24.34036636352539,
+            "blinds": 0,
+            "outcome": "Caught"
+        },
+        {
+            "policy": "random",
+            "personality": "Flashlighter",
+            "seed": 42262,
+            "caught": false,
+            "seconds": 180.0016326904297,
+            "blinds": 0,
+            "outcome": "Timeout"
+        },
+        {
+            "policy": "random",
+            "personality": "Flashlighter",
+            "seed": 42263,
+            "caught": false,
+            "seconds": 180.0016326904297,
+            "blinds": 0,
+            "outcome": "Timeout"
+        },
+        {
+            "policy": "random",
+            "personality": "Flashlighter",
+            "seed": 42264,
+            "caught": false,
+            "seconds": 180.0016326904297,
+            "blinds": 1,
+            "outcome": "Timeout"
+        },
+        {
+            "policy": "random",
+            "personality": "Flashlighter",
+            "seed": 42265,
+            "caught": false,
+            "seconds": 180.0016326904297,
+            "blinds": 0,
+            "outcome": "Timeout"
+        },
+        {
+            "policy": "random",
+            "personality": "Flashlighter",
+            "seed": 42266,
+            "caught": false,
+            "seconds": 180.0016326904297,
+            "blinds": 0,
+            "outcome": "Timeout"
+        },
+        {
+            "policy": "random",
+            "personality": "Flashlighter",
+            "seed": 42267,
+            "caught": false,
+            "seconds": 180.0016326904297,
+            "blinds": 0,
+            "outcome": "Timeout"
+        },
+        {
+            "policy": "random",
+            "personality": "Flashlighter",
+            "seed": 42268,
+            "caught": false,
+            "seconds": 180.0016326904297,
+            "blinds": 0,
+            "outcome": "Timeout"
+        },
+        {
+            "policy": "random",
+            "personality": "Flashlighter",
+            "seed": 42269,
+            "caught": false,
+            "seconds": 180.0016326904297,
+            "blinds": 0,
+            "outcome": "Timeout"
+        },
+        {
+            "policy": "random",
+            "personality": "Flashlighter",
+            "seed": 42270,
+            "caught": false,
+            "seconds": 180.0016326904297,
+            "blinds": 1,
+            "outcome": "Timeout"
+        },
+        {
+            "policy": "random",
+            "personality": "Flashlighter",
+            "seed": 42271,
+            "caught": false,
+            "seconds": 180.0016326904297,
+            "blinds": 0,
+            "outcome": "Timeout"
+        },
+        {
+            "policy": "random",
+            "personality": "Flashlighter",
+            "seed": 42272,
+            "caught": false,
+            "seconds": 180.0016326904297,
+            "blinds": 0,
+            "outcome": "Timeout"
+        },
+        {
+            "policy": "random",
+            "personality": "Flashlighter",
+            "seed": 42273,
+            "caught": false,
+            "seconds": 180.0016326904297,
+            "blinds": 0,
+            "outcome": "Timeout"
+        },
+        {
+            "policy": "random",
+            "personality": "Flashlighter",
+            "seed": 42274,
+            "caught": false,
+            "seconds": 180.0016326904297,
+            "blinds": 1,
+            "outcome": "Timeout"
+        },
+        {
+            "policy": "random",
+            "personality": "Flashlighter",
+            "seed": 42275,
+            "caught": true,
+            "seconds": 58.60115051269531,
+            "blinds": 2,
+            "outcome": "Caught"
+        },
+        {
+            "policy": "random",
+            "personality": "Flashlighter",
+            "seed": 42276,
+            "caught": false,
+            "seconds": 180.0016326904297,
+            "blinds": 0,
+            "outcome": "Timeout"
+        },
+        {
+            "policy": "random",
+            "personality": "Flashlighter",
+            "seed": 42277,
+            "caught": false,
+            "seconds": 180.0016326904297,
+            "blinds": 1,
+            "outcome": "Timeout"
+        },
+        {
+            "policy": "random",
+            "personality": "Flashlighter",
+            "seed": 42278,
+            "caught": false,
+            "seconds": 180.0016326904297,
+            "blinds": 1,
+            "outcome": "Timeout"
+        },
+        {
+            "policy": "random",
+            "personality": "Flashlighter",
+            "seed": 42279,
+            "caught": false,
+            "seconds": 180.0016326904297,
+            "blinds": 0,
+            "outcome": "Timeout"
+        },
+        {
+            "policy": "random",
+            "personality": "Flashlighter",
+            "seed": 42280,
+            "caught": true,
+            "seconds": 44.62083053588867,
+            "blinds": 1,
+            "outcome": "Caught"
+        },
+        {
+            "policy": "random",
+            "personality": "Flashlighter",
+            "seed": 42281,
+            "caught": false,
+            "seconds": 180.0016326904297,
+            "blinds": 0,
+            "outcome": "Timeout"
+        },
+        {
+            "policy": "random",
+            "personality": "Flashlighter",
+            "seed": 42282,
+            "caught": false,
+            "seconds": 180.0016326904297,
+            "blinds": 0,
+            "outcome": "Timeout"
+        },
+        {
+            "policy": "random",
+            "personality": "Flashlighter",
+            "seed": 42283,
+            "caught": false,
+            "seconds": 180.0016326904297,
+            "blinds": 1,
+            "outcome": "Timeout"
+        },
+        {
+            "policy": "random",
+            "personality": "Flashlighter",
+            "seed": 42284,
+            "caught": false,
+            "seconds": 180.0016326904297,
+            "blinds": 1,
+            "outcome": "Timeout"
+        },
+        {
+            "policy": "random",
+            "personality": "Flashlighter",
+            "seed": 42285,
+            "caught": false,
+            "seconds": 180.0016326904297,
+            "blinds": 2,
+            "outcome": "Timeout"
+        },
+        {
+            "policy": "random",
+            "personality": "Flashlighter",
+            "seed": 42286,
+            "caught": true,
+            "seconds": 46.60087585449219,
+            "blinds": 2,
+            "outcome": "Caught"
+        },
+        {
+            "policy": "random",
+            "personality": "Flashlighter",
+            "seed": 42287,
+            "caught": false,
+            "seconds": 180.0016326904297,
+            "blinds": 0,
+            "outcome": "Timeout"
+        },
+        {
+            "policy": "random",
+            "personality": "Flashlighter",
+            "seed": 42288,
+            "caught": false,
+            "seconds": 180.0016326904297,
+            "blinds": 1,
+            "outcome": "Timeout"
+        },
+        {
+            "policy": "random",
+            "personality": "Flashlighter",
+            "seed": 42289,
+            "caught": false,
+            "seconds": 180.0016326904297,
+            "blinds": 0,
+            "outcome": "Timeout"
+        },
+        {
+            "policy": "random",
+            "personality": "Flashlighter",
+            "seed": 42290,
+            "caught": false,
+            "seconds": 180.0016326904297,
+            "blinds": 2,
+            "outcome": "Timeout"
+        },
+        {
+            "policy": "random",
+            "personality": "Flashlighter",
+            "seed": 42291,
+            "caught": true,
+            "seconds": 12.000083923339844,
+            "blinds": 1,
+            "outcome": "Caught"
+        },
+        {
+            "policy": "random",
+            "personality": "Flashlighter",
+            "seed": 42292,
+            "caught": false,
+            "seconds": 180.0016326904297,
+            "blinds": 0,
+            "outcome": "Timeout"
+        },
+        {
+            "policy": "random",
+            "personality": "Flashlighter",
+            "seed": 42293,
+            "caught": false,
+            "seconds": 180.0016326904297,
+            "blinds": 0,
+            "outcome": "Timeout"
+        },
+        {
+            "policy": "random",
+            "personality": "Flashlighter",
+            "seed": 42294,
+            "caught": false,
+            "seconds": 180.0016326904297,
+            "blinds": 0,
+            "outcome": "Timeout"
+        },
+        {
+            "policy": "random",
+            "personality": "Flashlighter",
+            "seed": 42295,
+            "caught": false,
+            "seconds": 180.0016326904297,
+            "blinds": 1,
+            "outcome": "Timeout"
+        },
+        {
+            "policy": "random",
+            "personality": "Flashlighter",
+            "seed": 42296,
+            "caught": true,
+            "seconds": 13.66012191772461,
+            "blinds": 1,
+            "outcome": "Caught"
+        },
+        {
+            "policy": "random",
+            "personality": "Flashlighter",
+            "seed": 42297,
+            "caught": false,
+            "seconds": 180.0016326904297,
+            "blinds": 1,
+            "outcome": "Timeout"
+        },
+        {
+            "policy": "random",
+            "personality": "Flashlighter",
+            "seed": 42298,
+            "caught": false,
+            "seconds": 180.0016326904297,
+            "blinds": 1,
+            "outcome": "Timeout"
+        },
+        {
+            "policy": "random",
+            "personality": "Flashlighter",
+            "seed": 42299,
+            "caught": false,
+            "seconds": 180.0016326904297,
+            "blinds": 0,
+            "outcome": "Timeout"
+        }
+    ],
+    "summary": [
+        {
+            "policy": "fsm",
+            "personality": "Explorer",
+            "episodes": 50,
+            "catches": 46,
+            "catchRate": 0.9200000166893005,
+            "meanCatchSeconds": 71.23590087890625,
+            "blinds": 0
+        },
+        {
+            "policy": "fsm",
+            "personality": "Hider",
+            "episodes": 50,
+            "catches": 40,
+            "catchRate": 0.800000011920929,
+            "meanCatchSeconds": 36.237300872802737,
+            "blinds": 0
+        },
+        {
+            "policy": "fsm",
+            "personality": "Sprinter",
+            "episodes": 50,
+            "catches": 16,
+            "catchRate": 0.3199999928474426,
+            "meanCatchSeconds": 14.57141399383545,
+            "blinds": 0
+        },
+        {
+            "policy": "fsm",
+            "personality": "Flashlighter",
+            "episodes": 50,
+            "catches": 49,
+            "catchRate": 0.9800000190734863,
+            "meanCatchSeconds": 58.354915618896487,
+            "blinds": 1
+        },
+        {
+            "policy": "rl",
+            "personality": "Explorer",
+            "episodes": 50,
+            "catches": 40,
+            "catchRate": 0.800000011920929,
+            "meanCatchSeconds": 41.571441650390628,
+            "blinds": 0
+        },
+        {
+            "policy": "rl",
+            "personality": "Hider",
+            "episodes": 50,
+            "catches": 50,
+            "catchRate": 1.0,
+            "meanCatchSeconds": 30.67869758605957,
+            "blinds": 0
+        },
+        {
+            "policy": "rl",
+            "personality": "Sprinter",
+            "episodes": 50,
+            "catches": 17,
+            "catchRate": 0.3400000035762787,
+            "meanCatchSeconds": 15.335474014282227,
+            "blinds": 0
+        },
+        {
+            "policy": "rl",
+            "personality": "Flashlighter",
+            "episodes": 50,
+            "catches": 42,
+            "catchRate": 0.8399999737739563,
+            "meanCatchSeconds": 44.88018035888672,
+            "blinds": 4
+        },
+        {
+            "policy": "random",
+            "personality": "Explorer",
+            "episodes": 50,
+            "catches": 7,
+            "catchRate": 0.14000000059604646,
+            "meanCatchSeconds": 27.431886672973634,
+            "blinds": 0
+        },
+        {
+            "policy": "random",
+            "personality": "Hider",
+            "episodes": 50,
+            "catches": 30,
+            "catchRate": 0.6000000238418579,
+            "meanCatchSeconds": 88.97356414794922,
+            "blinds": 0
+        },
+        {
+            "policy": "random",
+            "personality": "Sprinter",
+            "episodes": 50,
+            "catches": 19,
+            "catchRate": 0.3799999952316284,
+            "meanCatchSeconds": 35.11476135253906,
+            "blinds": 0
+        },
+        {
+            "policy": "random",
+            "personality": "Flashlighter",
+            "episodes": 50,
+            "catches": 10,
+            "catchRate": 0.20000000298023225,
+            "meanCatchSeconds": 43.54404067993164,
+            "blinds": 29
+        },
+        {
+            "policy": "fsm",
+            "personality": "all",
+            "episodes": 200,
+            "catches": 151,
+            "catchRate": 0.7549999952316284,
+            "meanCatchSeconds": 51.780643463134769,
+            "blinds": 1
+        },
+        {
+            "policy": "rl",
+            "personality": "all",
+            "episodes": 200,
+            "catches": 149,
+            "catchRate": 0.7450000047683716,
+            "meanCatchSeconds": 35.8554573059082,
+            "blinds": 4
+        },
+        {
+            "policy": "random",
+            "personality": "all",
+            "episodes": 200,
+            "catches": 66,
+            "catchRate": 0.33000001311302187,
+            "meanCatchSeconds": 60.058345794677737,
+            "blinds": 29
+        }
+    ]
+}

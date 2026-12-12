@@ -1,0 +1,200 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 92551f81f7cfe2744a2e81e98396a814, type: 3}
+  m_Name: BW_RLConfig
+  m_EditorClassIdentifier: Assembly-CSharp::Blackwood.AI.RL.RLConfig
+  housekeeperConfig: {fileID: 11400000, guid: d19fc23c35d71d243a3a291b0c370a0e, type: 2}
+  waypoints:
+  - name: Room_CauThang
+    position: {x: 102, y: 11, z: 21.5}
+    floor: 0
+    nearHidingSpot: 0
+  - name: Room_NhaBep
+    position: {x: 73.166664, y: 11, z: 21.5}
+    floor: 0
+    nearHidingSpot: 0
+  - name: Room_PhongKhach
+    position: {x: 72.7, y: 11, z: 11.5}
+    floor: 0
+    nearHidingSpot: 0
+  - name: Room_PhongLamViec
+    position: {x: 102.7, y: 11, z: 10.5}
+    floor: 0
+    nearHidingSpot: 0
+  - name: Room_SanhChinh
+    position: {x: 85.66667, y: 11, z: 17.5}
+    floor: 0
+    nearHidingSpot: 0
+  - name: WP_BackHall
+    position: {x: 88, y: 11, z: 22}
+    floor: 0
+    nearHidingSpot: 0
+  - name: WP_Courtyard_NorthGate
+    position: {x: 82.5, y: 10.115892, z: -12}
+    floor: 0
+    nearHidingSpot: 0
+  - name: WP_Courtyard_Porch
+    position: {x: 81, y: 11, z: 3}
+    floor: 0
+    nearHidingSpot: 0
+  - name: WP_Courtyard_SouthGate
+    position: {x: 84.5, y: 10.121937, z: -46}
+    floor: 0
+    nearHidingSpot: 0
+  - name: WP_Courtyard_Well
+    position: {x: 84.5, y: 10.103704, z: -24}
+    floor: 0
+    nearHidingSpot: 0
+  - name: WP_Dining
+    position: {x: 75.5, y: 11, z: 13.799999}
+    floor: 0
+    nearHidingSpot: 0
+  - name: WP_Foyer
+    position: {x: 80.7, y: 11, z: 11.5}
+    floor: 0
+    nearHidingSpot: 0
+  - name: WP_HallEast
+    position: {x: 93, y: 11, z: 14}
+    floor: 0
+    nearHidingSpot: 0
+  - name: WP_KitchenDoor
+    position: {x: 77, y: 11, z: 21.5}
+    floor: 0
+    nearHidingSpot: 0
+  - name: Hide_HidingSpot_Cupboard_GiaNhan
+    position: {x: 75.04523, y: 18.083334, z: 8.5}
+    floor: 1
+    nearHidingSpot: 1
+  - name: Hide_HidingSpot_Wardrobe_TreEm
+    position: {x: 68.66667, y: 18.083334, z: 26.299347}
+    floor: 1
+    nearHidingSpot: 1
+  - name: Room_GiaNhan
+    position: {x: 72.7, y: 18.083334, z: 11.5}
+    floor: 1
+    nearHidingSpot: 0
+  - name: Room_KhachTro
+    position: {x: 108.7, y: 18.083334, z: 25.5}
+    floor: 1
+    nearHidingSpot: 0
+  - name: Room_NguChuNhan
+    position: {x: 106.7, y: 18.083334, z: 9.5}
+    floor: 1
+    nearHidingSpot: 0
+  - name: Room_PhongTho
+    position: {x: 72.7, y: 18.083334, z: 17.5}
+    floor: 1
+    nearHidingSpot: 0
+  - name: Room_ThuVien
+    position: {x: 108.7, y: 18.083334, z: 17.5}
+    floor: 1
+    nearHidingSpot: 0
+  - name: Room_TreEm
+    position: {x: 72.7, y: 18.083334, z: 23.5}
+    floor: 1
+    nearHidingSpot: 0
+  - name: WP_00
+    position: {x: 90.7, y: 18.035715, z: 25.5}
+    floor: 1
+    nearHidingSpot: 0
+  - name: WP_05
+    position: {x: 80.7, y: 18.083334, z: 14}
+    floor: 1
+    nearHidingSpot: 0
+  - name: WP_07
+    position: {x: 80.7, y: 18.083334, z: 9.5}
+    floor: 1
+    nearHidingSpot: 0
+  - name: WP_09
+    position: {x: 98.7, y: 18.083334, z: 9.5}
+    floor: 1
+    nearHidingSpot: 0
+  - name: WP_11
+    position: {x: 108.6, y: 18.083334, z: 14}
+    floor: 1
+    nearHidingSpot: 0
+  - name: WP_12
+    position: {x: 108.6, y: 18.083334, z: 21}
+    floor: 1
+    nearHidingSpot: 0
+  - name: WP_14
+    position: {x: 104.5, y: 18.083334, z: 25.8}
+    floor: 1
+    nearHidingSpot: 0
+  - name: WP_15
+    position: {x: 98.7, y: 18.039257, z: 17.5}
+    floor: 1
+    nearHidingSpot: 0
+  - name: WP_F2_ChildrensHall
+    position: {x: 79.35385, y: 18.083334, z: 25.302567}
+    floor: 1
+    nearHidingSpot: 0
+  - name: WP_F2_GrandfatherClock
+    position: {x: 80.7, y: 18.083334, z: 21.5}
+    floor: 1
+    nearHidingSpot: 0
+  hidingSpots:
+  - name: HidingSpot_Wardrobe_TreEm
+    position: {x: 67.3, y: 18, z: 26.3}
+    outPosition: {x: 68.66667, y: 18.083334, z: 26.299347}
+    floor: 1
+  - name: HidingSpot_Bed_GiaNhan
+    position: {x: 69, y: 18, z: 9}
+    outPosition: {x: 70.795105, y: 18.083334, z: 9.000248}
+    floor: 1
+  - name: HidingSpot_Cupboard_GiaNhan
+    position: {x: 76.8, y: 18, z: 8.1}
+    outPosition: {x: 75.04523, y: 18.083334, z: 8.5}
+    floor: 1
+  - name: HidingSpot_Bed_NguChuNhan
+    position: {x: 110.41281, y: 18, z: 9.134347}
+    outPosition: {x: 105.75656, y: 18.083334, z: 9.055889}
+    floor: 1
+  - name: HidingSpot_Wardrobe_NguChuNhan
+    position: {x: 104.6, y: 18, z: 7.9121385}
+    outPosition: {x: 106.42832, y: 18.083334, z: 8.407974}
+    floor: 1
+  - name: HidingSpot_Bed_KhachTro
+    position: {x: 109.40489, y: 18, z: 26.804146}
+    outPosition: {x: 109.405304, y: 18.083334, z: 25.608788}
+    floor: 1
+  haleSafeCenter: {x: 87.965004, y: 12.2, z: -75}
+  haleSafeSize: {x: 46, y: 6.5, z: 32}
+  haleEntryPoint: {x: 94.833336, y: 10.5, z: -62.4}
+  arenaBoundsMin: {x: 63, y: 8, z: -94}
+  arenaBoundsMax: {x: 113, y: 24, z: 30}
+  decisionInterval: 0.5
+  maxEpisodeSeconds: 180
+  haleSafeTimeoutSeconds: 20
+  killRange: 1.5
+  catchReward: 1
+  stepPenalty: -0.0005
+  blindedPenalty: -0.2
+  newNoiseVisitedReward: 0.02
+  visitRadius: 2.2
+  visitDecaySeconds: 45
+  lastSeenDecaySeconds: 30
+  noiseDecaySeconds: 15
+  noiseVisitRadius: 2.6
+  maxNoiseRadius: 15
+  botWalkSpeed: 3.5
+  botRunSpeed: 6.5
+  botBoldnessRange: {x: 0.2, y: 0.9}
+  botHearingRange: {x: 9, y: 18}
+  botNoiseInterval: 0.5
+  botWalkNoiseRadius: 2.5
+  botRunNoiseRadius: 8.5
+  botInteractNoiseRadius: 11
+  botHideDuration: 6.5
+  botHideCooldown: 12
+  botFlashlightRange: 8.5
+  botFlashlightHalfAngle: 14

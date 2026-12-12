@@ -1,0 +1,36 @@
+{
+  "allowed": [
+    "Tools/Blender/blackwood_props.py",
+    "Tools/Blender/out/BW_WoodenBoat.fbx",
+    "Tools/Blender/out/BW_ClayMarble.fbx",
+    "Tools/Blender/out/BW_ChalkMap.fbx",
+    "Tools/Blender/out/preview_bw.png",
+    "Docs/Blackwood/Orchestration/B1_gemini_report.md"
+  ],
+  "forbidden": ["Assets/*", "Packages/*", "ProjectSettings/*"],
+  "ignore": [
+    "Assets/BlackwoodManor/Scripts/Story/*",
+    "Assets/BlackwoodManor/Tests/Editor/*",
+    "Assets/BlackwoodManor/Data/*",
+    "Assets/BlackwoodManor/Editor/*",
+    "Assets/BlackwoodManor/Fonts/*SDF.asset",
+    "Tools/StoryLogic/*",
+    "Tools/StoryLogic.Tests/*",
+    "Docs/Blackwood/Orchestration/R4_*"
+  ],
+  "must_change": [
+    "Tools/Blender/blackwood_props.py",
+    "Docs/Blackwood/Orchestration/B1_gemini_report.md"
+  ],
+  "required_files": [
+    "Tools/Blender/out/BW_WoodenBoat.fbx",
+    "Tools/Blender/out/BW_ClayMarble.fbx",
+    "Tools/Blender/out/BW_ChalkMap.fbx"
+  ],
+  "images": [{"glob": "Temp/Blackwood/b1/*.png", "min": 1, "fresh": ["b1_preview.png"]}],
+  "report_md": {
+    "path": "Docs/Blackwood/Orchestration/B1_gemini_report.md",
+    "must_contain": ["BW_WoodenBoat", "BW_ClayMarble", "BW_ChalkMap", "R5", "bounding"],
+    "must_not_match": ["không (còn )?(có )?(tiêu chí|hạng mục) nào (bị )?bỏ sót"]
+  }
+}
